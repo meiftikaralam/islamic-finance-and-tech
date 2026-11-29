@@ -366,6 +366,12 @@
   "excerpt": "Nov 27: Is a health savings account halal — plus how halal car financing works in the USA, and what to check before you sign."
  },
  {
+  "title": "Islamic Finance News: Halal Investing Costs, Bridging Finance",
+  "url": "/editions/2026-11-28.html",
+  "type": "Newsletter edition",
+  "excerpt": "Nov 28: what halal investing really costs in the USA — plus how Islamic bridging finance works in the UK, and what to check before you borrow."
+ },
+ {
   "title": "Experiment: asking AI to value stocks like Buffett and Graham",
   "url": "/lab/ai-persona-stock-analysis.html",
   "type": "Post",
@@ -2506,5 +2512,65 @@
   "url": "/glossary/index.html#instalment-sale",
   "type": "Glossary: concept",
   "excerpt": "A sale where the buyer pays the agreed price over time. In halal car finance the provider buys the car and resells it at a higher agreed price paid in monthly i"
+ },
+ {
+  "title": "Musaffa",
+  "url": "/glossary/index.html#musaffa",
+  "type": "Glossary: company",
+  "excerpt": "A US halal investing app that screens stocks and ETFs for Shariah compliance and lets US residents invest in them. Its self-directed plan costs $5 a month under"
+ },
+ {
+  "title": "Iman Fund",
+  "url": "/glossary/index.html#iman-fund",
+  "type": "Glossary: company",
+  "excerpt": "A US mutual fund, ticker IMANX, that invests in stocks screened for Islamic principles, run by Allied Asset Advisors, a subsidiary of the North American Islamic"
+ },
+ {
+  "title": "Halal Times",
+  "url": "/glossary/index.html#halal-times",
+  "type": "Glossary: company",
+  "excerpt": "An online publication covering the halal economy, including fee comparisons of US halal investing platforms. Its November 2026 comparison worked out the full ye"
+ },
+ {
+  "title": "Islamic Finance Guru",
+  "url": "/glossary/index.html#islamic-finance-guru",
+  "type": "Glossary: company",
+  "excerpt": "A UK website that explains Islamic finance in plain English and compares halal products, including home finance and bridging finance. Its November 2026 bridging"
+ },
+ {
+  "title": "StrideUp",
+  "url": "/glossary/index.html#strideup",
+  "type": "Glossary: company",
+  "excerpt": "A UK halal home finance provider. It has announced a halal bridging finance product, which is not live yet, and buyers can join a waitlist on its site."
+ },
+ {
+  "title": "Amanah Advisors",
+  "url": "/glossary/index.html#amanah-advisors",
+  "type": "Glossary: company",
+  "excerpt": "A Shariah advisory firm founded by Mufti Faraz Adam that reviews and certifies Islamic finance products. It certified Offa's bridge finance as Shariah-compliant"
+ },
+ {
+  "title": "Wrap fee",
+  "url": "/glossary/index.html#wrap-fee",
+  "type": "Glossary: concept",
+  "excerpt": "A single yearly charge a robo-advisor takes for managing an account, covering management, custody and trading. Example: Wahed charges 0.49% a year plus $60 for "
+ },
+ {
+  "title": "Bridging finance",
+  "url": "/glossary/index.html#bridging-finance",
+  "type": "Glossary: concept",
+  "excerpt": "Short-term property finance that covers a gap: the money is needed now and the long-term money comes later, from a sale or a home purchase plan. Example: a buye"
+ },
+ {
+  "title": "Commodity murabaha",
+  "url": "/glossary/index.html#commodity-murabaha",
+  "type": "Glossary: concept",
+  "excerpt": "A sale-based structure where the provider buys a commodity, usually a metal, and sells it to the customer at a fixed markup paid later. The customer sells the c"
+ },
+ {
+  "title": "Buy-to-let",
+  "url": "/glossary/index.html#buy-to-let",
+  "type": "Glossary: concept",
+  "excerpt": "Finance for buying a property to rent out, rather than to live in. Example: Offa's Bridge-to-Let lets a buyer start with bridging finance, then switch to buy-to"
  }
 ]
