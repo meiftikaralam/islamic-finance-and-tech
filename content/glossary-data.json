@@ -4721,5 +4721,131 @@
     ],
     "first_mentioned": "2026-11-28",
     "edition": "editions/2026-11-28.html"
+  },
+  {
+    "name": "Kuwait Finance House",
+    "type": "company",
+    "website": "https://www.uk.kfh.com",
+    "description": "The UK arm of Kuwait's Islamic bank. It offers home purchase plans on an ijarah or commodity murabaha basis from £250,000 through brokers, mostly for buyers in London and the Home Counties.",
+    "sources": [
+      {
+        "label": "The Halal Times — UK Islamic and Halal Mortgage Providers Compared for 2026",
+        "url": "https://www.halaltimes.com/top-uk-banks-offering-islamic-and-halal-mortgages/"
+      },
+      {
+        "label": "Kuwait Finance House official website",
+        "url": "https://www.uk.kfh.com"
+      }
+    ],
+    "first_mentioned": "2026-11-29",
+    "edition": "editions/2026-11-29.html"
+  },
+  {
+    "name": "Al Rayan Bank",
+    "type": "company",
+    "website": "https://www.alrayanbank.co.uk",
+    "description": "The UK's oldest Shariah-compliant bank. It no longer offers new home purchase plans to UK residents and still services existing customers, while offering Shariah-compliant savings accounts.",
+    "sources": [
+      {
+        "label": "The Halal Times — UK Islamic and Halal Mortgage Providers Compared for 2026",
+        "url": "https://www.halaltimes.com/top-uk-banks-offering-islamic-and-halal-mortgages/"
+      },
+      {
+        "label": "Al Rayan Bank official website",
+        "url": "https://www.alrayanbank.co.uk"
+      }
+    ],
+    "first_mentioned": "2026-11-29",
+    "edition": "editions/2026-11-29.html"
+  },
+  {
+    "name": "Hejaz",
+    "type": "company",
+    "website": "https://www.hejaz.com",
+    "description": "An Australian Islamic finance provider offering Shariah-compliant home finance, including a low-doc refinance product, Gold Easy Refinance, for borrowers whose standard paperwork does not reflect their income.",
+    "sources": [
+      {
+        "label": "Hejaz — Can Your Clients Access Full-Doc Rates with Low-Doc Requirements?",
+        "url": "https://www.hejaz.com/insights/articles/low-doc-refinance-full-doc-rates/"
+      },
+      {
+        "label": "Hejaz official website",
+        "url": "https://www.hejaz.com"
+      }
+    ],
+    "first_mentioned": "2026-11-29",
+    "edition": "editions/2026-11-29.html"
+  },
+  {
+    "name": "Financial Services Compensation Scheme",
+    "type": "concept",
+    "website": null,
+    "description": "The UK's deposit guarantee scheme. Since December 1, 2025 it protects up to £120,000 per person per bank. It covers banks, so it has no bearing on finance companies such as StrideUp and Offa.",
+    "sources": [
+      {
+        "label": "The Halal Times — UK Islamic and Halal Mortgage Providers Compared for 2026",
+        "url": "https://www.halaltimes.com/top-uk-banks-offering-islamic-and-halal-mortgages/"
+      },
+      {
+        "label": "Islamic Finance Daily Brief, Nov 29 2026",
+        "url": "https://islamicfintech.org/editions/2026-11-29.html"
+      }
+    ],
+    "first_mentioned": "2026-11-29",
+    "edition": "editions/2026-11-29.html"
+  },
+  {
+    "name": "Lifetime ISA",
+    "type": "concept",
+    "website": null,
+    "description": "A UK government-backed savings account for a first home worth up to £450,000. Whether a home purchase plan qualifies under its planned replacement, the First Time Buyer ISA, is still an open question.",
+    "sources": [
+      {
+        "label": "The Halal Times — UK Islamic and Halal Mortgage Providers Compared for 2026",
+        "url": "https://www.halaltimes.com/top-uk-banks-offering-islamic-and-halal-mortgages/"
+      },
+      {
+        "label": "Islamic Finance Daily Brief, Nov 29 2026",
+        "url": "https://islamicfintech.org/editions/2026-11-29.html"
+      }
+    ],
+    "first_mentioned": "2026-11-29",
+    "edition": "editions/2026-11-29.html"
+  },
+  {
+    "name": "Low-doc finance",
+    "type": "concept",
+    "website": null,
+    "description": "Home finance where the lender accepts Business Activity Statements, business bank statements or an accountant's declaration instead of full financials such as tax returns and payslips. Example: Hejaz Gold Easy Refinance in Australia.",
+    "sources": [
+      {
+        "label": "Hejaz — Can Your Clients Access Full-Doc Rates with Low-Doc Requirements?",
+        "url": "https://www.hejaz.com/insights/articles/low-doc-refinance-full-doc-rates/"
+      },
+      {
+        "label": "Islamic Finance Daily Brief, Nov 29 2026",
+        "url": "https://islamicfintech.org/editions/2026-11-29.html"
+      }
+    ],
+    "first_mentioned": "2026-11-29",
+    "edition": "editions/2026-11-29.html"
+  },
+  {
+    "name": "Loan-to-value ratio",
+    "type": "concept",
+    "website": null,
+    "description": "The loan as a share of the property's value. An 80 percent cap means the borrower must own at least 20 percent of the value. Example: Hejaz Gold Easy Refinance caps finance at 80 percent loan-to-value.",
+    "sources": [
+      {
+        "label": "Hejaz — Can Your Clients Access Full-Doc Rates with Low-Doc Requirements?",
+        "url": "https://www.hejaz.com/insights/articles/low-doc-refinance-full-doc-rates/"
+      },
+      {
+        "label": "Islamic Finance Daily Brief, Nov 29 2026",
+        "url": "https://islamicfintech.org/editions/2026-11-29.html"
+      }
+    ],
+    "first_mentioned": "2026-11-29",
+    "edition": "editions/2026-11-29.html"
   }
 ]

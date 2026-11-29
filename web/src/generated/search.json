@@ -372,6 +372,12 @@
   "excerpt": "Nov 28: what halal investing really costs in the USA — plus how Islamic bridging finance works in the UK, and what to check before you borrow."
  },
  {
+  "title": "Islamic Finance News: UK Halal Mortgages, Low-Doc Refinance",
+  "url": "/editions/2026-11-29.html",
+  "type": "Newsletter edition",
+  "excerpt": "Nov 29: UK halal mortgages compared, three lenders and the real cost — plus low-doc refinance in Australia, and what to check before you sign."
+ },
+ {
   "title": "Experiment: asking AI to value stocks like Buffett and Graham",
   "url": "/lab/ai-persona-stock-analysis.html",
   "type": "Post",
@@ -2572,5 +2578,47 @@
   "url": "/glossary/index.html#buy-to-let",
   "type": "Glossary: concept",
   "excerpt": "Finance for buying a property to rent out, rather than to live in. Example: Offa's Bridge-to-Let lets a buyer start with bridging finance, then switch to buy-to"
+ },
+ {
+  "title": "Kuwait Finance House",
+  "url": "/glossary/index.html#kuwait-finance-house",
+  "type": "Glossary: company",
+  "excerpt": "The UK arm of Kuwait's Islamic bank. It offers home purchase plans on an ijarah or commodity murabaha basis from £250,000 through brokers, mostly for buyers in "
+ },
+ {
+  "title": "Al Rayan Bank",
+  "url": "/glossary/index.html#al-rayan-bank",
+  "type": "Glossary: company",
+  "excerpt": "The UK's oldest Shariah-compliant bank. It no longer offers new home purchase plans to UK residents and still services existing customers, while offering Sharia"
+ },
+ {
+  "title": "Hejaz",
+  "url": "/glossary/index.html#hejaz",
+  "type": "Glossary: company",
+  "excerpt": "An Australian Islamic finance provider offering Shariah-compliant home finance, including a low-doc refinance product, Gold Easy Refinance, for borrowers whose "
+ },
+ {
+  "title": "Financial Services Compensation Scheme",
+  "url": "/glossary/index.html#financial-services-compensation-scheme",
+  "type": "Glossary: concept",
+  "excerpt": "The UK's deposit guarantee scheme. Since December 1, 2025 it protects up to £120,000 per person per bank. It covers banks, so it has no bearing on finance compa"
+ },
+ {
+  "title": "Lifetime ISA",
+  "url": "/glossary/index.html#lifetime-isa",
+  "type": "Glossary: concept",
+  "excerpt": "A UK government-backed savings account for a first home worth up to £450,000. Whether a home purchase plan qualifies under its planned replacement, the First Ti"
+ },
+ {
+  "title": "Low-doc finance",
+  "url": "/glossary/index.html#low-doc-finance",
+  "type": "Glossary: concept",
+  "excerpt": "Home finance where the lender accepts Business Activity Statements, business bank statements or an accountant's declaration instead of full financials such as t"
+ },
+ {
+  "title": "Loan-to-value ratio",
+  "url": "/glossary/index.html#loan-to-value-ratio",
+  "type": "Glossary: concept",
+  "excerpt": "The loan as a share of the property's value. An 80 percent cap means the borrower must own at least 20 percent of the value. Example: Hejaz Gold Easy Refinance "
  }
 ]
