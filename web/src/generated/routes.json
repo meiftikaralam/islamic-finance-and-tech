@@ -963,6 +963,14 @@
   "date": "2026-11-30"
  },
  {
+  "path": "/editions/2026-12-01.html",
+  "kind": "edition",
+  "slug": "2026-12-01",
+  "title": "Islamic Finance News: Sukuk Default, Hajj, Shariah ISA",
+  "description": "Dec 1: Zetrix misses sukuk payments and Qatar moves sukuk vehicles home — plus saving for Hajj 2027 in the USA and what a UK Shariah ISA costs.",
+  "date": "2026-12-01"
+ },
+ {
   "path": "/events.html",
   "kind": "page",
   "slug": "events",

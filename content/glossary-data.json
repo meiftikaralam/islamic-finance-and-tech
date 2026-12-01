@@ -5009,5 +5009,315 @@
     ],
     "first_mentioned": "2026-11-30",
     "edition": "editions/2026-11-30.html"
+  },
+  {
+    "name": "Dukhan Bank",
+    "type": "company",
+    "website": "https://www.dukhanbank.com",
+    "description": "A Qatari Islamic bank based in Lusail that issues sukuk to fund its business. Example: it sold a $500 million five-year sukuk on Nov 30, 2026 through a vehicle moved to the Qatar Financial Centre.",
+    "sources": [
+      {
+        "label": "Qatar PR Network — Dukhan Bank $500m senior sukuk",
+        "url": "https://www.qatarprnetwork.com/business-news/195335-dukhan-bank-announces-the-successful-issuance-of-usd-500-million-senior-sukuk"
+      },
+      {
+        "label": "Islamic Finance Daily Brief, Dec 1 2026",
+        "url": "https://islamicfintech.org/editions/2026-12-01.html"
+      }
+    ],
+    "first_mentioned": "2026-12-01",
+    "edition": "editions/2026-12-01.html"
+  },
+  {
+    "name": "Qatar Financial Centre",
+    "type": "company",
+    "website": "https://www.qfc.qa",
+    "description": "Qatar's onshore business and financial centre in Doha, with its own legal, tax, and regulatory framework for registered firms. Example: Qatari banks moved their sukuk issuance vehicles into the QFC in November 2026.",
+    "sources": [
+      {
+        "label": "Qatar Financial Centre — About",
+        "url": "https://www.qfc.qa/en/about-us/"
+      },
+      {
+        "label": "Islamic Finance Daily Brief, Dec 1 2026",
+        "url": "https://islamicfintech.org/editions/2026-12-01.html"
+      }
+    ],
+    "first_mentioned": "2026-12-01",
+    "edition": "editions/2026-12-01.html"
+  },
+  {
+    "name": "Qatar Islamic Bank",
+    "type": "company",
+    "website": "https://www.qib.com.qa",
+    "description": "Qatar's first Islamic bank, founded in 1982 and the country's largest Islamic bank. Example: its sukuk trustee vehicle QIB Sukuk LLC moved from the Cayman Islands to the Qatar Financial Centre in November 2026.",
+    "sources": [
+      {
+        "label": "Qatar Islamic Bank — Our story",
+        "url": "https://www.qib.com.qa/en/about-us/our-story"
+      },
+      {
+        "label": "QIB Sukuk LLC RNS announcement, Nov 26 2026",
+        "url": "https://www.sharecompare.co.uk/rns/implementation-date-announcement-dcacu0wmulobpiv.html"
+      },
+      {
+        "label": "Islamic Finance Daily Brief, Dec 1 2026",
+        "url": "https://islamicfintech.org/editions/2026-12-01.html"
+      }
+    ],
+    "first_mentioned": "2026-12-01",
+    "edition": "editions/2026-12-01.html"
+  },
+  {
+    "name": "Foresters Financial",
+    "type": "company",
+    "website": "https://www.foresters.com",
+    "description": "A member-owned financial services group selling Shariah ISAs in the UK through Forester Life Limited. Example: its Shariah Stocks and Shares, Lifetime, and Junior ISAs all hold one Schroders Islamic equity fund.",
+    "sources": [
+      {
+        "label": "Islamic Finance Guru — Foresters Shariah ISA Review",
+        "url": "https://www.islamicfinanceguru.com/articles/foresters-shariah-isa-review"
+      },
+      {
+        "label": "Islamic Finance Daily Brief, Dec 1 2026",
+        "url": "https://islamicfintech.org/editions/2026-12-01.html"
+      }
+    ],
+    "first_mentioned": "2026-12-01",
+    "edition": "editions/2026-12-01.html"
+  },
+  {
+    "name": "Schroders",
+    "type": "company",
+    "website": "https://www.schroders.com",
+    "description": "A global asset manager founded in 1804 that runs investment funds for institutions and individuals. Example: its Schroder Islamic Global Equity Fund sits inside the Foresters Shariah ISAs.",
+    "sources": [
+      {
+        "label": "Islamic Finance Guru — Foresters Shariah ISA Review",
+        "url": "https://www.islamicfinanceguru.com/articles/foresters-shariah-isa-review"
+      },
+      {
+        "label": "Islamic Finance Daily Brief, Dec 1 2026",
+        "url": "https://islamicfintech.org/editions/2026-12-01.html"
+      }
+    ],
+    "first_mentioned": "2026-12-01",
+    "edition": "editions/2026-12-01.html"
+  },
+  {
+    "name": "Nusuk",
+    "type": "company",
+    "website": "https://hajj.nusuk.sa",
+    "description": "Saudi Arabia's official platform for Hajj registration, package booking, and payment. Example: US pilgrims register, fund an eWallet, and book packages on Nusuk for Hajj 2027.",
+    "sources": [
+      {
+        "label": "Zoya — How to Save for Hajj from the US",
+        "url": "https://blog.zoya.finance/how-to-save-for-hajj/"
+      },
+      {
+        "label": "Islamic Finance Daily Brief, Dec 1 2026",
+        "url": "https://islamicfintech.org/editions/2026-12-01.html"
+      }
+    ],
+    "first_mentioned": "2026-12-01",
+    "edition": "editions/2026-12-01.html"
+  },
+  {
+    "name": "AJ Bell",
+    "type": "company",
+    "website": "https://www.ajbell.co.uk",
+    "description": "A UK investment platform offering ISAs and fund dealing for retail investors. Example: it offers the Schroder Islamic Global Equity Fund inside ISA, Lifetime ISA, and Junior ISA wrappers.",
+    "sources": [
+      {
+        "label": "Islamic Finance Guru — Foresters Shariah ISA Review",
+        "url": "https://www.islamicfinanceguru.com/articles/foresters-shariah-isa-review"
+      },
+      {
+        "label": "Islamic Finance Daily Brief, Dec 1 2026",
+        "url": "https://islamicfintech.org/editions/2026-12-01.html"
+      }
+    ],
+    "first_mentioned": "2026-12-01",
+    "edition": "editions/2026-12-01.html"
+  },
+  {
+    "name": "Hargreaves Lansdown",
+    "type": "company",
+    "website": "https://www.hl.co.uk",
+    "description": "A UK investment platform offering ISAs, pensions, and fund dealing. Example: it offers the Schroder Islamic Global Equity Fund inside ISA and Lifetime ISA wrappers.",
+    "sources": [
+      {
+        "label": "Islamic Finance Guru — Foresters Shariah ISA Review",
+        "url": "https://www.islamicfinanceguru.com/articles/foresters-shariah-isa-review"
+      },
+      {
+        "label": "Islamic Finance Daily Brief, Dec 1 2026",
+        "url": "https://islamicfintech.org/editions/2026-12-01.html"
+      }
+    ],
+    "first_mentioned": "2026-12-01",
+    "edition": "editions/2026-12-01.html"
+  },
+  {
+    "name": "InvestEngine",
+    "type": "company",
+    "website": "https://investengine.com",
+    "description": "A UK investment platform offering ISA investing in ETFs with no account or trading fees. Example: halal investors use it to hold Shariah index ETFs charging 0.30 per cent a year.",
+    "sources": [
+      {
+        "label": "Islamic Finance Guru — Foresters Shariah ISA Review",
+        "url": "https://www.islamicfinanceguru.com/articles/foresters-shariah-isa-review"
+      },
+      {
+        "label": "Islamic Finance Daily Brief, Dec 1 2026",
+        "url": "https://islamicfintech.org/editions/2026-12-01.html"
+      }
+    ],
+    "first_mentioned": "2026-12-01",
+    "edition": "editions/2026-12-01.html"
+  },
+  {
+    "name": "Redomiciliation",
+    "type": "concept",
+    "website": null,
+    "description": "Moving a company's legal home from one jurisdiction to another while keeping the same company and contracts in force. Example: Dukhan Bank moved its sukuk issuance vehicle from the Cayman Islands to the Qatar Financial Centre in 2026.",
+    "sources": [
+      {
+        "label": "Qatar PR Network — Dukhan Bank $500m senior sukuk",
+        "url": "https://www.qatarprnetwork.com/business-news/195335-dukhan-bank-announces-the-successful-issuance-of-usd-500-million-senior-sukuk"
+      },
+      {
+        "label": "Islamic Finance Daily Brief, Dec 1 2026",
+        "url": "https://islamicfintech.org/editions/2026-12-01.html"
+      }
+    ],
+    "first_mentioned": "2026-12-01",
+    "edition": "editions/2026-12-01.html"
+  },
+  {
+    "name": "Trust certificate",
+    "type": "concept",
+    "website": null,
+    "description": "The certificate a sukuk vehicle issues to investors, representing their share in the underlying contracts and assets. Example: Dukhan Bank's vehicle issued trust certificates under a $3 billion programme.",
+    "sources": [
+      {
+        "label": "Islamic Finance News — Dukhan Bank floats sukuk",
+        "url": "https://www.islamicfinancenews.com/dukhan-bank-floats-sukuk.html"
+      },
+      {
+        "label": "Islamic Finance Daily Brief, Dec 1 2026",
+        "url": "https://islamicfintech.org/editions/2026-12-01.html"
+      }
+    ],
+    "first_mentioned": "2026-12-01",
+    "edition": "editions/2026-12-01.html"
+  },
+  {
+    "name": "Redemption gate",
+    "type": "concept",
+    "website": null,
+    "description": "A fund rule limiting how much investors can withdraw in one cycle, used when holdings turn hard to sell. Example: two AmanahRaya Shariah funds capped redemptions at 5 per cent of units per cycle after the Zetrix sukuk default.",
+    "sources": [
+      {
+        "label": "KLSE Screener — Bintulu Port paper loss",
+        "url": "https://www.klsescreener.com/v2/news/view/1837139/bintulu-port-flags-rm147-9m-paper-loss-from-zetrix-ai-linked-unit-trusts"
+      },
+      {
+        "label": "Islamic Finance Daily Brief, Dec 1 2026",
+        "url": "https://islamicfintech.org/editions/2026-12-01.html"
+      }
+    ],
+    "first_mentioned": "2026-12-01",
+    "edition": "editions/2026-12-01.html"
+  },
+  {
+    "name": "Junior ISA",
+    "type": "concept",
+    "website": null,
+    "description": "A UK tax-free savings account for a child, taking up to £9,000 a year and locked until the child turns 18. Example: Foresters sells a Shariah Junior ISA from £10 a month holding a Schroders Islamic equity fund.",
+    "sources": [
+      {
+        "label": "Islamic Finance Guru — Foresters Shariah ISA Review",
+        "url": "https://www.islamicfinanceguru.com/articles/foresters-shariah-isa-review"
+      },
+      {
+        "label": "Islamic Finance Daily Brief, Dec 1 2026",
+        "url": "https://islamicfintech.org/editions/2026-12-01.html"
+      }
+    ],
+    "first_mentioned": "2026-12-01",
+    "edition": "editions/2026-12-01.html"
+  },
+  {
+    "name": "Hajj",
+    "type": "concept",
+    "website": null,
+    "description": "The annual pilgrimage to Makkah, obligatory once for a Muslim who has the physical and financial ability to make the journey. Example: US pilgrims save toward package costs of roughly $10,400 to $12,300 for Hajj 2027.",
+    "sources": [
+      {
+        "label": "Zoya — How to Save for Hajj from the US",
+        "url": "https://blog.zoya.finance/how-to-save-for-hajj/"
+      },
+      {
+        "label": "Islamic Finance Daily Brief, Dec 1 2026",
+        "url": "https://islamicfintech.org/editions/2026-12-01.html"
+      }
+    ],
+    "first_mentioned": "2026-12-01",
+    "edition": "editions/2026-12-01.html"
+  },
+  {
+    "name": "FDIC",
+    "type": "concept",
+    "website": null,
+    "description": "The Federal Deposit Insurance Corporation, the US body insuring bank deposits up to $250,000 per depositor, per bank, per ownership category. Example: halal savings at Stearns Bank, UIF, and Bank of Whittier sit inside FDIC-insured banks.",
+    "sources": [
+      {
+        "label": "Zoya — halal savings accounts compared",
+        "url": "https://blog.zoya.finance/halal-savings-accounts/"
+      },
+      {
+        "label": "Islamic Finance Daily Brief, Dec 1 2026",
+        "url": "https://islamicfintech.org/editions/2026-12-01.html"
+      }
+    ],
+    "first_mentioned": "2026-12-01",
+    "edition": "editions/2026-12-01.html"
+  },
+  {
+    "name": "Expected periodic distribution",
+    "type": "concept",
+    "website": null,
+    "description": "The profit amount a sukuk wakalah aims to pay investors each period from asset performance, stated as expected because returns come from the assets. Example: Zetrix AI missed nominal value and expected periodic distribution payments due Nov 30, 2026.",
+    "sources": [
+      {
+        "label": "KLSE Screener — Zetrix misses RM2.87mil sukuk payments",
+        "url": "https://www.klsescreener.com/v2/news/view/1838402/Zetrix_AI_misses_RM2_87mil_sukuk_payments_adding_to_earlier_payment_default"
+      },
+      {
+        "label": "Islamic Finance Daily Brief, Dec 1 2026",
+        "url": "https://islamicfintech.org/editions/2026-12-01.html"
+      }
+    ],
+    "first_mentioned": "2026-12-01",
+    "edition": "editions/2026-12-01.html"
+  },
+  {
+    "name": "Sukuk default",
+    "type": "concept",
+    "website": null,
+    "description": "A sukuk issuer failing to pay amounts due to certificate holders, triggering suspension, rating cuts, and recovery steps. Example: Zetrix AI's missed payments led MARC to cut its RM2 billion sukuk programme to D-IS, the default grade.",
+    "sources": [
+      {
+        "label": "KLSE Screener — Zetrix misses RM2.87mil sukuk payments",
+        "url": "https://www.klsescreener.com/v2/news/view/1838402/Zetrix_AI_misses_RM2_87mil_sukuk_payments_adding_to_earlier_payment_default"
+      },
+      {
+        "label": "Islamic Finance Daily Brief, Dec 1 2026",
+        "url": "https://islamicfintech.org/editions/2026-12-01.html"
+      }
+    ],
+    "first_mentioned": "2026-12-01",
+    "edition": "editions/2026-12-01.html"
   }
 ]

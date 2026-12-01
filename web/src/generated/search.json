@@ -384,6 +384,12 @@
   "excerpt": "Nov 30: is stock lending halal, and how Islamic income funds pay regular returns in Australia — plus the checks before you lend your shares."
  },
  {
+  "title": "Islamic Finance News: Sukuk Default, Hajj, Shariah ISA",
+  "url": "/editions/2026-12-01.html",
+  "type": "Newsletter edition",
+  "excerpt": "Dec 1: Zetrix misses sukuk payments and Qatar moves sukuk vehicles home — plus saving for Hajj 2027 in the USA and what a UK Shariah ISA costs."
+ },
+ {
   "title": "Experiment: asking AI to value stocks like Buffett and Graham",
   "url": "/lab/ai-persona-stock-analysis.html",
   "type": "Post",
@@ -2680,5 +2686,107 @@
   "url": "/glossary/index.html#sipc",
   "type": "Glossary: concept",
   "excerpt": "The Securities Investor Protection Corporation, the US body that protects brokerage customers if a broker fails. Shares out on loan may sit outside that protect"
+ },
+ {
+  "title": "Dukhan Bank",
+  "url": "/glossary/index.html#dukhan-bank",
+  "type": "Glossary: company",
+  "excerpt": "A Qatari Islamic bank based in Lusail that issues sukuk to fund its business. Example: it sold a $500 million five-year sukuk on Nov 30, 2026 through a vehicle "
+ },
+ {
+  "title": "Qatar Financial Centre",
+  "url": "/glossary/index.html#qatar-financial-centre",
+  "type": "Glossary: company",
+  "excerpt": "Qatar's onshore business and financial centre in Doha, with its own legal, tax, and regulatory framework for registered firms. Example: Qatari banks moved their"
+ },
+ {
+  "title": "Qatar Islamic Bank",
+  "url": "/glossary/index.html#qatar-islamic-bank",
+  "type": "Glossary: company",
+  "excerpt": "Qatar's first Islamic bank, founded in 1982 and the country's largest Islamic bank. Example: its sukuk trustee vehicle QIB Sukuk LLC moved from the Cayman Islan"
+ },
+ {
+  "title": "Foresters Financial",
+  "url": "/glossary/index.html#foresters-financial",
+  "type": "Glossary: company",
+  "excerpt": "A member-owned financial services group selling Shariah ISAs in the UK through Forester Life Limited. Example: its Shariah Stocks and Shares, Lifetime, and Juni"
+ },
+ {
+  "title": "Schroders",
+  "url": "/glossary/index.html#schroders",
+  "type": "Glossary: company",
+  "excerpt": "A global asset manager founded in 1804 that runs investment funds for institutions and individuals. Example: its Schroder Islamic Global Equity Fund sits inside"
+ },
+ {
+  "title": "Nusuk",
+  "url": "/glossary/index.html#nusuk",
+  "type": "Glossary: company",
+  "excerpt": "Saudi Arabia's official platform for Hajj registration, package booking, and payment. Example: US pilgrims register, fund an eWallet, and book packages on Nusuk"
+ },
+ {
+  "title": "AJ Bell",
+  "url": "/glossary/index.html#aj-bell",
+  "type": "Glossary: company",
+  "excerpt": "A UK investment platform offering ISAs and fund dealing for retail investors. Example: it offers the Schroder Islamic Global Equity Fund inside ISA, Lifetime IS"
+ },
+ {
+  "title": "Hargreaves Lansdown",
+  "url": "/glossary/index.html#hargreaves-lansdown",
+  "type": "Glossary: company",
+  "excerpt": "A UK investment platform offering ISAs, pensions, and fund dealing. Example: it offers the Schroder Islamic Global Equity Fund inside ISA and Lifetime ISA wrapp"
+ },
+ {
+  "title": "InvestEngine",
+  "url": "/glossary/index.html#investengine",
+  "type": "Glossary: company",
+  "excerpt": "A UK investment platform offering ISA investing in ETFs with no account or trading fees. Example: halal investors use it to hold Shariah index ETFs charging 0.3"
+ },
+ {
+  "title": "Redomiciliation",
+  "url": "/glossary/index.html#redomiciliation",
+  "type": "Glossary: concept",
+  "excerpt": "Moving a company's legal home from one jurisdiction to another while keeping the same company and contracts in force. Example: Dukhan Bank moved its sukuk issua"
+ },
+ {
+  "title": "Trust certificate",
+  "url": "/glossary/index.html#trust-certificate",
+  "type": "Glossary: concept",
+  "excerpt": "The certificate a sukuk vehicle issues to investors, representing their share in the underlying contracts and assets. Example: Dukhan Bank's vehicle issued trus"
+ },
+ {
+  "title": "Redemption gate",
+  "url": "/glossary/index.html#redemption-gate",
+  "type": "Glossary: concept",
+  "excerpt": "A fund rule limiting how much investors can withdraw in one cycle, used when holdings turn hard to sell. Example: two AmanahRaya Shariah funds capped redemption"
+ },
+ {
+  "title": "Junior ISA",
+  "url": "/glossary/index.html#junior-isa",
+  "type": "Glossary: concept",
+  "excerpt": "A UK tax-free savings account for a child, taking up to £9,000 a year and locked until the child turns 18. Example: Foresters sells a Shariah Junior ISA from £1"
+ },
+ {
+  "title": "Hajj",
+  "url": "/glossary/index.html#hajj",
+  "type": "Glossary: concept",
+  "excerpt": "The annual pilgrimage to Makkah, obligatory once for a Muslim who has the physical and financial ability to make the journey. Example: US pilgrims save toward p"
+ },
+ {
+  "title": "FDIC",
+  "url": "/glossary/index.html#fdic",
+  "type": "Glossary: concept",
+  "excerpt": "The Federal Deposit Insurance Corporation, the US body insuring bank deposits up to $250,000 per depositor, per bank, per ownership category. Example: halal sav"
+ },
+ {
+  "title": "Expected periodic distribution",
+  "url": "/glossary/index.html#expected-periodic-distribution",
+  "type": "Glossary: concept",
+  "excerpt": "The profit amount a sukuk wakalah aims to pay investors each period from asset performance, stated as expected because returns come from the assets. Example: Ze"
+ },
+ {
+  "title": "Sukuk default",
+  "url": "/glossary/index.html#sukuk-default",
+  "type": "Glossary: concept",
+  "excerpt": "A sukuk issuer failing to pay amounts due to certificate holders, triggering suspension, rating cuts, and recovery steps. Example: Zetrix AI's missed payments l"
  }
 ]
