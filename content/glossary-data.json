@@ -5319,5 +5319,229 @@
     ],
     "first_mentioned": "2026-12-01",
     "edition": "editions/2026-12-01.html"
+  },
+  {
+    "name": "BitGo",
+    "type": "company",
+    "website": "https://www.bitgo.com",
+    "description": "A US digital asset company that holds Bitcoin and other crypto assets in custody for funds and institutions. Its trust bank, BitGo Bank & Trust, holds the Bitcoin behind the Halogen Shariah Bitcoin ETF in segregated custody.",
+    "sources": [
+      {
+        "label": "BitGo official website",
+        "url": "https://www.bitgo.com"
+      },
+      {
+        "label": "BitGo and Halogen Capital listing announcement, Dec 2, 2026",
+        "url": "https://www.bitgo.com/press/halogen-capital-launches-malaysias-first-shariah-compliant-spot-bitcoin-etf/"
+      }
+    ],
+    "first_mentioned": "2026-12-02",
+    "edition": "editions/2026-12-02.html"
+  },
+  {
+    "name": "Bursa Malaysia",
+    "type": "company",
+    "website": "https://www.bursamalaysia.com",
+    "description": "Malaysia's stock exchange, where shares and exchange-traded funds list and trade. The Halogen Shariah Bitcoin ETF listed on its Main Market on December 2, 2026.",
+    "sources": [
+      {
+        "label": "Bursa Malaysia official website",
+        "url": "https://www.bursamalaysia.com"
+      },
+      {
+        "label": "BitGo and Halogen Capital listing announcement, Dec 2, 2026",
+        "url": "https://www.bitgo.com/press/halogen-capital-launches-malaysias-first-shariah-compliant-spot-bitcoin-etf/"
+      }
+    ],
+    "first_mentioned": "2026-12-02",
+    "edition": "editions/2026-12-02.html"
+  },
+  {
+    "name": "Securities Commission Malaysia",
+    "type": "company",
+    "website": "https://www.sc.com.my",
+    "description": "Malaysia's capital market regulator. Its Shariah Advisory Council decides Shariah questions for Malaysia's capital market, and it introduced the digital currency ETF framework in March 2026.",
+    "sources": [
+      {
+        "label": "Securities Commission Malaysia official website",
+        "url": "https://www.sc.com.my"
+      },
+      {
+        "label": "Shariah Advisory Council resolutions",
+        "url": "https://www.sc.com.my/development/icm/shariah/resolutions-of-the-shariah-advisory-council-of-the-sc?ref=blog.zoya.finance"
+      }
+    ],
+    "first_mentioned": "2026-12-02",
+    "edition": "editions/2026-12-02.html"
+  },
+  {
+    "name": "Vanguard",
+    "type": "company",
+    "website": "https://investor.vanguard.com",
+    "description": "A large US investment company that runs mutual funds and exchange-traded funds, including funds tracking the S&P 500 index. Its funds appear in many US workplace retirement plans.",
+    "sources": [
+      {
+        "label": "Vanguard official website",
+        "url": "https://investor.vanguard.com"
+      },
+      {
+        "label": "Zoya, Is My 401(k) Plan Halal, updated Nov 24, 2026",
+        "url": "https://blog.zoya.finance/is-my-401k-plan-halal/"
+      }
+    ],
+    "first_mentioned": "2026-12-02",
+    "edition": "editions/2026-12-02.html"
+  },
+  {
+    "name": "Bitcoin",
+    "type": "concept",
+    "description": "A digital currency that runs on a shared computer network with a fixed supply limit and no central bank. Holders keep it in a digital wallet or through a custodian, and its price moves on global exchanges around the clock.",
+    "sources": [
+      {
+        "label": "Halogen Shariah Bitcoin ETF fund page",
+        "url": "https://halogen.my/etf/halogen-shariah-bitcoin-etf"
+      },
+      {
+        "label": "Zoya, Are NFTs Halal or Haram, updated Nov 6, 2026",
+        "url": "https://blog.zoya.finance/are-nfts-halal/"
+      }
+    ],
+    "first_mentioned": "2026-12-02",
+    "edition": "editions/2026-12-02.html"
+  },
+  {
+    "name": "FTSE Bitcoin Index",
+    "type": "concept",
+    "description": "A published number that tracks the price of Bitcoin over a set window each day. The Halogen fund aims to move with the FTSE Bitcoin Index measured over one hour up to 5pm Malaysia time, so a 10 per cent rise in the index should lift the fund value by about 10 per cent before fees.",
+    "sources": [
+      {
+        "label": "Halogen Shariah Bitcoin ETF fund page",
+        "url": "https://halogen.my/etf/halogen-shariah-bitcoin-etf"
+      }
+    ],
+    "first_mentioned": "2026-12-02",
+    "edition": "editions/2026-12-02.html"
+  },
+  {
+    "name": "Custodian",
+    "type": "concept",
+    "description": "A firm that holds assets safely for a fund's investors, separate from the fund manager's own money. BitGo Bank & Trust holds the Bitcoin for the Halogen fund while Halogen manages the fund.",
+    "sources": [
+      {
+        "label": "BitGo and Halogen Capital listing announcement, Dec 2, 2026",
+        "url": "https://www.bitgo.com/press/halogen-capital-launches-malaysias-first-shariah-compliant-spot-bitcoin-etf/"
+      }
+    ],
+    "first_mentioned": "2026-12-02",
+    "edition": "editions/2026-12-02.html"
+  },
+  {
+    "name": "Participating dealer",
+    "type": "concept",
+    "description": "A firm approved to create and redeem ETF units directly with the fund manager in large blocks. For the Halogen fund the block is 50,000 units, worth $50,000 at the $1.00 issue price, while ordinary investors trade smaller lots on the exchange.",
+    "sources": [
+      {
+        "label": "Halogen Shariah Bitcoin ETF fund page",
+        "url": "https://halogen.my/etf/halogen-shariah-bitcoin-etf"
+      }
+    ],
+    "first_mentioned": "2026-12-02",
+    "edition": "editions/2026-12-02.html"
+  },
+  {
+    "name": "Central Depository System",
+    "type": "concept",
+    "description": "The Malaysian account system that holds listed securities for investors. ETF units bought on Bursa Malaysia sit in the investor's Central Depository System account in the same way as shares.",
+    "sources": [
+      {
+        "label": "Halogen Shariah Bitcoin ETF fund page",
+        "url": "https://halogen.my/etf/halogen-shariah-bitcoin-etf"
+      }
+    ],
+    "first_mentioned": "2026-12-02",
+    "edition": "editions/2026-12-02.html"
+  },
+  {
+    "name": "Net asset value",
+    "type": "concept",
+    "description": "The value of everything a fund holds, divided by the number of units, giving a per-unit value. Comparing an ETF's traded price with its net asset value shows whether buyers pay above or below the value of the holdings.",
+    "sources": [
+      {
+        "label": "Halogen Shariah Bitcoin ETF fund page",
+        "url": "https://halogen.my/etf/halogen-shariah-bitcoin-etf"
+      }
+    ],
+    "first_mentioned": "2026-12-02",
+    "edition": "editions/2026-12-02.html"
+  },
+  {
+    "name": "Gharar",
+    "type": "concept",
+    "description": "Excessive uncertainty in a contract, such as buying an item whose identity or rights stay unknown until after payment. Scholars treat clear terms and known rights as protection against gharar in a sale.",
+    "sources": [
+      {
+        "label": "Zoya, Are NFTs Halal or Haram, updated Nov 6, 2026",
+        "url": "https://blog.zoya.finance/are-nfts-halal/"
+      }
+    ],
+    "first_mentioned": "2026-12-02",
+    "edition": "editions/2026-12-02.html"
+  },
+  {
+    "name": "401(k)",
+    "type": "concept",
+    "description": "A US workplace retirement account. The employee contributes part of each paycheck before tax, the money invests inside the account, and tax falls due when money comes out in retirement. Many employers add a matching contribution.",
+    "sources": [
+      {
+        "label": "Zoya, Is My 401(k) Plan Halal, updated Nov 24, 2026",
+        "url": "https://blog.zoya.finance/is-my-401k-plan-halal/"
+      }
+    ],
+    "first_mentioned": "2026-12-02",
+    "edition": "editions/2026-12-02.html"
+  },
+  {
+    "name": "Self-directed brokerage account",
+    "type": "concept",
+    "description": "A window inside a workplace retirement plan that lets the employee choose investments beyond the plan's short menu, including Shariah-compliant funds. Money landing in the window sits as cash until the employee invests it.",
+    "sources": [
+      {
+        "label": "Zoya, Is My 401(k) Plan Halal, updated Nov 24, 2026",
+        "url": "https://blog.zoya.finance/is-my-401k-plan-halal/"
+      }
+    ],
+    "first_mentioned": "2026-12-02",
+    "edition": "editions/2026-12-02.html"
+  },
+  {
+    "name": "Employer match",
+    "type": "concept",
+    "description": "Money an employer adds to a worker's retirement account alongside the worker's own contribution, up to a set limit. At a 100 per cent match up to 3 per cent of an $80,000 salary, the worker contributes $2,400 and the employer adds $2,400.",
+    "sources": [
+      {
+        "label": "Zoya, Is My 401(k) Plan Halal, updated Nov 24, 2026",
+        "url": "https://blog.zoya.finance/is-my-401k-plan-halal/"
+      }
+    ],
+    "first_mentioned": "2026-12-02",
+    "edition": "editions/2026-12-02.html"
+  },
+  {
+    "name": "CGS International Securities Malaysia",
+    "type": "company",
+    "website": "https://www.cgsi.com.my",
+    "description": "The participating dealer for the Halogen Shariah Bitcoin ETF. It creates and redeems fund units in blocks of 50,000 through the fund manager.",
+    "sources": [
+      {
+        "label": "CGS International Securities Malaysia official site",
+        "url": "https://www.cgsi.com.my"
+      },
+      {
+        "label": "Fintech News Malaysia, Dec 2, 2026",
+        "url": "https://fintechnews.my/62756/blockchain/halogen-shariah-bitcoin-etf/"
+      }
+    ],
+    "first_mentioned": "2026-12-02",
+    "edition": "editions/2026-12-02.html"
   }
 ]

@@ -971,6 +971,14 @@
   "date": "2026-12-01"
  },
  {
+  "path": "/editions/2026-12-02.html",
+  "kind": "edition",
+  "slug": "2026-12-02",
+  "title": "Islamic Finance News: Shariah Bitcoin ETF, 401(k)",
+  "description": "Dec 2: the first Shariah Bitcoin ETF starts trading in Malaysia — plus split scholarly rulings on Bitcoin and making a US workplace 401(k) halal.",
+  "date": "2026-12-02"
+ },
+ {
   "path": "/events.html",
   "kind": "page",
   "slug": "events",

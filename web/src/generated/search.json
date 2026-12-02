@@ -390,6 +390,12 @@
   "excerpt": "Dec 1: Zetrix misses sukuk payments and Qatar moves sukuk vehicles home — plus saving for Hajj 2027 in the USA and what a UK Shariah ISA costs."
  },
  {
+  "title": "Islamic Finance News: Shariah Bitcoin ETF, 401(k)",
+  "url": "/editions/2026-12-02.html",
+  "type": "Newsletter edition",
+  "excerpt": "Dec 2: the first Shariah Bitcoin ETF starts trading in Malaysia — plus split scholarly rulings on Bitcoin and making a US workplace 401(k) halal."
+ },
+ {
   "title": "Experiment: asking AI to value stocks like Buffett and Graham",
   "url": "/lab/ai-persona-stock-analysis.html",
   "type": "Post",
@@ -2788,5 +2794,95 @@
   "url": "/glossary/index.html#sukuk-default",
   "type": "Glossary: concept",
   "excerpt": "A sukuk issuer failing to pay amounts due to certificate holders, triggering suspension, rating cuts, and recovery steps. Example: Zetrix AI's missed payments l"
+ },
+ {
+  "title": "BitGo",
+  "url": "/glossary/index.html#bitgo",
+  "type": "Glossary: company",
+  "excerpt": "A US digital asset company that holds Bitcoin and other crypto assets in custody for funds and institutions. Its trust bank, BitGo Bank & Trust, holds the Bitco"
+ },
+ {
+  "title": "Bursa Malaysia",
+  "url": "/glossary/index.html#bursa-malaysia",
+  "type": "Glossary: company",
+  "excerpt": "Malaysia's stock exchange, where shares and exchange-traded funds list and trade. The Halogen Shariah Bitcoin ETF listed on its Main Market on December 2, 2026."
+ },
+ {
+  "title": "Securities Commission Malaysia",
+  "url": "/glossary/index.html#securities-commission-malaysia",
+  "type": "Glossary: company",
+  "excerpt": "Malaysia's capital market regulator. Its Shariah Advisory Council decides Shariah questions for Malaysia's capital market, and it introduced the digital currenc"
+ },
+ {
+  "title": "Vanguard",
+  "url": "/glossary/index.html#vanguard",
+  "type": "Glossary: company",
+  "excerpt": "A large US investment company that runs mutual funds and exchange-traded funds, including funds tracking the S&P 500 index. Its funds appear in many US workplac"
+ },
+ {
+  "title": "Bitcoin",
+  "url": "/glossary/index.html#bitcoin",
+  "type": "Glossary: concept",
+  "excerpt": "A digital currency that runs on a shared computer network with a fixed supply limit and no central bank. Holders keep it in a digital wallet or through a custod"
+ },
+ {
+  "title": "FTSE Bitcoin Index",
+  "url": "/glossary/index.html#ftse-bitcoin-index",
+  "type": "Glossary: concept",
+  "excerpt": "A published number that tracks the price of Bitcoin over a set window each day. The Halogen fund aims to move with the FTSE Bitcoin Index measured over one hour"
+ },
+ {
+  "title": "Custodian",
+  "url": "/glossary/index.html#custodian",
+  "type": "Glossary: concept",
+  "excerpt": "A firm that holds assets safely for a fund's investors, separate from the fund manager's own money. BitGo Bank & Trust holds the Bitcoin for the Halogen fund wh"
+ },
+ {
+  "title": "Participating dealer",
+  "url": "/glossary/index.html#participating-dealer",
+  "type": "Glossary: concept",
+  "excerpt": "A firm approved to create and redeem ETF units directly with the fund manager in large blocks. For the Halogen fund the block is 50,000 units, worth $50,000 at "
+ },
+ {
+  "title": "Central Depository System",
+  "url": "/glossary/index.html#central-depository-system",
+  "type": "Glossary: concept",
+  "excerpt": "The Malaysian account system that holds listed securities for investors. ETF units bought on Bursa Malaysia sit in the investor's Central Depository System acco"
+ },
+ {
+  "title": "Net asset value",
+  "url": "/glossary/index.html#net-asset-value",
+  "type": "Glossary: concept",
+  "excerpt": "The value of everything a fund holds, divided by the number of units, giving a per-unit value. Comparing an ETF's traded price with its net asset value shows wh"
+ },
+ {
+  "title": "Gharar",
+  "url": "/glossary/index.html#gharar",
+  "type": "Glossary: concept",
+  "excerpt": "Excessive uncertainty in a contract, such as buying an item whose identity or rights stay unknown until after payment. Scholars treat clear terms and known righ"
+ },
+ {
+  "title": "401(k)",
+  "url": "/glossary/index.html#401-k",
+  "type": "Glossary: concept",
+  "excerpt": "A US workplace retirement account. The employee contributes part of each paycheck before tax, the money invests inside the account, and tax falls due when money"
+ },
+ {
+  "title": "Self-directed brokerage account",
+  "url": "/glossary/index.html#self-directed-brokerage-account",
+  "type": "Glossary: concept",
+  "excerpt": "A window inside a workplace retirement plan that lets the employee choose investments beyond the plan's short menu, including Shariah-compliant funds. Money lan"
+ },
+ {
+  "title": "Employer match",
+  "url": "/glossary/index.html#employer-match",
+  "type": "Glossary: concept",
+  "excerpt": "Money an employer adds to a worker's retirement account alongside the worker's own contribution, up to a set limit. At a 100 per cent match up to 3 per cent of "
+ },
+ {
+  "title": "CGS International Securities Malaysia",
+  "url": "/glossary/index.html#cgs-international-securities-malaysia",
+  "type": "Glossary: company",
+  "excerpt": "The participating dealer for the Halogen Shariah Bitcoin ETF. It creates and redeems fund units in blocks of 50,000 through the fund manager."
  }
 ]
