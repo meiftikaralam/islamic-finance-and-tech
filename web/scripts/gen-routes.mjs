@@ -2,7 +2,7 @@
 // Scans content/ and writes src/generated/routes.json + src/generated/search.json.
 // Run: npm run gen:routes  (also runs automatically before prerender)
 import { readdirSync, readFileSync, mkdirSync, writeFileSync } from "fs";
-import { join, basename } from "path";
+import { join, basename, dirname } from "path";
 import matter from "gray-matter";
 
 const ROOT = new URL("../..", import.meta.url).pathname;
@@ -44,7 +44,7 @@ const statics = [
     "Companies and concepts from the daily newsletter, explained in simple words: Islamic banks, fintech firms, sukuk, takaful, and the key terms behind them."],
 ];
 for (const [path, kind, title, description] of statics) {
-  const slug = kind === "page" ? basename(path, ".html") : undefined;
+  const slug = kind === "page" ? (basename(path, ".html") === "index" ? basename(dirname(path)) : basename(path, ".html")) : undefined;
   routes.push({ path, kind, slug, title, description });
   addSearch(title, path, "Page", description);
 }

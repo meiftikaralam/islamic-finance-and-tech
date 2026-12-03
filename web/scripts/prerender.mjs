@@ -30,6 +30,7 @@ function headFor(r) {
     description: r.description,
     author: { "@type": "Person", name: "Iftikar" },
     publisher: { "@type": "Organization", name: "Islamic Finance and Technology" },
+    image: SITE_URL + "/og-image.png",
     ...(r.date ? { datePublished: r.date } : {}),
   };
   const websiteLd = {
@@ -49,8 +50,12 @@ function headFor(r) {
     `<meta property="og:description" content="${desc}">`,
     `<meta property="og:type" content="${isArticle ? "article" : "website"}">`,
     `<meta property="og:url" content="${url}">`,
+    `<meta property="og:image" content="${SITE_URL}/og-image.png">`,
+    `<meta property="og:image:width" content="1200">`,
+    `<meta property="og:image:height" content="630">`,
     `<link rel="alternate" type="application/rss+xml" title="Islamic Finance and Technology — RSS" href="${SITE_URL}/feed.xml">`,
-    `<meta name="twitter:card" content="summary">`,
+    `<meta name="twitter:card" content="summary_large_image">`,
+    `<meta name="twitter:image" content="${SITE_URL}/og-image.png">`,
     `<meta name="twitter:title" content="${title}">`,
     `<meta name="twitter:description" content="${desc}">`,
     `<script type="application/ld+json">${JSON.stringify(jsonLd)}</script>`,
