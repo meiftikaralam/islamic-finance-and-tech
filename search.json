@@ -396,6 +396,12 @@
   "excerpt": "Dec 2: the first Shariah Bitcoin ETF starts trading in Malaysia — plus split scholarly rulings on Bitcoin and making a US workplace 401(k) halal."
  },
  {
+  "title": "Islamic Finance News: Bitcoin ETF NAV, Supply Chain Finance",
+  "url": "/editions/2026-12-03.html",
+  "type": "Newsletter edition",
+  "excerpt": "Dec 3: the Shariah Bitcoin ETF publishes its first NAV — plus Islamic supply chain finance for healthcare suppliers in Malaysia."
+ },
+ {
   "title": "Experiment: asking AI to value stocks like Buffett and Graham",
   "url": "/lab/ai-persona-stock-analysis.html",
   "type": "Post",
@@ -2884,5 +2890,29 @@
   "url": "/glossary/index.html#cgs-international-securities-malaysia",
   "type": "Glossary: company",
   "excerpt": "The participating dealer for the Halogen Shariah Bitcoin ETF. It creates and redeems fund units in blocks of 50,000 through the fund manager."
+ },
+ {
+  "title": "Premium and discount",
+  "url": "/glossary/index.html#premium-and-discount",
+  "type": "Glossary: concept",
+  "excerpt": "The gap between an ETF's traded price and its net asset value, the per-unit value of what the fund holds. A price above that value is a premium and a price belo"
+ },
+ {
+  "title": "Bank Islam Malaysia Berhad",
+  "url": "/glossary/index.html#bank-islam-malaysia-berhad",
+  "type": "Glossary: company",
+  "excerpt": "A Malaysian Islamic bank founded in 1983 and listed on Bursa Malaysia, Malaysia's stock exchange. In December 2026 it joined Pharmaniaga and CapBay in an Islami"
+ },
+ {
+  "title": "Pharmaniaga",
+  "url": "/glossary/index.html#pharmaniaga",
+  "type": "Glossary: company",
+  "excerpt": "A Malaysian healthcare supply group that manufactures and distributes medicines and medical products to hospitals and clinics. Its logistics arm is the anchor b"
+ },
+ {
+  "title": "CapBay",
+  "url": "/glossary/index.html#capbay",
+  "type": "Glossary: company",
+  "excerpt": "A Malaysian digital financing platform registered with the Securities Commission Malaysia as a peer-to-peer operator, where investors fund financing for busines"
  }
 ]

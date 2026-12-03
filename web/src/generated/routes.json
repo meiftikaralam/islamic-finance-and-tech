@@ -979,6 +979,14 @@
   "date": "2026-12-02"
  },
  {
+  "path": "/editions/2026-12-03.html",
+  "kind": "edition",
+  "slug": "2026-12-03",
+  "title": "Islamic Finance News: Bitcoin ETF NAV, Supply Chain Finance",
+  "description": "Dec 3: the Shariah Bitcoin ETF publishes its first NAV — plus Islamic supply chain finance for healthcare suppliers in Malaysia.",
+  "date": "2026-12-03"
+ },
+ {
   "path": "/events.html",
   "kind": "page",
   "slug": "events",

@@ -5543,5 +5543,76 @@
     ],
     "first_mentioned": "2026-12-02",
     "edition": "editions/2026-12-02.html"
+  },
+  {
+    "name": "Premium and discount",
+    "type": "concept",
+    "description": "The gap between an ETF's traded price and its net asset value, the per-unit value of what the fund holds. A price above that value is a premium and a price below it is a discount. The Halogen Shariah Bitcoin ETF closed its first session at RM4.22 against a value of RM4.1968, a premium of about 0.55 per cent.",
+    "sources": [
+      {
+        "label": "KLSE Screener, BTCETF-MYR net asset value announcement, Dec 2, 2026",
+        "url": "https://www.klsescreener.com/v2/announcements/view/11714884"
+      },
+      {
+        "label": "PR Newswire, Halogen Shariah Bitcoin ETF debuts as Bursa Malaysia's most traded ETF for the day",
+        "url": "https://www.prnewswire.com/apac/news-releases/halogen-shariah-bitcoin-etf-debuts-as-bursa-malaysias-most-traded-etf-for-the-day-302956350.html"
+      }
+    ],
+    "first_mentioned": "2026-12-03",
+    "edition": "editions/2026-12-03.html"
+  },
+  {
+    "name": "Bank Islam Malaysia Berhad",
+    "type": "company",
+    "website": "https://www.bankislam.com/",
+    "description": "A Malaysian Islamic bank founded in 1983 and listed on Bursa Malaysia, Malaysia's stock exchange. In December 2026 it joined Pharmaniaga and CapBay in an Islamic supply chain financing programme for healthcare businesses.",
+    "sources": [
+      {
+        "label": "Bank Islam official site",
+        "url": "https://www.bankislam.com/"
+      },
+      {
+        "label": "Islamic Economy Intelligence Asia, Pharmaniaga suppliers gain Islamic working-capital route, Dec 2, 2026",
+        "url": "https://www.islamiceconomy-intelligence.asia/malaysias-healthcare-smes-to-get-islamic-supply-chain-finance-through/"
+      }
+    ],
+    "first_mentioned": "2026-12-03",
+    "edition": "editions/2026-12-03.html"
+  },
+  {
+    "name": "Pharmaniaga",
+    "type": "company",
+    "website": "https://pharmaniaga.com/",
+    "description": "A Malaysian healthcare supply group that manufactures and distributes medicines and medical products to hospitals and clinics. Its logistics arm is the anchor buyer in a December 2026 Islamic supply chain financing programme with Bank Islam and CapBay.",
+    "sources": [
+      {
+        "label": "Pharmaniaga official site",
+        "url": "https://pharmaniaga.com/"
+      },
+      {
+        "label": "Islamic Economy Intelligence Asia, Pharmaniaga suppliers gain Islamic working-capital route, Dec 2, 2026",
+        "url": "https://www.islamiceconomy-intelligence.asia/malaysias-healthcare-smes-to-get-islamic-supply-chain-finance-through/"
+      }
+    ],
+    "first_mentioned": "2026-12-03",
+    "edition": "editions/2026-12-03.html"
+  },
+  {
+    "name": "CapBay",
+    "type": "company",
+    "website": "https://capbay.com/islamic/",
+    "description": "A Malaysian digital financing platform registered with the Securities Commission Malaysia as a peer-to-peer operator, where investors fund financing for businesses. Its Shariah-compliant SME financing uses commodity murabaha through tawarruq and wakalah agency contracts, with advances of up to 90 per cent of contract value.",
+    "sources": [
+      {
+        "label": "CapBay, Shariah Compliant Supply Chain Financing Solution",
+        "url": "https://capbay.com/islamic/"
+      },
+      {
+        "label": "Islamic Economy Intelligence Asia, Pharmaniaga suppliers gain Islamic working-capital route, Dec 2, 2026",
+        "url": "https://www.islamiceconomy-intelligence.asia/malaysias-healthcare-smes-to-get-islamic-supply-chain-finance-through/"
+      }
+    ],
+    "first_mentioned": "2026-12-03",
+    "edition": "editions/2026-12-03.html"
   }
 ]
