@@ -5614,5 +5614,138 @@
     ],
     "first_mentioned": "2026-12-03",
     "edition": "editions/2026-12-03.html"
+  },
+  {
+    "name": "Kissan Gudam",
+    "type": "company",
+    "website": "https://kissangudam.com/",
+    "description": "A Pakistani crop storage company that stores farm produce in sealed, sensor-monitored units. Its KissanPay platform, built with the digital arm of BankIslami, lets farmers receive Shariah-compliant financing against stored crops.",
+    "sources": [
+      {
+        "label": "Kissan Gudam, platform terms",
+        "url": "https://kissangudam.com/"
+      },
+      {
+        "label": "Haji Sons, Kissan Gudam and aik by BankIslami launch KissanPay, Dec 3, 2026",
+        "url": "https://hajisons.pk/2026/12/03/kissan-gudam-aik-by-bankislami-launch-kissanpay-pakistans-first-shariah-compliant-agri-fintech-platform/"
+      }
+    ],
+    "first_mentioned": "2026-12-04",
+    "edition": "editions/2026-12-04.html"
+  },
+  {
+    "name": "Shahjalal Islami Bank",
+    "type": "company",
+    "website": "https://sjiblbd.com/",
+    "description": "A Bangladeshi Islamic bank offering Shariah-compliant deposits and financing. In December 2026 it launched a monthly Islamic savings scheme that customers open inside the bKash phone app.",
+    "sources": [
+      {
+        "label": "Shahjalal Islami Bank, official site",
+        "url": "https://sjiblbd.com/"
+      },
+      {
+        "label": "BDReports24, Islamic savings scheme from Shahjalal Islami Bank now on bKash, Dec 2, 2026",
+        "url": "https://bdreports24.com/islamic-savings-scheme-from-shahjalal-islami-bank-now-on-bkash/"
+      }
+    ],
+    "first_mentioned": "2026-12-04",
+    "edition": "editions/2026-12-04.html"
+  },
+  {
+    "name": "bKash",
+    "type": "company",
+    "website": "https://www.bkash.com/",
+    "description": "Bangladesh's largest mobile financial service, letting people send money, pay bills, and save through a phone app. Banks use it as a channel to offer savings schemes to customers who already use the app.",
+    "sources": [
+      {
+        "label": "bKash, official site",
+        "url": "https://www.bkash.com/"
+      },
+      {
+        "label": "BD Financial Review, Shahjalal Islami Bank's new bKash DPS, Dec 3, 2026",
+        "url": "https://bdfinancialreview.com/articles/shahjalal-islami-bank-bkash-dps-midland-bank-visa-direct-branchless-banking"
+      }
+    ],
+    "first_mentioned": "2026-12-04",
+    "edition": "editions/2026-12-04.html"
+  },
+  {
+    "name": "BEXIMCO",
+    "type": "company",
+    "website": "https://beximco.com/",
+    "description": "Bangladesh Export Import Company, a Bangladeshi group of companies with textile, pharmaceutical, and power businesses. It issued Bangladesh's first private-sector green sukuk in 2021 to finance solar power projects.",
+    "sources": [
+      {
+        "label": "BEXIMCO, official site",
+        "url": "https://beximco.com/"
+      },
+      {
+        "label": "The Business Standard, BSEC weighs extension of Beximco's Tk3,000cr sukuk, Nov 19, 2026",
+        "url": "https://www.tbsnews.net/economy/stocks/bsec-weighs-extension-beximcos-tk3000cr-sukuk-1608271"
+      }
+    ],
+    "first_mentioned": "2026-12-04",
+    "edition": "editions/2026-12-04.html"
+  },
+  {
+    "name": "Investment Corporation of Bangladesh",
+    "type": "company",
+    "website": "https://www.icb.gov.bd",
+    "description": "A state-owned Bangladeshi investment institution that manages funds and acts as trustee for sukuk and bond holders, holding rights on their behalf. It is trustee of the BEXIMCO green sukuk.",
+    "sources": [
+      {
+        "label": "Investment Corporation of Bangladesh, official site",
+        "url": "https://www.icb.gov.bd"
+      },
+      {
+        "label": "Islamic Finance News, BEXIMCO declares Sukuk payment, Dec 3, 2026",
+        "url": "https://www.islamicfinancenews.com/beximco-declares-sukuk-payment.html"
+      }
+    ],
+    "first_mentioned": "2026-12-04",
+    "edition": "editions/2026-12-04.html"
+  },
+  {
+    "name": "Electronic warehouse receipt",
+    "type": "concept",
+    "description": "A digital record showing that a named quantity of a crop sits in a certified warehouse. The receipt can serve as collateral for financing: a farmer storing wheat worth Rs1,000,000 could receive financing against the receipt while the wheat stays in storage.",
+    "sources": [
+      {
+        "label": "Kissan Gudam, platform terms",
+        "url": "https://kissangudam.com/"
+      },
+      {
+        "label": "TechX, KissanPay agri-fintech gives Pakistani farmers riba-free loans in minutes",
+        "url": "https://techx.pk/kissanpay-agri-fintech-riba-free-loans-pakistani-farmers/"
+      }
+    ],
+    "first_mentioned": "2026-12-04",
+    "edition": "editions/2026-12-04.html"
+  },
+  {
+    "name": "Deposit pension scheme",
+    "type": "concept",
+    "description": "A monthly savings scheme where a customer deposits a fixed amount each month for a set number of months and earns profit on the growing balance. Saving Tk5,000 a month for 24 months builds Tk120,000 in deposits before profit.",
+    "sources": [
+      {
+        "label": "BDReports24, Islamic savings scheme from Shahjalal Islami Bank now on bKash, Dec 2, 2026",
+        "url": "https://bdreports24.com/islamic-savings-scheme-from-shahjalal-islami-bank-now-on-bkash/"
+      }
+    ],
+    "first_mentioned": "2026-12-04",
+    "edition": "editions/2026-12-04.html"
+  },
+  {
+    "name": "Sinking fund",
+    "type": "concept",
+    "description": "Money set aside in stages to repay a debt at maturity. A sukuk that owes Tk2,809 crore at maturity with Tk568 crore in its sinking fund faces a shortfall of Tk2,241 crore.",
+    "sources": [
+      {
+        "label": "Islamic Finance News, BEXIMCO declares Sukuk payment, Dec 3, 2026",
+        "url": "https://www.islamicfinancenews.com/beximco-declares-sukuk-payment.html"
+      }
+    ],
+    "first_mentioned": "2026-12-04",
+    "edition": "editions/2026-12-04.html"
   }
 ]

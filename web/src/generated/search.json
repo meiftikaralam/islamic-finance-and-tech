@@ -402,6 +402,12 @@
   "excerpt": "Dec 3: the Shariah Bitcoin ETF publishes its first NAV — plus Islamic supply chain finance for healthcare suppliers in Malaysia."
  },
  {
+  "title": "Islamic Finance News: Halal Farm Finance, Islamic Savings",
+  "url": "/editions/2026-12-04.html",
+  "type": "Newsletter edition",
+  "excerpt": "Dec 4: halal farm finance in Pakistan — plus Islamic savings in a phone app, a sukuk repayment shortfall, and a UK Islamic bank's software change."
+ },
+ {
   "title": "Experiment: asking AI to value stocks like Buffett and Graham",
   "url": "/lab/ai-persona-stock-analysis.html",
   "type": "Post",
@@ -2914,5 +2920,53 @@
   "url": "/glossary/index.html#capbay",
   "type": "Glossary: company",
   "excerpt": "A Malaysian digital financing platform registered with the Securities Commission Malaysia as a peer-to-peer operator, where investors fund financing for busines"
+ },
+ {
+  "title": "Kissan Gudam",
+  "url": "/glossary/index.html#kissan-gudam",
+  "type": "Glossary: company",
+  "excerpt": "A Pakistani crop storage company that stores farm produce in sealed, sensor-monitored units. Its KissanPay platform, built with the digital arm of BankIslami, l"
+ },
+ {
+  "title": "Shahjalal Islami Bank",
+  "url": "/glossary/index.html#shahjalal-islami-bank",
+  "type": "Glossary: company",
+  "excerpt": "A Bangladeshi Islamic bank offering Shariah-compliant deposits and financing. In December 2026 it launched a monthly Islamic savings scheme that customers open "
+ },
+ {
+  "title": "bKash",
+  "url": "/glossary/index.html#bkash",
+  "type": "Glossary: company",
+  "excerpt": "Bangladesh's largest mobile financial service, letting people send money, pay bills, and save through a phone app. Banks use it as a channel to offer savings sc"
+ },
+ {
+  "title": "BEXIMCO",
+  "url": "/glossary/index.html#beximco",
+  "type": "Glossary: company",
+  "excerpt": "Bangladesh Export Import Company, a Bangladeshi group of companies with textile, pharmaceutical, and power businesses. It issued Bangladesh's first private-sect"
+ },
+ {
+  "title": "Investment Corporation of Bangladesh",
+  "url": "/glossary/index.html#investment-corporation-of-bangladesh",
+  "type": "Glossary: company",
+  "excerpt": "A state-owned Bangladeshi investment institution that manages funds and acts as trustee for sukuk and bond holders, holding rights on their behalf. It is truste"
+ },
+ {
+  "title": "Electronic warehouse receipt",
+  "url": "/glossary/index.html#electronic-warehouse-receipt",
+  "type": "Glossary: concept",
+  "excerpt": "A digital record showing that a named quantity of a crop sits in a certified warehouse. The receipt can serve as collateral for financing: a farmer storing whea"
+ },
+ {
+  "title": "Deposit pension scheme",
+  "url": "/glossary/index.html#deposit-pension-scheme",
+  "type": "Glossary: concept",
+  "excerpt": "A monthly savings scheme where a customer deposits a fixed amount each month for a set number of months and earns profit on the growing balance. Saving Tk5,000 "
+ },
+ {
+  "title": "Sinking fund",
+  "url": "/glossary/index.html#sinking-fund",
+  "type": "Glossary: concept",
+  "excerpt": "Money set aside in stages to repay a debt at maturity. A sukuk that owes Tk2,809 crore at maturity with Tk568 crore in its sinking fund faces a shortfall of Tk2"
  }
 ]

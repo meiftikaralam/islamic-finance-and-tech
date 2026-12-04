@@ -125,6 +125,7 @@
 - [Islamic Finance News: Sukuk Default, Hajj, Shariah ISA](https://islamicfintech.org/editions/2026-12-01.html)
 - [Islamic Finance News: Shariah Bitcoin ETF, 401(k)](https://islamicfintech.org/editions/2026-12-02.html)
 - [Islamic Finance News: Bitcoin ETF NAV, Supply Chain Finance](https://islamicfintech.org/editions/2026-12-03.html)
+- [Islamic Finance News: Halal Farm Finance, Islamic Savings](https://islamicfintech.org/editions/2026-12-04.html)
 - [Experiment: asking AI to value stocks like Buffett and Graham](https://islamicfintech.org/lab/ai-persona-stock-analysis.html)
 - [Cur8 USD Income Fund Explained: Halal Income in Dollars](https://islamicfintech.org/lab/cur8-usd-income-fund.html)
 - [Halal robo-advisors, explained: what they are and who's actually offering one](https://islamicfintech.org/lab/halal-robo-advisors.html)

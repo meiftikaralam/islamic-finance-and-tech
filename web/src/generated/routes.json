@@ -987,6 +987,14 @@
   "date": "2026-12-03"
  },
  {
+  "path": "/editions/2026-12-04.html",
+  "kind": "edition",
+  "slug": "2026-12-04",
+  "title": "Islamic Finance News: Halal Farm Finance, Islamic Savings",
+  "description": "Dec 4: halal farm finance in Pakistan — plus Islamic savings in a phone app, a sukuk repayment shortfall, and a UK Islamic bank's software change.",
+  "date": "2026-12-04"
+ },
+ {
   "path": "/events.html",
   "kind": "page",
   "slug": "events",
