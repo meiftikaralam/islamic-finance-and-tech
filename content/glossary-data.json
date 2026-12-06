@@ -5747,5 +5747,98 @@
     ],
     "first_mentioned": "2026-12-04",
     "edition": "editions/2026-12-04.html"
+  },
+  {
+    "name": "Equity Trustees",
+    "type": "company",
+    "website": "https://www.eqt.com.au/",
+    "description": "An Australian trustee company, founded in 1888 and listed in Sydney, that acts as trustee for superannuation funds, trusts, and estates. Its subsidiary Equity Trustees Superannuation Limited was the trustee of AMG Super, the fund containing Hejaz Islamic Super.",
+    "sources": [
+      {
+        "label": "Equity Trustees official site",
+        "url": "https://www.eqt.com.au/"
+      },
+      {
+        "label": "Financial Standard, Future Group acquires EQT's super trustee unit, Dec 1, 2026",
+        "url": "https://www.financialstandard.com.au/news/future-group-acquires-eqt-s-super-trustee-unit-leaves-shield-179814778"
+      }
+    ],
+    "first_mentioned": "2026-12-05",
+    "edition": "editions/2026-12-05.html"
+  },
+  {
+    "name": "Future Group",
+    "type": "company",
+    "website": "https://futuregroup.com.au",
+    "description": "An Australian superannuation and investment group that runs ethical super funds. In December 2026 it agreed to take over Equity Trustees' super trustee services business, with settlement expected on March 1, 2027.",
+    "sources": [
+      {
+        "label": "Future Group official site",
+        "url": "https://futuregroup.com.au"
+      },
+      {
+        "label": "Financial Standard, Future Group acquires EQT's super trustee unit, Dec 1, 2026",
+        "url": "https://www.financialstandard.com.au/news/future-group-acquires-eqt-s-super-trustee-unit-leaves-shield-179814778"
+      }
+    ],
+    "first_mentioned": "2026-12-05",
+    "edition": "editions/2026-12-05.html"
+  },
+  {
+    "name": "Bintulu Port Holdings",
+    "type": "company",
+    "website": "https://www.bintuluport.com.my",
+    "description": "A Malaysian port operator that runs the port at Bintulu in Sarawak. It held investments in AmanahRaya unit trust funds exposed to Zetrix AI sukuk and expected a RM147.91 million write-down in late 2026 after the sukuk default.",
+    "sources": [
+      {
+        "label": "Bintulu Port Holdings official site",
+        "url": "https://www.bintuluport.com.my"
+      },
+      {
+        "label": "BusinessToday, RAM maintains ratings on Bintulu Port, Dec 4, 2026",
+        "url": "https://www.businesstoday.com.my/2026/12/04/ram-maintains-ratings-on-bintulu-port-despite-possible-rm147-million-write-down/"
+      }
+    ],
+    "first_mentioned": "2026-12-05",
+    "edition": "editions/2026-12-05.html"
+  },
+  {
+    "name": "Dissolution event",
+    "type": "concept",
+    "description": "A defined breach in sukuk terms, such as a missed payment or a broken covenant, that gives the sukuk trustee enforcement rights for holders. When Zetrix AI missed its November 6, 2026 payment, its trustee declared a dissolution event for that sukuk series on December 1, 2026.",
+    "sources": [
+      {
+        "label": "Bursa Malaysia via BIX, Zetrix AI dissolution event announcement, Dec 3, 2026",
+        "url": "https://bixmalaysia.com/news-announcements/announcement-details?id=84052"
+      }
+    ],
+    "first_mentioned": "2026-12-05",
+    "edition": "editions/2026-12-05.html"
+  },
+  {
+    "name": "Superannuation trustee",
+    "type": "concept",
+    "description": "The licensed company legally responsible for running an Australian superannuation fund and protecting members' retirement savings. Equity Trustees Superannuation Limited held this role for AMG Super, the fund that contained Hejaz Islamic Super, until members' balances were transferred or moved to the tax office.",
+    "sources": [
+      {
+        "label": "Financial Standard, Future Group acquires EQT's super trustee unit, Dec 1, 2026",
+        "url": "https://www.financialstandard.com.au/news/future-group-acquires-eqt-s-super-trustee-unit-leaves-shield-179814778"
+      }
+    ],
+    "first_mentioned": "2026-12-05",
+    "edition": "editions/2026-12-05.html"
+  },
+  {
+    "name": "Screening standard",
+    "type": "concept",
+    "description": "A published set of tests used to judge whether a stock is Shariah-compliant, covering business activities and financial ratios such as debt levels. AAOIFI caps interest-bearing debt at 30 per cent of market capitalisation, while the Dow Jones and S&P Shariah indices allow roughly 33 per cent, so the same company can pass one standard and fail another.",
+    "sources": [
+      {
+        "label": "HalalWallet, The State of Halal Finance in America 2026",
+        "url": "https://www.halalwallet.us/state-of-halal-finance"
+      }
+    ],
+    "first_mentioned": "2026-12-05",
+    "edition": "editions/2026-12-05.html"
   }
 ]

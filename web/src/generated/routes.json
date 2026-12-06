@@ -995,6 +995,14 @@
   "date": "2026-12-04"
  },
  {
+  "path": "/editions/2026-12-05.html",
+  "kind": "edition",
+  "slug": "2026-12-05",
+  "title": "Islamic Finance News: Sukuk Default, Halal Screening",
+  "description": "Dec 5: a sukuk trustee declares a dissolution event in Malaysia — plus why halal stock screeners disagree and what happens when a super trustee exits.",
+  "date": "2026-12-05"
+ },
+ {
   "path": "/events.html",
   "kind": "page",
   "slug": "events",

@@ -408,6 +408,12 @@
   "excerpt": "Dec 4: halal farm finance in Pakistan — plus Islamic savings in a phone app, a sukuk repayment shortfall, and a UK Islamic bank's software change."
  },
  {
+  "title": "Islamic Finance News: Sukuk Default, Halal Screening",
+  "url": "/editions/2026-12-05.html",
+  "type": "Newsletter edition",
+  "excerpt": "Dec 5: a sukuk trustee declares a dissolution event in Malaysia — plus why halal stock screeners disagree and what happens when a super trustee exits."
+ },
+ {
   "title": "Experiment: asking AI to value stocks like Buffett and Graham",
   "url": "/lab/ai-persona-stock-analysis.html",
   "type": "Post",
@@ -2968,5 +2974,41 @@
   "url": "/glossary/index.html#sinking-fund",
   "type": "Glossary: concept",
   "excerpt": "Money set aside in stages to repay a debt at maturity. A sukuk that owes Tk2,809 crore at maturity with Tk568 crore in its sinking fund faces a shortfall of Tk2"
+ },
+ {
+  "title": "Equity Trustees",
+  "url": "/glossary/index.html#equity-trustees",
+  "type": "Glossary: company",
+  "excerpt": "An Australian trustee company, founded in 1888 and listed in Sydney, that acts as trustee for superannuation funds, trusts, and estates. Its subsidiary Equity T"
+ },
+ {
+  "title": "Future Group",
+  "url": "/glossary/index.html#future-group",
+  "type": "Glossary: company",
+  "excerpt": "An Australian superannuation and investment group that runs ethical super funds. In December 2026 it agreed to take over Equity Trustees' super trustee services"
+ },
+ {
+  "title": "Bintulu Port Holdings",
+  "url": "/glossary/index.html#bintulu-port-holdings",
+  "type": "Glossary: company",
+  "excerpt": "A Malaysian port operator that runs the port at Bintulu in Sarawak. It held investments in AmanahRaya unit trust funds exposed to Zetrix AI sukuk and expected a"
+ },
+ {
+  "title": "Dissolution event",
+  "url": "/glossary/index.html#dissolution-event",
+  "type": "Glossary: concept",
+  "excerpt": "A defined breach in sukuk terms, such as a missed payment or a broken covenant, that gives the sukuk trustee enforcement rights for holders. When Zetrix AI miss"
+ },
+ {
+  "title": "Superannuation trustee",
+  "url": "/glossary/index.html#superannuation-trustee",
+  "type": "Glossary: concept",
+  "excerpt": "The licensed company legally responsible for running an Australian superannuation fund and protecting members' retirement savings. Equity Trustees Superannuatio"
+ },
+ {
+  "title": "Screening standard",
+  "url": "/glossary/index.html#screening-standard",
+  "type": "Glossary: concept",
+  "excerpt": "A published set of tests used to judge whether a stock is Shariah-compliant, covering business activities and financial ratios such as debt levels. AAOIFI caps "
  }
 ]
