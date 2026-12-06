@@ -5840,5 +5840,98 @@
     ],
     "first_mentioned": "2026-12-05",
     "edition": "editions/2026-12-05.html"
+  },
+  {
+    "name": "Ijara Community Development",
+    "type": "company",
+    "website": "https://ijaracdc.com",
+    "description": "A US nonprofit that structures halal home financing through a lease arrangement, where a trust holds the home and the buyer leases it with a path to ownership. It documents down payment assistance programs that can pair with its financing.",
+    "sources": [
+      {
+        "label": "Ijara Community Development official website",
+        "url": "https://ijaracdc.com"
+      },
+      {
+        "label": "HalalWallet, Halal Down Payment Assistance, Dec 1, 2026",
+        "url": "https://www.halalwallet.us/blog/halal-down-payment-assistance-usa-2026"
+      }
+    ],
+    "first_mentioned": "2026-12-06",
+    "edition": "editions/2026-12-06.html"
+  },
+  {
+    "name": "Chenoa Fund",
+    "type": "company",
+    "website": "https://www.chenoafund.org",
+    "description": "A US down payment assistance program provided by CBC Mortgage Agency, a federally chartered governmental entity. It offers second mortgages covering 3.5% or 5% of the lower of the purchase price or appraised value, paired with FHA-insured first mortgages.",
+    "sources": [
+      {
+        "label": "Chenoa Fund, Homebuyer FAQ",
+        "url": "https://www.chenoafund.org/homebuyer/homebuyer-faq/"
+      },
+      {
+        "label": "HalalWallet, Halal Down Payment Assistance, Dec 1, 2026",
+        "url": "https://www.halalwallet.us/blog/halal-down-payment-assistance-usa-2026"
+      }
+    ],
+    "first_mentioned": "2026-12-06",
+    "edition": "editions/2026-12-06.html"
+  },
+  {
+    "name": "Islamic Finance Council UK",
+    "type": "company",
+    "website": "https://ukifc.com",
+    "description": "A UK Islamic finance body that serves as secretariat for certifying Alternative Student Finance, the UK government's planned takaful-based student finance product for England. An independent supervisory board it appointed will certify the product before launch.",
+    "sources": [
+      {
+        "label": "Islamic Finance Council UK official website",
+        "url": "https://ukifc.com"
+      },
+      {
+        "label": "GOV.UK, Alternative student finance",
+        "url": "https://www.gov.uk/government/publications/alternative-student-finance/alternative-student-finance"
+      }
+    ],
+    "first_mentioned": "2026-12-06",
+    "edition": "editions/2026-12-06.html"
+  },
+  {
+    "name": "Down payment assistance",
+    "type": "concept",
+    "description": "Money from a city, county, housing agency, or nonprofit that helps a homebuyer cover the down payment or closing costs. For example, a program may cover 3.5% of a $400,000 purchase price, which gives $14,000 toward the cash due at closing.",
+    "sources": [
+      {
+        "label": "Guidance Residential, down payment assistance guide, updated Nov 25, 2026",
+        "url": "https://www.guidanceresidential.com/resources/home-buying/can-you-use-down-payment-assistance-with-an-islamic-mortgage/"
+      }
+    ],
+    "first_mentioned": "2026-12-06",
+    "edition": "editions/2026-12-06.html"
+  },
+  {
+    "name": "Second lien",
+    "type": "concept",
+    "description": "A legal claim recorded against a property that ranks behind the main financing claim when the property is sold. Down payment assistance loans are often recorded as second liens, separate from the buyer's main home financing.",
+    "sources": [
+      {
+        "label": "Guidance Residential, down payment assistance guide, updated Nov 25, 2026",
+        "url": "https://www.guidanceresidential.com/resources/home-buying/can-you-use-down-payment-assistance-with-an-islamic-mortgage/"
+      }
+    ],
+    "first_mentioned": "2026-12-06",
+    "edition": "editions/2026-12-06.html"
+  },
+  {
+    "name": "Lifelong Learning Entitlement",
+    "type": "concept",
+    "description": "A more flexible student finance system for England, with applications open for courses starting from January 2027. Alternative Student Finance, the planned takaful-based product, must mirror this system and follows its introduction.",
+    "sources": [
+      {
+        "label": "GOV.UK, Alternative student finance",
+        "url": "https://www.gov.uk/government/publications/alternative-student-finance/alternative-student-finance"
+      }
+    ],
+    "first_mentioned": "2026-12-06",
+    "edition": "editions/2026-12-06.html"
   }
 ]

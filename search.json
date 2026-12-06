@@ -414,6 +414,12 @@
   "excerpt": "Dec 5: a sukuk trustee declares a dissolution event in Malaysia — plus why halal stock screeners disagree and what happens when a super trustee exits."
  },
  {
+  "title": "Islamic Finance News: Halal Home Help, Student Finance",
+  "url": "/editions/2026-12-06.html",
+  "type": "Newsletter edition",
+  "excerpt": "Dec 6: down payment assistance with halal home financing in the USA — plus how the UK takaful student finance fund will work."
+ },
+ {
   "title": "Experiment: asking AI to value stocks like Buffett and Graham",
   "url": "/lab/ai-persona-stock-analysis.html",
   "type": "Post",
@@ -3010,5 +3016,41 @@
   "url": "/glossary/index.html#screening-standard",
   "type": "Glossary: concept",
   "excerpt": "A published set of tests used to judge whether a stock is Shariah-compliant, covering business activities and financial ratios such as debt levels. AAOIFI caps "
+ },
+ {
+  "title": "Ijara Community Development",
+  "url": "/glossary/index.html#ijara-community-development",
+  "type": "Glossary: company",
+  "excerpt": "A US nonprofit that structures halal home financing through a lease arrangement, where a trust holds the home and the buyer leases it with a path to ownership. "
+ },
+ {
+  "title": "Chenoa Fund",
+  "url": "/glossary/index.html#chenoa-fund",
+  "type": "Glossary: company",
+  "excerpt": "A US down payment assistance program provided by CBC Mortgage Agency, a federally chartered governmental entity. It offers second mortgages covering 3.5% or 5% "
+ },
+ {
+  "title": "Islamic Finance Council UK",
+  "url": "/glossary/index.html#islamic-finance-council-uk",
+  "type": "Glossary: company",
+  "excerpt": "A UK Islamic finance body that serves as secretariat for certifying Alternative Student Finance, the UK government's planned takaful-based student finance produ"
+ },
+ {
+  "title": "Down payment assistance",
+  "url": "/glossary/index.html#down-payment-assistance",
+  "type": "Glossary: concept",
+  "excerpt": "Money from a city, county, housing agency, or nonprofit that helps a homebuyer cover the down payment or closing costs. For example, a program may cover 3.5% of"
+ },
+ {
+  "title": "Second lien",
+  "url": "/glossary/index.html#second-lien",
+  "type": "Glossary: concept",
+  "excerpt": "A legal claim recorded against a property that ranks behind the main financing claim when the property is sold. Down payment assistance loans are often recorded"
+ },
+ {
+  "title": "Lifelong Learning Entitlement",
+  "url": "/glossary/index.html#lifelong-learning-entitlement",
+  "type": "Glossary: concept",
+  "excerpt": "A more flexible student finance system for England, with applications open for courses starting from January 2027. Alternative Student Finance, the planned taka"
  }
 ]
