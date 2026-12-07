@@ -58,14 +58,22 @@ export function Events() {
 
       <h2>Dates to watch</h2>
       <p>
-        These annual events have not announced their next dates yet: the ISNA
-        Annual Convention (last held September 4–7, 2026, in Detroit), the IFN
-        Investor Americas Forum (last held June 16, 2026, in New York), the
-        North American Conference on Islamic Finance (last held October 16–18,
-        2026, in Lake Forest, Illinois), the Thrive Summit (last held October
-        3–4, 2025, in Dallas) and the Muslim Economy Summit (last held
-        November 14, 2026, in Newark, New Jersey). They are added here as soon
-        as the organisers announce dates.
+        Two annual events have announced 2027 dates but have not opened
+        registration yet: the 64th ISNA Annual Convention (September 3–6,
+        2027, in St. Louis, Missouri) and the IFN Americas Forum (June 15,
+        2027, in New York). They move into the list above once registration
+        opens.
+      </p>
+      <p>
+        These annual events have not announced their next dates yet: the
+        North American Conference on Islamic Finance (last held October
+        16–18, 2026, in Lake Forest, Illinois), the Thrive Summit (last held
+        October 3–4, 2025, in Dallas), the Muslim Economy Summit (last held
+        November 14, 2026, in Newark, New Jersey), the MBSA Muslim Business
+        Conference (first held April 18, 2026, in Chicago) and the Muslims
+        in Business Conference at Harvard Business School (last held
+        December 5, 2026, in Boston). They are added here as soon as the
+        organisers announce dates.
       </p>
 
       <p>
