@@ -420,6 +420,12 @@
   "excerpt": "Dec 6: down payment assistance with halal home financing in the USA — plus how the UK takaful student finance fund will work."
  },
  {
+  "title": "Islamic Finance News: US Islamic Banks, Tokenised Funds",
+  "url": "/editions/2026-12-07.html",
+  "type": "Newsletter edition",
+  "excerpt": "Dec 7: how Islamic banking works in the USA without an Islamic charter — plus a tokenised feeder into murabaha trade finance in Abu Dhabi."
+ },
+ {
   "title": "Experiment: asking AI to value stocks like Buffett and Graham",
   "url": "/lab/ai-persona-stock-analysis.html",
   "type": "Post",
@@ -3052,5 +3058,47 @@
   "url": "/glossary/index.html#lifelong-learning-entitlement",
   "type": "Glossary: concept",
   "excerpt": "A more flexible student finance system for England, with applications open for courses starting from January 2027. Alternative Student Finance, the planned taka"
+ },
+ {
+  "title": "Partner bank",
+  "url": "/glossary/index.html#partner-bank",
+  "type": "Glossary: concept",
+  "excerpt": "An insured bank that holds deposits for an app-first finance brand. For example, a halal finance app may show your balance in the app while your money sits at i"
+ },
+ {
+  "title": "Warehouse line",
+  "url": "/glossary/index.html#warehouse-line",
+  "type": "Glossary: concept",
+  "excerpt": "A short-term credit line a lender uses to fund new financing until each contract is sold to a long-term buyer. For example, a home finance company draws on its "
+ },
+ {
+  "title": "TradeFlow Capital Management",
+  "url": "/glossary/index.html#tradeflow-capital-management",
+  "type": "Glossary: company",
+  "excerpt": "A Singapore-based trade finance fund manager. Its USD Trade Flow Fund SP, running since April 2018, finances short-duration bulk commodity trades through muraba"
+ },
+ {
+  "title": "Feeder fund",
+  "url": "/glossary/index.html#feeder-fund",
+  "type": "Glossary: concept",
+  "excerpt": "A fund whose job is to collect investor money and pass it into another fund, called the master fund. Investors hold units in the feeder, and the feeder holds un"
+ },
+ {
+  "title": "Abu Dhabi Global Market",
+  "url": "/glossary/index.html#abu-dhabi-global-market",
+  "type": "Glossary: concept",
+  "excerpt": "A financial free zone in Abu Dhabi, the capital of the United Arab Emirates, with its own regulator, the Financial Services Regulatory Authority, and its own fu"
+ },
+ {
+  "title": "HalalCred",
+  "url": "/glossary/index.html#halalcred",
+  "type": "Glossary: company",
+  "excerpt": "A Seattle, Washington platform that matches Muslim-owned businesses and nonprofits with riba-free financing providers. An applicant completes a short questionna"
+ },
+ {
+  "title": "Community development financial institution",
+  "url": "/glossary/index.html#community-development-financial-institution",
+  "type": "Glossary: concept",
+  "excerpt": "A lender that serves communities underserved by mainstream banks, often with a public mission to expand access to credit. Community development financial instit"
  }
 ]

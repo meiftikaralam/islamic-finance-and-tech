@@ -5933,5 +5933,96 @@
   ],
   "first_mentioned": "2026-12-06",
   "edition": "editions/2026-12-06.html"
+ },
+ {
+  "name": "Partner bank",
+  "type": "concept",
+  "description": "An insured bank that holds deposits for an app-first finance brand. For example, a halal finance app may show your balance in the app while your money sits at its partner bank.",
+  "sources": [
+   {
+    "label": "HalalWallet, Islamic banks in the USA",
+    "url": "https://www.halalwallet.us/islamic-banks-in-usa"
+   }
+  ],
+  "first_mentioned": "2026-12-07",
+  "edition": "editions/2026-12-07.html"
+ },
+ {
+  "name": "Warehouse line",
+  "type": "concept",
+  "description": "A short-term credit line a lender uses to fund new financing until each contract is sold to a long-term buyer. For example, a home finance company draws on its warehouse line at closing and repays it when the contract is sold.",
+  "sources": [
+   {
+    "label": "HalalWallet, Islamic banks in the USA",
+    "url": "https://www.halalwallet.us/islamic-banks-in-usa"
+   }
+  ],
+  "first_mentioned": "2026-12-07",
+  "edition": "editions/2026-12-07.html"
+ },
+ {
+  "name": "TradeFlow Capital Management",
+  "type": "company",
+  "description": "A Singapore-based trade finance fund manager. Its USD Trade Flow Fund SP, running since April 2018, finances short-duration bulk commodity trades through murabaha-style purchase and resale transactions, acting as principal and holding legal title while goods are in transit or storage. In December 2026 it sought final approval for a tokenised feeder fund in Abu Dhabi Global Market.",
+  "sources": [
+   {
+    "label": "TradeFlow Capital Management, Dec 7, 2026",
+    "url": "https://www.prnewswire.com/apac/news-releases/tradeflow-advances-adgm-tokenised-feeder-fund-development-302956645.html"
+   }
+  ],
+  "first_mentioned": "2026-12-07",
+  "edition": "editions/2026-12-07.html"
+ },
+ {
+  "name": "Feeder fund",
+  "type": "concept",
+  "description": "A fund whose job is to collect investor money and pass it into another fund, called the master fund. Investors hold units in the feeder, and the feeder holds units in the master fund, so both groups share the same underlying strategy. For example, a tokenised feeder issues its units on a blockchain while the master fund runs the investments.",
+  "sources": [
+   {
+    "label": "TradeFlow Capital Management, Dec 7, 2026",
+    "url": "https://www.prnewswire.com/apac/news-releases/tradeflow-advances-adgm-tokenised-feeder-fund-development-302956645.html"
+   }
+  ],
+  "first_mentioned": "2026-12-07",
+  "edition": "editions/2026-12-07.html"
+ },
+ {
+  "name": "Abu Dhabi Global Market",
+  "type": "concept",
+  "description": "A financial free zone in Abu Dhabi, the capital of the United Arab Emirates, with its own regulator, the Financial Services Regulatory Authority, and its own fund and digital-asset rules. For example, a fund set up in ADGM follows FSRA rules for its units, including tokenised units recorded on a blockchain.",
+  "sources": [
+   {
+    "label": "TradeFlow Capital Management, Dec 7, 2026",
+    "url": "https://www.prnewswire.com/apac/news-releases/tradeflow-advances-adgm-tokenised-feeder-fund-development-302956645.html"
+   }
+  ],
+  "first_mentioned": "2026-12-07",
+  "edition": "editions/2026-12-07.html"
+ },
+ {
+  "name": "HalalCred",
+  "type": "company",
+  "description": "A Seattle, Washington platform that matches Muslim-owned businesses and nonprofits with riba-free financing providers. An applicant completes a short questionnaire and is matched with a financing provider or with services that help prepare the application. Its published ranges run to $250,000 for working capital and up to $5 million for commercial real estate and nonprofit financing.",
+  "sources": [
+   {
+    "label": "HalalCred, halal business financing",
+    "url": "https://www.halalcred.com/"
+   }
+  ],
+  "first_mentioned": "2026-12-07",
+  "edition": "editions/2026-12-07.html"
+ },
+ {
+  "name": "Community development financial institution",
+  "type": "concept",
+  "description": "A lender that serves communities underserved by mainstream banks, often with a public mission to expand access to credit. Community development financial institutions include community banks, credit unions, and loan funds. For example, a small business that cannot get a conventional bank loan may find financing through one of these lenders.",
+  "sources": [
+   {
+    "label": "HalalCred, halal business financing",
+    "url": "https://www.halalcred.com/"
+   }
+  ],
+  "first_mentioned": "2026-12-07",
+  "edition": "editions/2026-12-07.html"
  }
 ]

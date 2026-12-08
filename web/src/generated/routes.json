@@ -1011,6 +1011,14 @@
   "date": "2026-12-06"
  },
  {
+  "path": "/editions/2026-12-07.html",
+  "kind": "edition",
+  "slug": "2026-12-07",
+  "title": "Islamic Finance News: US Islamic Banks, Tokenised Funds",
+  "description": "Dec 7: how Islamic banking works in the USA without an Islamic charter — plus a tokenised feeder into murabaha trade finance in Abu Dhabi.",
+  "date": "2026-12-07"
+ },
+ {
   "path": "/events.html",
   "kind": "page",
   "slug": "events",
