@@ -1027,6 +1027,14 @@
   "date": "2026-12-08"
  },
  {
+  "path": "/editions/2026-12-09.html",
+  "kind": "edition",
+  "slug": "2026-12-09",
+  "title": "Islamic Finance News: US Takaful, Sukuk Reopenings",
+  "description": "Dec 9: how takaful would work in the USA and what to check — plus how a sukuk reopening adds new units to an old series.",
+  "date": "2026-12-09"
+ },
+ {
   "path": "/events.html",
   "kind": "page",
   "slug": "events",

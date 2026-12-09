@@ -432,6 +432,12 @@
   "excerpt": "Dec 8: Bursa Malaysia sues Zetrix AI over unpaid dividends and a UAE retail sukuk passes AED400m — plus how Islamic banks park cash."
  },
  {
+  "title": "Islamic Finance News: US Takaful, Sukuk Reopenings",
+  "url": "/editions/2026-12-09.html",
+  "type": "Newsletter edition",
+  "excerpt": "Dec 9: how takaful would work in the USA and what to check — plus how a sukuk reopening adds new units to an old series."
+ },
+ {
   "title": "Experiment: asking AI to value stocks like Buffett and Graham",
   "url": "/lab/ai-persona-stock-analysis.html",
   "type": "Post",
@@ -3154,5 +3160,59 @@
   "url": "/glossary/index.html#liquidity-management",
   "type": "Glossary: concept",
   "excerpt": "The daily work of holding enough cash-like assets to meet withdrawals and payments while keeping surplus cash invested. Example: an Islamic bank parks surplus c"
+ },
+ {
+  "title": "Takaful America",
+  "url": "/glossary/index.html#takaful-america",
+  "type": "Glossary: company",
+  "excerpt": "A US takaful venture offering Shariah-compliant homeowners protection through a managing general underwriter structure. Example: it launched a New Jersey homeow"
+ },
+ {
+  "title": "Jaguar Risk",
+  "url": "/glossary/index.html#jaguar-risk",
+  "type": "Glossary: company",
+  "excerpt": "A US specialty reinsurance brokerage and managing general underwriter platform, trading name of Algorithmic Insurance Services, Inc. Example: Jaguar Risk built "
+ },
+ {
+  "title": "Sakinah",
+  "url": "/glossary/index.html#sakinah",
+  "type": "Glossary: company",
+  "excerpt": "A Dallas-based US venture building Shariah-compliant term life takaful cover. Example: its site describes cover of $100,000 to $1,000,000 over 10, 20, and 30 ye"
+ },
+ {
+  "title": "Hartwell Insurance Company",
+  "url": "/glossary/index.html#hartwell-insurance-company",
+  "type": "Glossary: company",
+  "excerpt": "A Tennessee captive insurer, an insurer set up to cover a defined group of risks under its own licence. Example: Hartwell issues the certificates for the Takafu"
+ },
+ {
+  "title": "Tabarru",
+  "url": "/glossary/index.html#tabarru",
+  "type": "Glossary: concept",
+  "excerpt": "The donation intention behind a takaful contribution: participants give to a shared pool so the pool can help any participant who suffers a covered loss. Exampl"
+ },
+ {
+  "title": "Retakaful",
+  "url": "/glossary/index.html#retakaful",
+  "type": "Glossary: concept",
+  "excerpt": "Reinsurance arranged on takaful principles, where a takaful pool passes part of its largest risks to retakaful carriers. Example: a homeowners takaful pool buys"
+ },
+ {
+  "title": "Managing general underwriter",
+  "url": "/glossary/index.html#managing-general-underwriter",
+  "type": "Glossary: concept",
+  "excerpt": "A specialist firm, known as an MGU, that designs insurance products, sets underwriting rules, and handles sales and claims for a licensed carrier that issues th"
+ },
+ {
+  "title": "Sukuk reopening",
+  "url": "/glossary/index.html#sukuk-reopening",
+  "type": "Glossary: concept",
+  "excerpt": "An auction that sells more units of a sukuk series that already exists, on the same terms and maturity date, so the new units join the old units as one larger s"
+ },
+ {
+  "title": "Bid coverage",
+  "url": "/glossary/index.html#bid-coverage",
+  "type": "Glossary: concept",
+  "excerpt": "Total bids divided by the amount offered in an auction, showing how many times demand covered the target. Example: bids of Rs894.9 billion against a Rs350 billi"
  }
 ]

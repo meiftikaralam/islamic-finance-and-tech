@@ -130,6 +130,7 @@
 - [Islamic Finance News: Halal Home Help, Student Finance](https://islamicfintech.org/editions/2026-12-06.html)
 - [Islamic Finance News: US Islamic Banks, Tokenised Funds](https://islamicfintech.org/editions/2026-12-07.html)
 - [Islamic Finance News: Dividend Lawsuit, Retail Sukuk](https://islamicfintech.org/editions/2026-12-08.html)
+- [Islamic Finance News: US Takaful, Sukuk Reopenings](https://islamicfintech.org/editions/2026-12-09.html)
 - [Experiment: asking AI to value stocks like Buffett and Graham](https://islamicfintech.org/lab/ai-persona-stock-analysis.html)
 - [Cur8 USD Income Fund Explained: Halal Income in Dollars](https://islamicfintech.org/lab/cur8-usd-income-fund.html)
 - [Halal robo-advisors, explained: what they are and who's actually offering one](https://islamicfintech.org/lab/halal-robo-advisors.html)
