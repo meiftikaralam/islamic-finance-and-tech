@@ -426,6 +426,12 @@
   "excerpt": "Dec 7: how Islamic banking works in the USA without an Islamic charter — plus a tokenised feeder into murabaha trade finance in Abu Dhabi."
  },
  {
+  "title": "Islamic Finance News: Dividend Lawsuit, Retail Sukuk",
+  "url": "/editions/2026-12-08.html",
+  "type": "Newsletter edition",
+  "excerpt": "Dec 8: Bursa Malaysia sues Zetrix AI over unpaid dividends and a UAE retail sukuk passes AED400m — plus how Islamic banks park cash."
+ },
+ {
   "title": "Experiment: asking AI to value stocks like Buffett and Graham",
   "url": "/lab/ai-persona-stock-analysis.html",
   "type": "Post",
@@ -3100,5 +3106,53 @@
   "url": "/glossary/index.html#community-development-financial-institution",
   "type": "Glossary: concept",
   "excerpt": "A lender that serves communities underserved by mainstream banks, often with a public mission to expand access to credit. Community development financial instit"
+ },
+ {
+  "title": "National Bonds",
+  "url": "/glossary/index.html#national-bonds",
+  "type": "Glossary: company",
+  "excerpt": "A Shariah-compliant savings and investment company in Dubai, in the United Arab Emirates, owned by the Investment Corporation of Dubai. Example: its Sustainable"
+ },
+ {
+  "title": "International Islamic Liquidity Management Corporation",
+  "url": "/glossary/index.html#international-islamic-liquidity-management-corporation",
+  "type": "Glossary: company",
+  "excerpt": "A body owned by central banks and Islamic financial institutions that issues short-term sukuk so Islamic banks can park surplus cash in Shariah-compliant form. "
+ },
+ {
+  "title": "Bursa Malaysia Securities",
+  "url": "/glossary/index.html#bursa-malaysia-securities",
+  "type": "Glossary: company",
+  "excerpt": "The part of Bursa Malaysia, Malaysia's stock exchange, that supervises listed companies and enforces the listing rules. Example: in December 2026 it sued Zetrix"
+ },
+ {
+  "title": "Originating summons",
+  "url": "/glossary/index.html#originating-summons",
+  "type": "Glossary: concept",
+  "excerpt": "A court filing that starts a case and asks a judge for a specific order. Example: Bursa Malaysia Securities filed an originating summons asking the Kuala Lumpur"
+ },
+ {
+  "title": "Share registrar",
+  "url": "/glossary/index.html#share-registrar",
+  "type": "Glossary: concept",
+  "excerpt": "The firm that keeps the official record of who owns a company's shares and processes dividend payments. Example: GAP Advisory is the share registrar named along"
+ },
+ {
+  "title": "Single-tier dividend",
+  "url": "/glossary/index.html#single-tier-dividend",
+  "type": "Glossary: concept",
+  "excerpt": "A dividend taxed once at company level, so shareholders receive the payment with no further tax deducted. Example: Zetrix AI's final single-tier dividend was 2."
+ },
+ {
+  "title": "Anticipated profit rate",
+  "url": "/glossary/index.html#anticipated-profit-rate",
+  "type": "Glossary: concept",
+  "excerpt": "The return a provider expects an investment pool to earn, stated before the period runs. The actual profit is settled from what the pool earned. Example: an ant"
+ },
+ {
+  "title": "Liquidity management",
+  "url": "/glossary/index.html#liquidity-management",
+  "type": "Glossary: concept",
+  "excerpt": "The daily work of holding enough cash-like assets to meet withdrawals and payments while keeping surplus cash invested. Example: an Islamic bank parks surplus c"
  }
 ]
