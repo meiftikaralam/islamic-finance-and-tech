@@ -6290,5 +6290,140 @@
   ],
   "first_mentioned": "2026-12-09",
   "edition": "editions/2026-12-09.html"
+ },
+ {
+  "name": "United Oman Islamic Fund",
+  "type": "company",
+  "website": "https://usoman.com/UOIF.html",
+  "description": "An open-ended Shariah-compliant equity fund listed on the Muscat Stock Exchange on December 10, 2026 and managed by United Securities. It invests in Shariah-compliant companies listed in Oman and deals both on the exchange and at its daily net asset value.",
+  "sources": [
+   {
+    "label": "Fana News (Oman News Agency), Dec 10 2026",
+    "url": "https://www.fananews.com/language/en/msx-lists-united-oman-islamic-fund-and-energy-oman-sukuk/"
+   },
+   {
+    "label": "United Securities, fund page",
+    "url": "https://usoman.com/UOIF.html"
+   }
+  ],
+  "first_mentioned": "2026-12-10",
+  "edition": "editions/2026-12-10.html"
+ }
+,
+ {
+  "name": "United Securities LLC",
+  "type": "company",
+  "website": "https://usoman.com",
+  "description": "An Omani investment firm licensed by Oman's Financial Services Authority. It manages the United Oman Islamic Fund, Oman's first listed Shariah-compliant mutual fund.",
+  "sources": [
+   {
+    "label": "Fana News (Oman News Agency), Dec 10 2026",
+    "url": "https://www.fananews.com/language/en/msx-lists-united-oman-islamic-fund-and-energy-oman-sukuk/"
+   },
+   {
+    "label": "United Securities, fund page",
+    "url": "https://usoman.com/UOIF.html"
+   }
+  ],
+  "first_mentioned": "2026-12-10",
+  "edition": "editions/2026-12-10.html"
+ }
+,
+ {
+  "name": "Muscat Stock Exchange",
+  "type": "company",
+  "website": "https://www.msx.om",
+  "description": "Oman's stock exchange, based in Muscat, the capital of Oman. Companies, funds and sukuk list and trade there under the supervision of Oman's Financial Services Authority.",
+  "sources": [
+   {
+    "label": "Fana News (Oman News Agency), Dec 10 2026",
+    "url": "https://www.fananews.com/language/en/msx-lists-united-oman-islamic-fund-and-energy-oman-sukuk/"
+   },
+   {
+    "label": "Muscat Stock Exchange",
+    "url": "https://www.msx.om"
+   }
+  ],
+  "first_mentioned": "2026-12-10",
+  "edition": "editions/2026-12-10.html"
+ }
+,
+ {
+  "name": "Gatehouse Capital",
+  "type": "company",
+  "website": "https://gatehousecapital.co.uk",
+  "description": "A UK Shariah-compliant property finance provider in the Gatehouse group. It offers bridging finance for residential, auction, specialist and commercial property in England, Scotland and Wales.",
+  "sources": [
+   {
+    "label": "Bridging & Commercial, Dec 8 2026",
+    "url": "https://bridgingandcommercial.co.uk/gatehouse-capital-launches-commercial-bridging-finance-from-60000"
+   },
+   {
+    "label": "Business Loan Options, Dec 9 2026",
+    "url": "https://businessloanoptions.co.uk/news/gatehouse-capital-commercial-bridging-december-2026"
+   }
+  ],
+  "first_mentioned": "2026-12-10",
+  "edition": "editions/2026-12-10.html"
+ }
+,
+ {
+  "name": "Bai muajjal",
+  "type": "concept",
+  "website": null,
+  "description": "A sale where the price is agreed at the time of sale and payment falls due at a later agreed date. Example: a government buys back its sukuk today and pays the agreed price in three years.",
+  "sources": [
+   {
+    "label": "Mettis Global, Nov 30 2026",
+    "url": "https://mettisglobal.news/Govt-targets-Rs250bn-Sukuk-purchase-through-Bai-Muajjal-auction-65340"
+   }
+  ],
+  "first_mentioned": "2026-12-10",
+  "edition": "editions/2026-12-10.html"
+ }
+,
+ {
+  "name": "Open-ended fund",
+  "type": "concept",
+  "website": null,
+  "description": "A fund that issues new units when investors subscribe and redeems units when investors leave, dealing at its daily net asset value. Example: the United Oman Islamic Fund accepts subscriptions from 100 units, RO100, at the day's net asset value.",
+  "sources": [
+   {
+    "label": "United Securities, fund page",
+    "url": "https://usoman.com/UOIF.html"
+   }
+  ],
+  "first_mentioned": "2026-12-10",
+  "edition": "editions/2026-12-10.html"
+ }
+,
+ {
+  "name": "Funding to value",
+  "type": "concept",
+  "website": null,
+  "description": "Property finance measured as a percentage of the property value the lender accepts. Example: 65 per cent funding to value on a £200,000 valuation gives a finance ceiling of £130,000.",
+  "sources": [
+   {
+    "label": "Business Loan Options, Dec 9 2026",
+    "url": "https://businessloanoptions.co.uk/news/gatehouse-capital-commercial-bridging-december-2026"
+   }
+  ],
+  "first_mentioned": "2026-12-10",
+  "edition": "editions/2026-12-10.html"
+ }
+,
+ {
+  "name": "Development exit finance",
+  "type": "concept",
+  "website": null,
+  "description": "Short-term finance taken after a building scheme is complete, repaid when the units sell or longer-term finance starts. Example: a developer finishes a block of flats and uses exit finance until buyers complete their purchases.",
+  "sources": [
+   {
+    "label": "Bridging & Commercial, Dec 8 2026",
+    "url": "https://bridgingandcommercial.co.uk/gatehouse-capital-launches-commercial-bridging-finance-from-60000"
+   }
+  ],
+  "first_mentioned": "2026-12-10",
+  "edition": "editions/2026-12-10.html"
  }
 ]

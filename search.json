@@ -438,6 +438,12 @@
   "excerpt": "Dec 9: how takaful would work in the USA and what to check — plus how a sukuk reopening adds new units to an old series."
  },
  {
+  "title": "Islamic Finance News: Oman Listed Fund, Sukuk Buybacks",
+  "url": "/editions/2026-12-10.html",
+  "type": "Newsletter edition",
+  "excerpt": "Dec 10: Oman's first listed Shariah fund and its two buying routes — plus how a government buys back its own sukuk and UK commercial bridging costs."
+ },
+ {
   "title": "Experiment: asking AI to value stocks like Buffett and Graham",
   "url": "/lab/ai-persona-stock-analysis.html",
   "type": "Post",
@@ -3214,5 +3220,53 @@
   "url": "/glossary/index.html#bid-coverage",
   "type": "Glossary: concept",
   "excerpt": "Total bids divided by the amount offered in an auction, showing how many times demand covered the target. Example: bids of Rs894.9 billion against a Rs350 billi"
+ },
+ {
+  "title": "United Oman Islamic Fund",
+  "url": "/glossary/index.html#united-oman-islamic-fund",
+  "type": "Glossary: company",
+  "excerpt": "An open-ended Shariah-compliant equity fund listed on the Muscat Stock Exchange on December 10, 2026 and managed by United Securities. It invests in Shariah-com"
+ },
+ {
+  "title": "United Securities LLC",
+  "url": "/glossary/index.html#united-securities-llc",
+  "type": "Glossary: company",
+  "excerpt": "An Omani investment firm licensed by Oman's Financial Services Authority. It manages the United Oman Islamic Fund, Oman's first listed Shariah-compliant mutual "
+ },
+ {
+  "title": "Muscat Stock Exchange",
+  "url": "/glossary/index.html#muscat-stock-exchange",
+  "type": "Glossary: company",
+  "excerpt": "Oman's stock exchange, based in Muscat, the capital of Oman. Companies, funds and sukuk list and trade there under the supervision of Oman's Financial Services "
+ },
+ {
+  "title": "Gatehouse Capital",
+  "url": "/glossary/index.html#gatehouse-capital",
+  "type": "Glossary: company",
+  "excerpt": "A UK Shariah-compliant property finance provider in the Gatehouse group. It offers bridging finance for residential, auction, specialist and commercial property"
+ },
+ {
+  "title": "Bai muajjal",
+  "url": "/glossary/index.html#bai-muajjal",
+  "type": "Glossary: concept",
+  "excerpt": "A sale where the price is agreed at the time of sale and payment falls due at a later agreed date. Example: a government buys back its sukuk today and pays the "
+ },
+ {
+  "title": "Open-ended fund",
+  "url": "/glossary/index.html#open-ended-fund",
+  "type": "Glossary: concept",
+  "excerpt": "A fund that issues new units when investors subscribe and redeems units when investors leave, dealing at its daily net asset value. Example: the United Oman Isl"
+ },
+ {
+  "title": "Funding to value",
+  "url": "/glossary/index.html#funding-to-value",
+  "type": "Glossary: concept",
+  "excerpt": "Property finance measured as a percentage of the property value the lender accepts. Example: 65 per cent funding to value on a £200,000 valuation gives a financ"
+ },
+ {
+  "title": "Development exit finance",
+  "url": "/glossary/index.html#development-exit-finance",
+  "type": "Glossary: concept",
+  "excerpt": "Short-term finance taken after a building scheme is complete, repaid when the units sell or longer-term finance starts. Example: a developer finishes a block of"
  }
 ]
