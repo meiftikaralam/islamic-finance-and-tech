@@ -444,6 +444,12 @@
   "excerpt": "Dec 10: Oman's first listed Shariah fund and its two buying routes — plus how a government buys back its own sukuk and UK commercial bridging costs."
  },
  {
+  "title": "Islamic Finance News: Zakat Calculation, Sukuk Exchange",
+  "url": "/editions/2026-12-11.html",
+  "type": "Newsletter edition",
+  "excerpt": "Dec 11: how to calculate zakat step by step — plus a Qatar sukuk exchange vote, a cash-only USA rental home fund, and Australia's super borrowing rules."
+ },
+ {
   "title": "Experiment: asking AI to value stocks like Buffett and Graham",
   "url": "/lab/ai-persona-stock-analysis.html",
   "type": "Post",
@@ -3268,5 +3274,65 @@
   "url": "/glossary/index.html#development-exit-finance",
   "type": "Glossary: concept",
   "excerpt": "Short-term finance taken after a building scheme is complete, repaid when the units sell or longer-term finance starts. Example: a developer finishes a block of"
+ },
+ {
+  "title": "Estithmar Holding",
+  "url": "/glossary/index.html#estithmar-holding",
+  "type": "Glossary: company",
+  "excerpt": "A Qatari holding company listed on the Qatar Stock Exchange in Doha. It issues sukuk through a trustee company under a QAR3.4 billion programme listed in London"
+ },
+ {
+  "title": "Wahed Real Estate Fund",
+  "url": "/glossary/index.html#wahed-real-estate-fund",
+  "type": "Glossary: company",
+  "excerpt": "A USA fund run by Wahed Invest that owns single-family rental homes bought with cash only, with no borrowing. Investors buy shares from $100 and receive rent in"
+ },
+ {
+  "title": "Optional dissolution",
+  "url": "/glossary/index.html#optional-dissolution",
+  "type": "Glossary: concept",
+  "excerpt": "An issuer's right to end a sukuk early and repay holders before the maturity date. Example: Estithmar Holding exercised this right on December 11, 2026, repayin"
+ },
+ {
+  "title": "Consent solicitation",
+  "url": "/glossary/index.html#consent-solicitation",
+  "type": "Glossary: concept",
+  "excerpt": "A formal request asking sukuk or bond holders to vote on changing the terms of their certificates. Example: Estithmar holders voted in September 2026 to switch "
+ },
+ {
+  "title": "Self-managed super fund",
+  "url": "/glossary/index.html#self-managed-super-fund",
+  "type": "Glossary: concept",
+  "excerpt": "An Australian retirement fund where the members are also the trustees who run it and choose every asset. Example: members direct contributions into screened sha"
+ },
+ {
+  "title": "Limited recourse borrowing arrangement",
+  "url": "/glossary/index.html#limited-recourse-borrowing-arrangement",
+  "type": "Glossary: concept",
+  "excerpt": "The one borrowing form Australian super law allows inside a self-managed super fund. The property sits in a holding trust, and the financier's claim is limited "
+ },
+ {
+  "title": "Business real property",
+  "url": "/glossary/index.html#business-real-property",
+  "type": "Glossary: concept",
+  "excerpt": "Land and buildings used wholly and exclusively in a business, such as a shop, office, warehouse, or clinic. Since August 10, 2026, new borrowing inside an Austr"
+ },
+ {
+  "title": "Zakat",
+  "url": "/glossary/index.html#zakat",
+  "type": "Glossary: concept",
+  "excerpt": "Obligatory giving of 2.5 percent of qualifying wealth held for one full lunar year, paid when wealth reaches the nisab threshold. For example, $20,000 of net qu"
+ },
+ {
+  "title": "Nisab",
+  "url": "/glossary/index.html#nisab",
+  "type": "Glossary: concept",
+  "excerpt": "The minimum wealth threshold for zakat, set at the value of 85 grams of gold or 595 grams of silver. For example, at November 2026 prices the silver line sat ne"
+ },
+ {
+  "title": "Hawl",
+  "url": "/glossary/index.html#hawl",
+  "type": "Glossary: concept",
+  "excerpt": "One full lunar year, about 354 days, that qualifying wealth must be held before zakat falls due. For example, wealth held from one Ramadan to the next completes"
  }
 ]
