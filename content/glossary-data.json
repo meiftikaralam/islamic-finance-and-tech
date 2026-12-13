@@ -6563,5 +6563,121 @@
     ],
     "first_mentioned": "2026-12-11",
     "edition": "editions/2026-12-11.html"
+  },
+  {
+    "name": "Halyk Leasing",
+    "type": "company",
+    "website": "https://halykleasing.kz",
+    "description": "The leasing arm of Halyk Bank, Kazakhstan's largest bank. It rents vehicles, equipment, and machinery to businesses, and sold its first public mudaraba sukuk in December 2026.",
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://halykleasing.kz"
+      },
+      {
+        "label": "Astana International Exchange, Dec 11",
+        "url": "https://aifc.kz/news/debut-public-sukuk-issuance-by-halyk-leasing-on-aix/"
+      }
+    ],
+    "first_mentioned": "2026-12-12",
+    "edition": "editions/2026-12-12.html"
+  },
+  {
+    "name": "Astana International Exchange",
+    "type": "company",
+    "website": "https://www.aixkz.com",
+    "description": "A stock exchange in Astana, the capital of Kazakhstan, where companies list shares and sukuk for trading. It admitted Halyk Leasing's first public sukuk in December 2026.",
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://www.aixkz.com"
+      },
+      {
+        "label": "AIFC listing announcement, Dec 11",
+        "url": "https://aifc.kz/news/debut-public-sukuk-issuance-by-halyk-leasing-on-aix/"
+      }
+    ],
+    "first_mentioned": "2026-12-12",
+    "edition": "editions/2026-12-12.html"
+  },
+  {
+    "name": "ruya",
+    "type": "company",
+    "website": "https://www.ruyabank.ae",
+    "description": "A digital Islamic bank based in Ajman in the United Arab Emirates, launched in 2024 and licensed by the UAE central bank. Customers bank through its app.",
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://www.ruyabank.ae"
+      },
+      {
+        "label": "VEON agreement announcement, Dec 10",
+        "url": "https://www.veon.com/newsroom/press-releases/veon-digital-finance-group-signs-memorandum-of-understanding-with-ruya-community-islamic-bank-llc-to-explore-banking-as-a-service-partnership-in-the-uae"
+      }
+    ],
+    "first_mentioned": "2026-12-12",
+    "edition": "editions/2026-12-12.html"
+  },
+  {
+    "name": "VEON",
+    "type": "company",
+    "website": "https://www.veon.com",
+    "description": "A telecommunications and digital services group listed on Nasdaq in the USA. Its digital finance arm runs payment and savings apps in several countries.",
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://www.veon.com"
+      },
+      {
+        "label": "VEON agreement announcement, Dec 10",
+        "url": "https://www.veon.com/newsroom/press-releases/veon-digital-finance-group-signs-memorandum-of-understanding-with-ruya-community-islamic-bank-llc-to-explore-banking-as-a-service-partnership-in-the-uae"
+      }
+    ],
+    "first_mentioned": "2026-12-12",
+    "edition": "editions/2026-12-12.html"
+  },
+  {
+    "name": "Meteor",
+    "type": "company",
+    "website": "https://savings.meteoram.com",
+    "description": "A UK savings platform that lets a saver open one account and place money with several banks. Islamic bank accounts reached through Meteor can carry different rates and minimums than the same bank's direct accounts.",
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://savings.meteoram.com"
+      },
+      {
+        "label": "Islamic Finance Guru rates check, Dec 2",
+        "url": "https://www.islamicfinanceguru.com/articles/best-islamic-bank-savings-rates-today-uk"
+      }
+    ],
+    "first_mentioned": "2026-12-12",
+    "edition": "editions/2026-12-12.html"
+  },
+  {
+    "name": "Banking as a service",
+    "type": "concept",
+    "description": "A licensed bank provides accounts and payments behind another company's app. For example, a customer uses the app, while the licensed bank holds the deposit and answers to the regulator.",
+    "sources": [
+      {
+        "label": "VEON agreement announcement, Dec 10",
+        "url": "https://www.veon.com/newsroom/press-releases/veon-digital-finance-group-signs-memorandum-of-understanding-with-ruya-community-islamic-bank-llc-to-explore-banking-as-a-service-partnership-in-the-uae"
+      }
+    ],
+    "first_mentioned": "2026-12-12",
+    "edition": "editions/2026-12-12.html"
+  },
+  {
+    "name": "Notice account",
+    "type": "concept",
+    "description": "A savings account that pays a higher rate in exchange for warning before withdrawal. For example, a 95 day notice account needs 95 days of warning before money comes out.",
+    "sources": [
+      {
+        "label": "Islamic Finance Guru rates check, Dec 2",
+        "url": "https://www.islamicfinanceguru.com/articles/best-islamic-bank-savings-rates-today-uk"
+      }
+    ],
+    "first_mentioned": "2026-12-12",
+    "edition": "editions/2026-12-12.html"
   }
 ]

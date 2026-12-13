@@ -450,6 +450,12 @@
   "excerpt": "Dec 11: how to calculate zakat step by step — plus a Qatar sukuk exchange vote, a cash-only USA rental home fund, and Australia's super borrowing rules."
  },
  {
+  "title": "Islamic Finance News: Mudaraba Sukuk, UK Halal Savings",
+  "url": "/editions/2026-12-12.html",
+  "type": "Newsletter edition",
+  "excerpt": "Dec 12: a Kazakhstan leasing sukuk pays holders 70% of portfolio profit — plus UK halal savings rates by platform and banking as a service."
+ },
+ {
   "title": "Experiment: asking AI to value stocks like Buffett and Graham",
   "url": "/lab/ai-persona-stock-analysis.html",
   "type": "Post",
@@ -3334,5 +3340,47 @@
   "url": "/glossary/index.html#hawl",
   "type": "Glossary: concept",
   "excerpt": "One full lunar year, about 354 days, that qualifying wealth must be held before zakat falls due. For example, wealth held from one Ramadan to the next completes"
+ },
+ {
+  "title": "Halyk Leasing",
+  "url": "/glossary/index.html#halyk-leasing",
+  "type": "Glossary: company",
+  "excerpt": "The leasing arm of Halyk Bank, Kazakhstan's largest bank. It rents vehicles, equipment, and machinery to businesses, and sold its first public mudaraba sukuk in"
+ },
+ {
+  "title": "Astana International Exchange",
+  "url": "/glossary/index.html#astana-international-exchange",
+  "type": "Glossary: company",
+  "excerpt": "A stock exchange in Astana, the capital of Kazakhstan, where companies list shares and sukuk for trading. It admitted Halyk Leasing's first public sukuk in Dece"
+ },
+ {
+  "title": "ruya",
+  "url": "/glossary/index.html#ruya",
+  "type": "Glossary: company",
+  "excerpt": "A digital Islamic bank based in Ajman in the United Arab Emirates, launched in 2024 and licensed by the UAE central bank. Customers bank through its app."
+ },
+ {
+  "title": "VEON",
+  "url": "/glossary/index.html#veon",
+  "type": "Glossary: company",
+  "excerpt": "A telecommunications and digital services group listed on Nasdaq in the USA. Its digital finance arm runs payment and savings apps in several countries."
+ },
+ {
+  "title": "Meteor",
+  "url": "/glossary/index.html#meteor",
+  "type": "Glossary: company",
+  "excerpt": "A UK savings platform that lets a saver open one account and place money with several banks. Islamic bank accounts reached through Meteor can carry different ra"
+ },
+ {
+  "title": "Banking as a service",
+  "url": "/glossary/index.html#banking-as-a-service",
+  "type": "Glossary: concept",
+  "excerpt": "A licensed bank provides accounts and payments behind another company's app. For example, a customer uses the app, while the licensed bank holds the deposit and"
+ },
+ {
+  "title": "Notice account",
+  "url": "/glossary/index.html#notice-account",
+  "type": "Glossary: concept",
+  "excerpt": "A savings account that pays a higher rate in exchange for warning before withdrawal. For example, a 95 day notice account needs 95 days of warning before money "
  }
 ]
