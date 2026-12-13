@@ -456,6 +456,12 @@
   "excerpt": "Dec 12: a Kazakhstan leasing sukuk pays holders 70% of portfolio profit — plus UK halal savings rates by platform and banking as a service."
  },
  {
+  "title": "Islamic Finance News: Algeria Halal Savings, Sukuk Terms",
+  "url": "/editions/2026-12-13.html",
+  "type": "Newsletter edition",
+  "excerpt": "Dec 13: Algeria launches a no-return halal savings plan from about $14, BEXIMCO sukuk terms change, plus sukuk covenants and takaful spin-offs."
+ },
+ {
   "title": "Experiment: asking AI to value stocks like Buffett and Graham",
   "url": "/lab/ai-persona-stock-analysis.html",
   "type": "Post",
@@ -3382,5 +3388,29 @@
   "url": "/glossary/index.html#notice-account",
   "type": "Glossary: concept",
   "excerpt": "A savings account that pays a higher rate in exchange for warning before withdrawal. For example, a 95 day notice account needs 95 days of warning before money "
+ },
+ {
+  "title": "CNEP-Banque",
+  "url": "/glossary/index.html#cnep-banque",
+  "type": "Glossary: company",
+  "excerpt": "Algeria's state-owned savings and housing bank. It sells Shariah-compliant products through dedicated Islamic finance counters in its branches."
+ },
+ {
+  "title": "Sight account",
+  "url": "/glossary/index.html#sight-account",
+  "type": "Glossary: concept",
+  "excerpt": "A bank account where money stays available on demand, with no fixed term. A sight savings account can pay a return or, like Algeria's Idikhar plan, pay nothing."
+ },
+ {
+  "title": "Covenant",
+  "url": "/glossary/index.html#covenant",
+  "type": "Glossary: concept",
+  "excerpt": "A promise written into a financing document, with a remedy if the promise breaks. In sukuk documents, covenants can cover use of proceeds, insurance, and truste"
+ },
+ {
+  "title": "Spin-off",
+  "url": "/glossary/index.html#spin-off",
+  "type": "Glossary: concept",
+  "excerpt": "Separating a business unit into its own company. In Indonesia, sharia insurance units inside conventional insurers must become standalone companies or transfer "
  }
 ]

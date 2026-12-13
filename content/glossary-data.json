@@ -6679,5 +6679,62 @@
     ],
     "first_mentioned": "2026-12-12",
     "edition": "editions/2026-12-12.html"
+  },
+  {
+    "name": "CNEP-Banque",
+    "type": "company",
+    "website": "https://www.cnepbanque.dz/",
+    "description": "Algeria's state-owned savings and housing bank. It sells Shariah-compliant products through dedicated Islamic finance counters in its branches.",
+    "sources": [
+      {
+        "label": "CNEP-Banque accounts and investments",
+        "url": "https://www.cnepbanque.dz/web/en/individuals-space/accounts-and-investments/"
+      },
+      {
+        "label": "DZ Watch, Idikhar launch, Dec 13",
+        "url": "https://dzwatch.dz/en/algeria/cnep-banque-expands-islamic-finance-portfolio-with-idikhar-savings-account-launch"
+      }
+    ],
+    "first_mentioned": "2026-12-13",
+    "edition": "editions/2026-12-13.html"
+  },
+  {
+    "name": "Sight account",
+    "type": "concept",
+    "description": "A bank account where money stays available on demand, with no fixed term. A sight savings account can pay a return or, like Algeria's Idikhar plan, pay nothing.",
+    "sources": [
+      {
+        "label": "DZ Watch, Idikhar launch, Dec 13",
+        "url": "https://dzwatch.dz/en/algeria/cnep-banque-expands-islamic-finance-portfolio-with-idikhar-savings-account-launch"
+      }
+    ],
+    "first_mentioned": "2026-12-13",
+    "edition": "editions/2026-12-13.html"
+  },
+  {
+    "name": "Covenant",
+    "type": "concept",
+    "description": "A promise written into a financing document, with a remedy if the promise breaks. In sukuk documents, covenants can cover use of proceeds, insurance, and trustee inspection rights.",
+    "sources": [
+      {
+        "label": "International Finance, Fitch sukuk review, Dec 10",
+        "url": "https://internationalfinance.com/featured/fitch-says-sukuk-market-remains-resilient-despite-iran-war-and-sharia-related-risks/"
+      }
+    ],
+    "first_mentioned": "2026-12-13",
+    "edition": "editions/2026-12-13.html"
+  },
+  {
+    "name": "Spin-off",
+    "type": "concept",
+    "description": "Separating a business unit into its own company. In Indonesia, sharia insurance units inside conventional insurers must become standalone companies or transfer their portfolios to one.",
+    "sources": [
+      {
+        "label": "IDNFinancials, takaful spin-offs, Dec 9",
+        "url": "https://www.idnfinancials.com/news/72935/ajsi-licensing-advances-as-danantara-prepares-idr500-billion-capital"
+      }
+    ],
+    "first_mentioned": "2026-12-13",
+    "edition": "editions/2026-12-13.html"
   }
 ]

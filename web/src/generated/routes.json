@@ -1059,6 +1059,14 @@
   "date": "2026-12-12"
  },
  {
+  "path": "/editions/2026-12-13.html",
+  "kind": "edition",
+  "slug": "2026-12-13",
+  "title": "Islamic Finance News: Algeria Halal Savings, Sukuk Terms",
+  "description": "Dec 13: Algeria launches a no-return halal savings plan from about $14, BEXIMCO sukuk terms change, plus sukuk covenants and takaful spin-offs.",
+  "date": "2026-12-13"
+ },
+ {
   "path": "/events.html",
   "kind": "page",
   "slug": "events",
