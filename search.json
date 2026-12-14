@@ -462,6 +462,12 @@
   "excerpt": "Dec 13: Algeria launches a no-return halal savings plan from about $14, BEXIMCO sukuk terms change, plus sukuk covenants and takaful spin-offs."
  },
  {
+  "title": "Islamic Finance News: Aircraft Sukuk, Policy Rates",
+  "url": "/editions/2026-12-14.html",
+  "type": "Newsletter edition",
+  "excerpt": "Dec 14: how aircraft leasing firms use sukuk and why only three have issued — plus how a central bank policy rate reaches Islamic banks."
+ },
+ {
   "title": "Experiment: asking AI to value stocks like Buffett and Graham",
   "url": "/lab/ai-persona-stock-analysis.html",
   "type": "Post",
@@ -3412,5 +3418,47 @@
   "url": "/glossary/index.html#spin-off",
   "type": "Glossary: concept",
   "excerpt": "Separating a business unit into its own company. In Indonesia, sharia insurance units inside conventional insurers must become standalone companies or transfer "
+ },
+ {
+  "title": "Fitch Ratings",
+  "url": "/glossary/index.html#fitch-ratings",
+  "type": "Glossary: company",
+  "excerpt": "A credit rating agency that grades how likely borrowers are to repay, including sukuk issuers."
+ },
+ {
+  "title": "AerCap",
+  "url": "/glossary/index.html#aercap",
+  "type": "Glossary: company",
+  "excerpt": "An aircraft leasing company based in Ireland that buys planes and rents them to airlines. It is one of three rated lessors that have issued sukuk."
+ },
+ {
+  "title": "Dubai Aerospace Enterprise",
+  "url": "/glossary/index.html#dubai-aerospace-enterprise",
+  "type": "Glossary: company",
+  "excerpt": "An aviation services and aircraft leasing company based in Dubai, in the United Arab Emirates. It has issued sukuk and Shariah-compliant bank facilities."
+ },
+ {
+  "title": "State Bank of Pakistan",
+  "url": "/glossary/index.html#state-bank-of-pakistan",
+  "type": "Glossary: company",
+  "excerpt": "Pakistan's central bank. It sets the policy rate that guides borrowing costs across the country."
+ },
+ {
+  "title": "Aircraft lessor",
+  "url": "/glossary/index.html#aircraft-lessor",
+  "type": "Glossary: concept",
+  "excerpt": "A company that buys aircraft and rents them to airlines. For example, a lessor owns a plane and an airline pays monthly rent to fly it."
+ },
+ {
+  "title": "Policy rate",
+  "url": "/glossary/index.html#policy-rate",
+  "type": "Glossary: concept",
+  "excerpt": "The main interest rate a central bank sets to guide borrowing costs. For example, Pakistan held its policy rate at 12 per cent in December 2026, and market benc"
+ },
+ {
+  "title": "KIBOR",
+  "url": "/glossary/index.html#kibor",
+  "type": "Glossary: concept",
+  "excerpt": "The Karachi Interbank Offered Rate, the rate at which banks in Pakistan lend to each other. Islamic banks often price new finance using KIBOR plus a margin, for"
  }
 ]

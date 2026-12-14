@@ -6736,5 +6736,116 @@
     ],
     "first_mentioned": "2026-12-13",
     "edition": "editions/2026-12-13.html"
+  },
+  {
+    "name": "Fitch Ratings",
+    "type": "company",
+    "website": "https://www.fitchratings.com",
+    "description": "A credit rating agency that grades how likely borrowers are to repay, including sukuk issuers.",
+    "sources": [
+      {
+        "label": "Fitch Ratings",
+        "url": "https://www.fitchratings.com"
+      },
+      {
+        "label": "Fitch aircraft lessor sukuk review, Dec 14",
+        "url": "https://www.fitchratings.com/research/non-bank-financial-institutions/sukuk-broaden-aircraft-lessor-investor-base-funding-role-stays-small-14-12-2026"
+      }
+    ],
+    "first_mentioned": "2026-12-14",
+    "edition": "editions/2026-12-14.html"
+  },
+  {
+    "name": "AerCap",
+    "type": "company",
+    "website": "https://www.aercap.com",
+    "description": "An aircraft leasing company based in Ireland that buys planes and rents them to airlines. It is one of three rated lessors that have issued sukuk.",
+    "sources": [
+      {
+        "label": "AerCap",
+        "url": "https://www.aercap.com"
+      },
+      {
+        "label": "Fitch aircraft lessor sukuk review, Dec 14",
+        "url": "https://www.fitchratings.com/research/non-bank-financial-institutions/sukuk-broaden-aircraft-lessor-investor-base-funding-role-stays-small-14-12-2026"
+      }
+    ],
+    "first_mentioned": "2026-12-14",
+    "edition": "editions/2026-12-14.html"
+  },
+  {
+    "name": "Dubai Aerospace Enterprise",
+    "type": "company",
+    "website": "https://www.dubaiaerospace.com",
+    "description": "An aviation services and aircraft leasing company based in Dubai, in the United Arab Emirates. It has issued sukuk and Shariah-compliant bank facilities.",
+    "sources": [
+      {
+        "label": "Dubai Aerospace Enterprise",
+        "url": "https://www.dubaiaerospace.com"
+      },
+      {
+        "label": "Fitch aircraft lessor sukuk review, Dec 14",
+        "url": "https://www.fitchratings.com/research/non-bank-financial-institutions/sukuk-broaden-aircraft-lessor-investor-base-funding-role-stays-small-14-12-2026"
+      }
+    ],
+    "first_mentioned": "2026-12-14",
+    "edition": "editions/2026-12-14.html"
+  },
+  {
+    "name": "State Bank of Pakistan",
+    "type": "company",
+    "website": "https://www.sbp.org.pk",
+    "description": "Pakistan's central bank. It sets the policy rate that guides borrowing costs across the country.",
+    "sources": [
+      {
+        "label": "State Bank of Pakistan",
+        "url": "https://www.sbp.org.pk"
+      },
+      {
+        "label": "Mettis Global, policy rate held, Dec 14",
+        "url": "https://www.mettisglobal.news/SBP-keeps-policy-rate-unchanged-at-12-65631"
+      }
+    ],
+    "first_mentioned": "2026-12-14",
+    "edition": "editions/2026-12-14.html"
+  },
+  {
+    "name": "Aircraft lessor",
+    "type": "concept",
+    "description": "A company that buys aircraft and rents them to airlines. For example, a lessor owns a plane and an airline pays monthly rent to fly it.",
+    "sources": [
+      {
+        "label": "Fitch aircraft lessor sukuk review, Dec 14",
+        "url": "https://www.fitchratings.com/research/non-bank-financial-institutions/sukuk-broaden-aircraft-lessor-investor-base-funding-role-stays-small-14-12-2026"
+      }
+    ],
+    "first_mentioned": "2026-12-14",
+    "edition": "editions/2026-12-14.html"
+  },
+  {
+    "name": "Policy rate",
+    "type": "concept",
+    "description": "The main interest rate a central bank sets to guide borrowing costs. For example, Pakistan held its policy rate at 12 per cent in December 2026, and market benchmarks moved with it.",
+    "sources": [
+      {
+        "label": "Mettis Global, policy rate held, Dec 14",
+        "url": "https://www.mettisglobal.news/SBP-keeps-policy-rate-unchanged-at-12-65631"
+      }
+    ],
+    "first_mentioned": "2026-12-14",
+    "edition": "editions/2026-12-14.html"
+  },
+  {
+    "name": "KIBOR",
+    "type": "concept",
+    "description": "The Karachi Interbank Offered Rate, the rate at which banks in Pakistan lend to each other. Islamic banks often price new finance using KIBOR plus a margin, for example KIBOR plus three percentage points.",
+    "sources": [
+      {
+        "label": "Islamic Finance News, Alif Finance plans Sukuk issuance, Dec 14",
+        "url": "https://www.islamicfinancenews.com/alif-finance-plans-sukuk-issuance.html"
+      }
+    ],
+    "first_mentioned": "2026-12-14",
+    "edition": "editions/2026-12-14.html"
   }
 ]
