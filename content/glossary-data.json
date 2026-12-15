@@ -6847,5 +6847,80 @@
     ],
     "first_mentioned": "2026-12-14",
     "edition": "editions/2026-12-14.html"
+  },
+  {
+    "name": "Sukuk index",
+    "type": "concept",
+    "description": "A measured basket of sukuk built by published rules, such as minimum size and time until maturity. Fund managers use it as a target, for example a dollar sukuk index that only holds issues of at least $500 million.",
+    "sources": [
+      {
+        "label": "Islamic Finance News, AAOIFI launches Sukuk Index, Dec 15",
+        "url": "https://www.islamicfinancenews.com/aaoifi-launches-sukuk-index.html"
+      }
+    ],
+    "first_mentioned": "2026-12-15",
+    "edition": "editions/2026-12-15.html"
+  },
+  {
+    "name": "Debt trap",
+    "type": "concept",
+    "description": "A cycle where interest payments take a large share of government revenue year after year, leaving less for public services. For example, interest at 17.5 per cent of revenue leaves $82.50 of every $100 for everything else.",
+    "sources": [
+      {
+        "label": "Islamic Development Bank Institute, debt traps report launch, Dec 14",
+        "url": "https://isdbinstitute.org/isdbi-lseg-overcoming-debt-traps-report/"
+      }
+    ],
+    "first_mentioned": "2026-12-15",
+    "edition": "editions/2026-12-15.html"
+  },
+  {
+    "name": "Local-currency sukuk",
+    "type": "concept",
+    "description": "Sukuk issued in the currency a government collects in taxes, rather than in dollars. Repayment then moves with local revenue, for example a government raising rupiah sukuk to fund a road at home.",
+    "sources": [
+      {
+        "label": "Islamic Development Bank Institute, debt traps report launch, Dec 14",
+        "url": "https://isdbinstitute.org/isdbi-lseg-overcoming-debt-traps-report/"
+      }
+    ],
+    "first_mentioned": "2026-12-15",
+    "edition": "editions/2026-12-15.html"
+  },
+  {
+    "name": "Islamic Development Bank Institute",
+    "type": "company",
+    "website": "https://isdbinstitute.org",
+    "description": "The research arm of the Islamic Development Bank, a development bank owned by member countries. It publishes research on Islamic finance and development, including a December 2026 report on government debt traps.",
+    "sources": [
+      {
+        "label": "Islamic Development Bank Institute",
+        "url": "https://isdbinstitute.org"
+      },
+      {
+        "label": "Islamic Development Bank Institute, debt traps report launch, Dec 14",
+        "url": "https://isdbinstitute.org/isdbi-lseg-overcoming-debt-traps-report/"
+      }
+    ],
+    "first_mentioned": "2026-12-15",
+    "edition": "editions/2026-12-15.html"
+  },
+  {
+    "name": "London Stock Exchange Group",
+    "type": "company",
+    "website": "https://www.lseg.com",
+    "description": "The company that runs the London Stock Exchange in England and sells market data and index services. It co-published a December 2026 report on debt traps with the Islamic Development Bank Institute.",
+    "sources": [
+      {
+        "label": "London Stock Exchange Group",
+        "url": "https://www.lseg.com"
+      },
+      {
+        "label": "Islamic Development Bank Institute, debt traps report launch, Dec 14",
+        "url": "https://isdbinstitute.org/isdbi-lseg-overcoming-debt-traps-report/"
+      }
+    ],
+    "first_mentioned": "2026-12-15",
+    "edition": "editions/2026-12-15.html"
   }
 ]

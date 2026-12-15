@@ -468,6 +468,12 @@
   "excerpt": "Dec 14: how aircraft leasing firms use sukuk and why only three have issued — plus how a central bank policy rate reaches Islamic banks."
  },
  {
+  "title": "Islamic Finance News: Sukuk Index and Debt Traps",
+  "url": "/editions/2026-12-15.html",
+  "type": "Newsletter edition",
+  "excerpt": "Dec 15: how a sukuk index works after AAOIFI launched its own in Manama — plus how local-currency sukuk can help governments caught in debt traps."
+ },
+ {
   "title": "Experiment: asking AI to value stocks like Buffett and Graham",
   "url": "/lab/ai-persona-stock-analysis.html",
   "type": "Post",
@@ -3460,5 +3466,35 @@
   "url": "/glossary/index.html#kibor",
   "type": "Glossary: concept",
   "excerpt": "The Karachi Interbank Offered Rate, the rate at which banks in Pakistan lend to each other. Islamic banks often price new finance using KIBOR plus a margin, for"
+ },
+ {
+  "title": "Sukuk index",
+  "url": "/glossary/index.html#sukuk-index",
+  "type": "Glossary: concept",
+  "excerpt": "A measured basket of sukuk built by published rules, such as minimum size and time until maturity. Fund managers use it as a target, for example a dollar sukuk "
+ },
+ {
+  "title": "Debt trap",
+  "url": "/glossary/index.html#debt-trap",
+  "type": "Glossary: concept",
+  "excerpt": "A cycle where interest payments take a large share of government revenue year after year, leaving less for public services. For example, interest at 17.5 per ce"
+ },
+ {
+  "title": "Local-currency sukuk",
+  "url": "/glossary/index.html#local-currency-sukuk",
+  "type": "Glossary: concept",
+  "excerpt": "Sukuk issued in the currency a government collects in taxes, rather than in dollars. Repayment then moves with local revenue, for example a government raising r"
+ },
+ {
+  "title": "Islamic Development Bank Institute",
+  "url": "/glossary/index.html#islamic-development-bank-institute",
+  "type": "Glossary: company",
+  "excerpt": "The research arm of the Islamic Development Bank, a development bank owned by member countries. It publishes research on Islamic finance and development, includ"
+ },
+ {
+  "title": "London Stock Exchange Group",
+  "url": "/glossary/index.html#london-stock-exchange-group",
+  "type": "Glossary: company",
+  "excerpt": "The company that runs the London Stock Exchange in England and sells market data and index services. It co-published a December 2026 report on debt traps with t"
  }
 ]
