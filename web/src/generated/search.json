@@ -474,6 +474,12 @@
   "excerpt": "Dec 15: how a sukuk index works after AAOIFI launched its own in Manama — plus how local-currency sukuk can help governments caught in debt traps."
  },
  {
+  "title": "Islamic Finance News: Commodity Murabaha and Insurer Caps",
+  "url": "/editions/2026-12-16.html",
+  "type": "Newsletter edition",
+  "excerpt": "Dec 16: how a $30 million commodity murabaha line reaches Indonesian small businesses — plus how a 20 per cent sukuk cap for Saudi insurers may change."
+ },
+ {
   "title": "Experiment: asking AI to value stocks like Buffett and Graham",
   "url": "/lab/ai-persona-stock-analysis.html",
   "type": "Post",
@@ -3496,5 +3502,35 @@
   "url": "/glossary/index.html#london-stock-exchange-group",
   "type": "Glossary: company",
   "excerpt": "The company that runs the London Stock Exchange in England and sells market data and index services. It co-published a December 2026 report on debt traps with t"
+ },
+ {
+  "title": "Islamic Corporation for the Development of the Private Sector",
+  "url": "/glossary/index.html#islamic-corporation-for-the-development-of-the-private-sector",
+  "type": "Glossary: company",
+  "excerpt": "The private sector arm of the Islamic Development Bank group. It provides Shariah-compliant financing to private businesses and local financial institutions in "
+ },
+ {
+  "title": "Indonesia Eximbank",
+  "url": "/glossary/index.html#indonesia-eximbank",
+  "type": "Glossary: company",
+  "excerpt": "Indonesia's state-owned export finance bank. It finances trade and Indonesian contractors, including through an Islamic window supervised by a Shariah board."
+ },
+ {
+  "title": "Risk-based capital",
+  "url": "/glossary/index.html#risk-based-capital",
+  "type": "Glossary: concept",
+  "excerpt": "A rule that ties the capital an insurer must hold to the risk it carries. A pool with riskier assets needs more capital behind it, for example more capital agai"
+ },
+ {
+  "title": "Prudent person principle",
+  "url": "/glossary/index.html#prudent-person-principle",
+  "type": "Glossary: concept",
+  "excerpt": "A rule that an insurer must invest as a careful person would with money held for others. The insurer must be able to explain each investment against its ability"
+ },
+ {
+  "title": "Stress test",
+  "url": "/glossary/index.html#stress-test",
+  "type": "Glossary: concept",
+  "excerpt": "A model of losses under bad conditions, such as falling asset prices or early claims. An insurer uses the result to check it can still pay claims, for example i"
  }
 ]

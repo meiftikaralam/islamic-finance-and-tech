@@ -6922,5 +6922,84 @@
     ],
     "first_mentioned": "2026-12-15",
     "edition": "editions/2026-12-15.html"
+  },
+  {
+    "name": "Islamic Corporation for the Development of the Private Sector",
+    "type": "company",
+    "website": "https://www.icd-ps.org/",
+    "description": "The private sector arm of the Islamic Development Bank group. It provides Shariah-compliant financing to private businesses and local financial institutions in its member countries.",
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://www.icd-ps.org/"
+      },
+      {
+        "label": "ICD, Dec 14 2026",
+        "url": "https://www.icd-ps.org/en/news/icd-and-indonesia-eximbank-successfully-complete-usd-30-million-shariah-compliant-line-of-financing-to-boost-sme-development-in-indonesia"
+      }
+    ],
+    "first_mentioned": "2026-12-16",
+    "edition": "editions/2026-12-16.html"
+  },
+  {
+    "name": "Indonesia Eximbank",
+    "type": "company",
+    "website": "https://www.indonesiaeximbank.go.id",
+    "description": "Indonesia's state-owned export finance bank. It finances trade and Indonesian contractors, including through an Islamic window supervised by a Shariah board.",
+    "sources": [
+      {
+        "label": "Official website",
+        "url": "https://www.indonesiaeximbank.go.id"
+      },
+      {
+        "label": "ICD, Dec 14 2026",
+        "url": "https://www.icd-ps.org/en/news/icd-and-indonesia-eximbank-successfully-complete-usd-30-million-shariah-compliant-line-of-financing-to-boost-sme-development-in-indonesia"
+      }
+    ],
+    "first_mentioned": "2026-12-16",
+    "edition": "editions/2026-12-16.html"
+  },
+  {
+    "name": "Risk-based capital",
+    "type": "concept",
+    "description": "A rule that ties the capital an insurer must hold to the risk it carries. A pool with riskier assets needs more capital behind it, for example more capital against private equity than against government sukuk.",
+    "sources": [
+      {
+        "label": "EnterpriseAM, Dec 15 2026",
+        "url": "https://enterpriseam.com/ksa/2026/12/15/insurance-authority-moves-to-scrap-pre-clearance-for-insurer-investments-ahead-of-risk-based-capital-transition/"
+      }
+    ],
+    "first_mentioned": "2026-12-16",
+    "edition": "editions/2026-12-16.html"
+  },
+  {
+    "name": "Prudent person principle",
+    "type": "concept",
+    "description": "A rule that an insurer must invest as a careful person would with money held for others. The insurer must be able to explain each investment against its ability to manage and absorb risk.",
+    "sources": [
+      {
+        "label": "EnterpriseAM, Dec 15 2026",
+        "url": "https://enterpriseam.com/ksa/2026/12/15/insurance-authority-moves-to-scrap-pre-clearance-for-insurer-investments-ahead-of-risk-based-capital-transition/"
+      },
+      {
+        "label": "House of Saud, Dec 16 2026",
+        "url": "https://houseofsaud.com/saudi-insurers-investment-rule-risk-capital-december-2026/"
+      }
+    ],
+    "first_mentioned": "2026-12-16",
+    "edition": "editions/2026-12-16.html"
+  },
+  {
+    "name": "Stress test",
+    "type": "concept",
+    "description": "A model of losses under bad conditions, such as falling asset prices or early claims. An insurer uses the result to check it can still pay claims, for example if sukuk prices fall before maturity.",
+    "sources": [
+      {
+        "label": "House of Saud, Dec 16 2026",
+        "url": "https://houseofsaud.com/saudi-insurers-investment-rule-risk-capital-december-2026/"
+      }
+    ],
+    "first_mentioned": "2026-12-16",
+    "edition": "editions/2026-12-16.html"
   }
 ]
