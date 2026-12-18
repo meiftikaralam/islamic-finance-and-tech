@@ -480,6 +480,12 @@
   "excerpt": "Dec 16: how a $30 million commodity murabaha line reaches Indonesian small businesses — plus how a 20 per cent sukuk cap for Saudi insurers may change."
  },
  {
+  "title": "Islamic Finance News: Halal App Funding, Forward Ijarah",
+  "url": "/editions/2026-12-17.html",
+  "type": "Newsletter edition",
+  "excerpt": "Dec 17: Egypt halal savings app Bokra raises $7.4 million to expand, Nigeria forward ijarah sukuk opens at 16 to 16.5 per cent, plus green sukuk on waqf land."
+ },
+ {
   "title": "Experiment: asking AI to value stocks like Buffett and Graham",
   "url": "/lab/ai-persona-stock-analysis.html",
   "type": "Post",
@@ -3532,5 +3538,53 @@
   "url": "/glossary/index.html#stress-test",
   "type": "Glossary: concept",
   "excerpt": "A model of losses under bad conditions, such as falling asset prices or early claims. An insurer uses the result to check it can still pay claims, for example i"
+ },
+ {
+  "title": "Bokra",
+  "url": "/glossary/index.html#bokra",
+  "type": "Glossary: company",
+  "excerpt": "An Egyptian halal savings and investment app. Customers put money into products linked to real assets, such as gold, property, and sukuk."
+ },
+ {
+  "title": "Alternative Bank",
+  "url": "/glossary/index.html#alternative-bank",
+  "type": "Glossary: company",
+  "excerpt": "A Nigerian non-interest bank, meaning it operates without interest-based lending. It offers Shariah-compliant accounts and financing."
+ },
+ {
+  "title": "Forward ijarah",
+  "url": "/glossary/index.html#forward-ijarah",
+  "type": "Glossary: concept",
+  "excerpt": "A lease agreed before the asset is ready for use. Example: investors fund offices still being developed, and the bank leases the offices when they are delivered"
+ },
+ {
+  "title": "reNIKOLA",
+  "url": "/glossary/index.html#renikola",
+  "type": "Glossary: company",
+  "excerpt": "A Malaysian renewable energy group that develops and operates solar power plants. It raises money for plants through green sukuk programmes."
+ },
+ {
+  "title": "RAM Ratings",
+  "url": "/glossary/index.html#ram-ratings",
+  "type": "Glossary: company",
+  "excerpt": "A Malaysian credit rating agency. It grades how likely a borrower or sukuk issuer is to pay on time."
+ },
+ {
+  "title": "Power purchase agreement",
+  "url": "/glossary/index.html#power-purchase-agreement",
+  "type": "Glossary: concept",
+  "excerpt": "A long-term contract to buy electricity at agreed terms. Example: a utility agrees to buy a solar plant's power for 21 years, giving the plant steady income."
+ },
+ {
+  "title": "Ring-fenced tranche",
+  "url": "/glossary/index.html#ring-fenced-tranche",
+  "type": "Glossary: concept",
+  "excerpt": "One issue under a financing programme that keeps its own security, promises, and accounts. Trouble in another tranche stays separate from this one."
+ },
+ {
+  "title": "Subordinated notes",
+  "url": "/glossary/index.html#subordinated-notes",
+  "type": "Glossary: concept",
+  "excerpt": "Debt that ranks behind other holders for payment. Example: a sponsor puts in subordinated money first, so sponsor money absorbs losses before sukuk holders do."
  }
 ]

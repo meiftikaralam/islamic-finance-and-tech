@@ -7001,5 +7001,129 @@
     ],
     "first_mentioned": "2026-12-16",
     "edition": "editions/2026-12-16.html"
+  },
+  {
+    "name": "Bokra",
+    "type": "company",
+    "website": "https://bokra.com/en/",
+    "description": "An Egyptian halal savings and investment app. Customers put money into products linked to real assets, such as gold, property, and sukuk.",
+    "sources": [
+      {
+        "label": "Bokra official site",
+        "url": "https://bokra.com/en/"
+      },
+      {
+        "label": "TechCabal, Dec 16",
+        "url": "https://techcabal.com/2026/12/16/bokra-raises-7-4-million-eyes-nigeria/"
+      }
+    ],
+    "first_mentioned": "2026-12-17",
+    "edition": "editions/2026-12-17.html"
+  },
+  {
+    "name": "Alternative Bank",
+    "type": "company",
+    "website": "https://altbank.ng/",
+    "description": "A Nigerian non-interest bank, meaning it operates without interest-based lending. It offers Shariah-compliant accounts and financing.",
+    "sources": [
+      {
+        "label": "Alternative Bank official site",
+        "url": "https://altbank.ng/"
+      },
+      {
+        "label": "Global Nigeria News, Dec 17",
+        "url": "https://globalnigerianews.com/index.php/2026/12/17/alternative-bank-offers-up-to-16-5-on-n10-billion-seven-year-sukuk/"
+      }
+    ],
+    "first_mentioned": "2026-12-17",
+    "edition": "editions/2026-12-17.html"
+  },
+  {
+    "name": "Forward ijarah",
+    "type": "concept",
+    "description": "A lease agreed before the asset is ready for use. Example: investors fund offices still being developed, and the bank leases the offices when they are delivered.",
+    "sources": [
+      {
+        "label": "Global Nigeria News, Dec 17",
+        "url": "https://globalnigerianews.com/index.php/2026/12/17/alternative-bank-offers-up-to-16-5-on-n10-billion-seven-year-sukuk/"
+      }
+    ],
+    "first_mentioned": "2026-12-17",
+    "edition": "editions/2026-12-17.html"
+  },
+  {
+    "name": "reNIKOLA",
+    "type": "company",
+    "website": "https://www.renikola.com",
+    "description": "A Malaysian renewable energy group that develops and operates solar power plants. It raises money for plants through green sukuk programmes.",
+    "sources": [
+      {
+        "label": "reNIKOLA official site",
+        "url": "https://www.renikola.com"
+      },
+      {
+        "label": "KLSE Screener, Dec 17",
+        "url": "https://www.klsescreener.com/v2/news/view/1843658/reNIKOLA_launches_RM5b_Islamic_bond_programme_for_Terengganu_solar_projects"
+      }
+    ],
+    "first_mentioned": "2026-12-17",
+    "edition": "editions/2026-12-17.html"
+  },
+  {
+    "name": "RAM Ratings",
+    "type": "company",
+    "website": "https://www.ram.com.my",
+    "description": "A Malaysian credit rating agency. It grades how likely a borrower or sukuk issuer is to pay on time.",
+    "sources": [
+      {
+        "label": "RAM Ratings official site",
+        "url": "https://www.ram.com.my"
+      },
+      {
+        "label": "RAM Ratings, Dec 17",
+        "url": "https://www.ram.com.my/pressrelease/?prviewid=7550"
+      }
+    ],
+    "first_mentioned": "2026-12-17",
+    "edition": "editions/2026-12-17.html"
+  },
+  {
+    "name": "Power purchase agreement",
+    "type": "concept",
+    "description": "A long-term contract to buy electricity at agreed terms. Example: a utility agrees to buy a solar plant's power for 21 years, giving the plant steady income.",
+    "sources": [
+      {
+        "label": "RAM Ratings, Dec 17",
+        "url": "https://www.ram.com.my/pressrelease/?prviewid=7550"
+      }
+    ],
+    "first_mentioned": "2026-12-17",
+    "edition": "editions/2026-12-17.html"
+  },
+  {
+    "name": "Ring-fenced tranche",
+    "type": "concept",
+    "description": "One issue under a financing programme that keeps its own security, promises, and accounts. Trouble in another tranche stays separate from this one.",
+    "sources": [
+      {
+        "label": "RAM Ratings, Dec 17",
+        "url": "https://www.ram.com.my/pressrelease/?prviewid=7550"
+      }
+    ],
+    "first_mentioned": "2026-12-17",
+    "edition": "editions/2026-12-17.html"
+  },
+  {
+    "name": "Subordinated notes",
+    "type": "concept",
+    "description": "Debt that ranks behind other holders for payment. Example: a sponsor puts in subordinated money first, so sponsor money absorbs losses before sukuk holders do.",
+    "sources": [
+      {
+        "label": "RAM Ratings, Dec 17",
+        "url": "https://www.ram.com.my/pressrelease/?prviewid=7550"
+      }
+    ],
+    "first_mentioned": "2026-12-17",
+    "edition": "editions/2026-12-17.html"
   }
 ]
