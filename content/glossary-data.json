@@ -7125,5 +7125,103 @@
     ],
     "first_mentioned": "2026-12-17",
     "edition": "editions/2026-12-17.html"
+  },
+  {
+    "name": "Codebase Technologies",
+    "type": "company",
+    "website": "https://www.codebtech.com",
+    "description": "A Dubai banking software company that builds Digibanc, a platform banks use for core banking and digital channels. Example: it secured an initial $5 million Shariah-compliant facility in December 2026 to expand governed AI features.",
+    "sources": [
+      {
+        "label": "Codebase Technologies",
+        "url": "https://www.codebtech.com"
+      },
+      {
+        "label": "IBS Intelligence, Dec 16",
+        "url": "https://ibsintelligence.com/ibsi-news/codebase-technologies-secures-5m-funding-to-expand-core-technology/"
+      }
+    ],
+    "first_mentioned": "2026-12-18",
+    "edition": "editions/2026-12-18.html"
+  },
+  {
+    "name": "Shorooq",
+    "type": "company",
+    "website": "https://www.shorooq.com",
+    "description": "An Abu Dhabi investment firm that invests in venture capital, credit, private equity, and real assets. Example: its Nahda Fund II provided Codebase Technologies with an initial $5 million Shariah-compliant facility.",
+    "sources": [
+      {
+        "label": "Shorooq",
+        "url": "https://www.shorooq.com"
+      },
+      {
+        "label": "Dealroom, Dec 16",
+        "url": "https://dealroom.co/news/182401-codebase-lands-5m-shariah-compliant-facility-from-shorooq/"
+      }
+    ],
+    "first_mentioned": "2026-12-18",
+    "edition": "editions/2026-12-18.html"
+  },
+  {
+    "name": "Baillie Gifford",
+    "type": "company",
+    "website": "https://www.bailliegifford.com",
+    "description": "An Edinburgh investment firm that runs long-term equity strategies, including an Islamic Global Equities strategy. Example: its scholar panel whitelisted more than 120 early biotech companies for that strategy.",
+    "sources": [
+      {
+        "label": "Baillie Gifford",
+        "url": "https://www.bailliegifford.com"
+      },
+      {
+        "label": "Baillie Gifford, Islamic investing",
+        "url": "https://www.bailliegifford.com/en/australia/wholesale-clients/insights/ic-article/2026-q4-podcast-69-islamic-equities-10067729/"
+      }
+    ],
+    "first_mentioned": "2026-12-18",
+    "edition": "editions/2026-12-18.html"
+  },
+  {
+    "name": "Shariyah Review Bureau",
+    "type": "company",
+    "website": "https://shariyah.net",
+    "description": "A Bahrain-based Shariah advisory firm that forms independent scholar panels for funds and financial firms. Example: it formed the scholar panel for Baillie Gifford's Islamic Global Equities strategy.",
+    "sources": [
+      {
+        "label": "Shariyah Review Bureau",
+        "url": "https://shariyah.net"
+      },
+      {
+        "label": "Baillie Gifford, Islamic investing",
+        "url": "https://www.bailliegifford.com/en/australia/wholesale-clients/insights/ic-article/2026-q4-podcast-69-islamic-equities-10067729/"
+      }
+    ],
+    "first_mentioned": "2026-12-18",
+    "edition": "editions/2026-12-18.html"
+  },
+  {
+    "name": "Governed AI",
+    "type": "concept",
+    "description": "Artificial intelligence used with controls on data access, human approval, and records of decisions. Example: a bank lets AI help check a loan application, and a human approves the final decision.",
+    "sources": [
+      {
+        "label": "IBS Intelligence, Dec 16",
+        "url": "https://ibsintelligence.com/ibsi-news/codebase-technologies-secures-5m-funding-to-expand-core-technology/"
+      }
+    ],
+    "first_mentioned": "2026-12-18",
+    "edition": "editions/2026-12-18.html"
+  },
+  {
+    "name": "Whitelist",
+    "type": "concept",
+    "description": "A list of companies a fund may consider after extra review, even when a mechanical screen excluded them. Example: more than 120 biotech companies were whitelisted for one Islamic equities strategy.",
+    "sources": [
+      {
+        "label": "Baillie Gifford, Islamic investing",
+        "url": "https://www.bailliegifford.com/en/australia/wholesale-clients/insights/ic-article/2026-q4-podcast-69-islamic-equities-10067729/"
+      }
+    ],
+    "first_mentioned": "2026-12-18",
+    "edition": "editions/2026-12-18.html"
   }
 ]

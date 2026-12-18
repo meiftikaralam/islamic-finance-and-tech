@@ -1099,6 +1099,14 @@
   "date": "2026-12-17"
  },
  {
+  "path": "/editions/2026-12-18.html",
+  "kind": "edition",
+  "slug": "2026-12-18",
+  "title": "Islamic Finance News: Governed AI Banking, Halal Screening",
+  "description": "Dec 18: how governed AI works inside core banking software for Islamic banks — plus why halal stock screens can exclude young biotech drug firms.",
+  "date": "2026-12-18"
+ },
+ {
   "path": "/events.html",
   "kind": "page",
   "slug": "events",

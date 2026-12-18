@@ -486,6 +486,12 @@
   "excerpt": "Dec 17: Egypt halal savings app Bokra raises $7.4 million to expand, Nigeria forward ijarah sukuk opens at 16 to 16.5 per cent, plus green sukuk on waqf land."
  },
  {
+  "title": "Islamic Finance News: Governed AI Banking, Halal Screening",
+  "url": "/editions/2026-12-18.html",
+  "type": "Newsletter edition",
+  "excerpt": "Dec 18: how governed AI works inside core banking software for Islamic banks — plus why halal stock screens can exclude young biotech drug firms."
+ },
+ {
   "title": "Experiment: asking AI to value stocks like Buffett and Graham",
   "url": "/lab/ai-persona-stock-analysis.html",
   "type": "Post",
@@ -3586,5 +3592,41 @@
   "url": "/glossary/index.html#subordinated-notes",
   "type": "Glossary: concept",
   "excerpt": "Debt that ranks behind other holders for payment. Example: a sponsor puts in subordinated money first, so sponsor money absorbs losses before sukuk holders do."
+ },
+ {
+  "title": "Codebase Technologies",
+  "url": "/glossary/index.html#codebase-technologies",
+  "type": "Glossary: company",
+  "excerpt": "A Dubai banking software company that builds Digibanc, a platform banks use for core banking and digital channels. Example: it secured an initial $5 million Sha"
+ },
+ {
+  "title": "Shorooq",
+  "url": "/glossary/index.html#shorooq",
+  "type": "Glossary: company",
+  "excerpt": "An Abu Dhabi investment firm that invests in venture capital, credit, private equity, and real assets. Example: its Nahda Fund II provided Codebase Technologies"
+ },
+ {
+  "title": "Baillie Gifford",
+  "url": "/glossary/index.html#baillie-gifford",
+  "type": "Glossary: company",
+  "excerpt": "An Edinburgh investment firm that runs long-term equity strategies, including an Islamic Global Equities strategy. Example: its scholar panel whitelisted more t"
+ },
+ {
+  "title": "Shariyah Review Bureau",
+  "url": "/glossary/index.html#shariyah-review-bureau",
+  "type": "Glossary: company",
+  "excerpt": "A Bahrain-based Shariah advisory firm that forms independent scholar panels for funds and financial firms. Example: it formed the scholar panel for Baillie Giff"
+ },
+ {
+  "title": "Governed AI",
+  "url": "/glossary/index.html#governed-ai",
+  "type": "Glossary: concept",
+  "excerpt": "Artificial intelligence used with controls on data access, human approval, and records of decisions. Example: a bank lets AI help check a loan application, and "
+ },
+ {
+  "title": "Whitelist",
+  "url": "/glossary/index.html#whitelist",
+  "type": "Glossary: concept",
+  "excerpt": "A list of companies a fund may consider after extra review, even when a mechanical screen excluded them. Example: more than 120 biotech companies were whitelist"
  }
 ]
