@@ -1107,6 +1107,14 @@
   "date": "2026-12-18"
  },
  {
+  "path": "/editions/2026-12-19.html",
+  "kind": "edition",
+  "slug": "2026-12-19",
+  "title": "Islamic Finance News: Islamic Benchmark Sukuk, Halal ISA",
+  "description": "Dec 19: Pakistan closes its first corporate sukuk priced off an Islamic benchmark — plus the UK halal cash ISA limit stays at £20,000.",
+  "date": "2026-12-19"
+ },
+ {
   "path": "/events.html",
   "kind": "page",
   "slug": "events",

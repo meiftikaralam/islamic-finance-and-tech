@@ -492,6 +492,12 @@
   "excerpt": "Dec 18: how governed AI works inside core banking software for Islamic banks — plus why halal stock screens can exclude young biotech drug firms."
  },
  {
+  "title": "Islamic Finance News: Islamic Benchmark Sukuk, Halal ISA",
+  "url": "/editions/2026-12-19.html",
+  "type": "Newsletter edition",
+  "excerpt": "Dec 19: Pakistan closes its first corporate sukuk priced off an Islamic benchmark — plus the UK halal cash ISA limit stays at £20,000."
+ },
+ {
   "title": "Experiment: asking AI to value stocks like Buffett and Graham",
   "url": "/lab/ai-persona-stock-analysis.html",
   "type": "Post",
@@ -3628,5 +3634,29 @@
   "url": "/glossary/index.html#whitelist",
   "type": "Glossary: concept",
   "excerpt": "A list of companies a fund may consider after extra review, even when a mechanical screen excluded them. Example: more than 120 biotech companies were whitelist"
+ },
+ {
+  "title": "Pakistan Mortgage Refinance Company",
+  "url": "/glossary/index.html#pakistan-mortgage-refinance-company",
+  "type": "Glossary: company",
+  "excerpt": "A Pakistani company that provides long-term funding to banks and other home finance lenders, so they can offer more home finance. Example: it closed a Rs3 billi"
+ },
+ {
+  "title": "Al Meezan Investment Management",
+  "url": "/glossary/index.html#al-meezan-investment-management",
+  "type": "Glossary: company",
+  "excerpt": "A Pakistani asset manager that runs Shariah-compliant mutual funds and arranges Islamic finance deals. Example: it arranged PMRC's Rs3 billion sukuk in December"
+ },
+ {
+  "title": "Islamic benchmark",
+  "url": "/glossary/index.html#islamic-benchmark",
+  "type": "Glossary: concept",
+  "excerpt": "A published reference rate drawn from Shariah-compliant market activity, used to set the profit rate on Islamic financing. Example: a sukuk paying the Islamic b"
+ },
+ {
+  "title": "Cash ISA",
+  "url": "/glossary/index.html#cash-isa",
+  "type": "Glossary: concept",
+  "excerpt": "A UK Individual Savings Account that holds bank deposits, with profit inside it free of UK tax up to the yearly limit. Example: a halal cash ISA with an Islamic"
  }
 ]

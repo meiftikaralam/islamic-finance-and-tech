@@ -7223,5 +7223,67 @@
     ],
     "first_mentioned": "2026-12-18",
     "edition": "editions/2026-12-18.html"
+  },
+  {
+    "name": "Pakistan Mortgage Refinance Company",
+    "type": "company",
+    "website": "https://pmrc.com.pk/about-us/",
+    "description": "A Pakistani company that provides long-term funding to banks and other home finance lenders, so they can offer more home finance. Example: it closed a Rs3 billion sukuk in December 2026 to refinance home finance portfolios.",
+    "sources": [
+      {
+        "label": "PMRC, About",
+        "url": "https://pmrc.com.pk/about-us/"
+      },
+      {
+        "label": "Pakistan Stock Exchange, Al Meezan arranges Rs3bn PMRC Sukuk",
+        "url": "https://psx.org.pk/news/al-meezan-arranges-rs3bn-pmrc-sukuk-2727099"
+      }
+    ],
+    "first_mentioned": "2026-12-19",
+    "edition": "editions/2026-12-19.html"
+  },
+  {
+    "name": "Al Meezan Investment Management",
+    "type": "company",
+    "website": "https://www.almeezangroup.com/",
+    "description": "A Pakistani asset manager that runs Shariah-compliant mutual funds and arranges Islamic finance deals. Example: it arranged PMRC's Rs3 billion sukuk in December 2026.",
+    "sources": [
+      {
+        "label": "Al Meezan Investments",
+        "url": "https://www.almeezangroup.com/"
+      },
+      {
+        "label": "Pakistan Stock Exchange, Al Meezan arranges Rs3bn PMRC Sukuk",
+        "url": "https://psx.org.pk/news/al-meezan-arranges-rs3bn-pmrc-sukuk-2727099"
+      }
+    ],
+    "first_mentioned": "2026-12-19",
+    "edition": "editions/2026-12-19.html"
+  },
+  {
+    "name": "Islamic benchmark",
+    "type": "concept",
+    "description": "A published reference rate drawn from Shariah-compliant market activity, used to set the profit rate on Islamic financing. Example: a sukuk paying the Islamic base rate plus 0.20 per cent a year.",
+    "sources": [
+      {
+        "label": "Pakistan Stock Exchange, Al Meezan arranges Rs3bn PMRC Sukuk",
+        "url": "https://psx.org.pk/news/al-meezan-arranges-rs3bn-pmrc-sukuk-2727099"
+      }
+    ],
+    "first_mentioned": "2026-12-19",
+    "edition": "editions/2026-12-19.html"
+  },
+  {
+    "name": "Cash ISA",
+    "type": "concept",
+    "description": "A UK Individual Savings Account that holds bank deposits, with profit inside it free of UK tax up to the yearly limit. Example: a halal cash ISA with an Islamic bank paying 5.30 per cent expected profit.",
+    "sources": [
+      {
+        "label": "Ziyad Finance, Are ISAs Halal",
+        "url": "https://ziyadfinance.com/learn/halal-isa"
+      }
+    ],
+    "first_mentioned": "2026-12-19",
+    "edition": "editions/2026-12-19.html"
   }
 ]
