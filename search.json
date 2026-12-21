@@ -498,6 +498,12 @@
   "excerpt": "Dec 19: Pakistan closes its first corporate sukuk priced off an Islamic benchmark — plus the UK halal cash ISA limit stays at £20,000."
  },
  {
+  "title": "Islamic Finance News: Shariah Adviser Firms, Surety Pools",
+  "url": "/editions/2026-12-20.html",
+  "type": "Newsletter edition",
+  "excerpt": "Dec 20: how Malaysia wants Shariah advice run by firms with lifelong checks — plus how a pooled surety fund can back halal small-business finance."
+ },
+ {
   "title": "Experiment: asking AI to value stocks like Buffett and Graham",
   "url": "/lab/ai-persona-stock-analysis.html",
   "type": "Post",
@@ -3658,5 +3664,29 @@
   "url": "/glossary/index.html#cash-isa",
   "type": "Glossary: concept",
   "excerpt": "A UK Individual Savings Account that holds bank deposits, with profit inside it free of UK tax up to the yearly limit. Example: a halal cash ISA with an Islamic"
+ },
+ {
+  "title": "Maqasid al-Shariah",
+  "url": "/glossary/index.html#maqasid-al-shariah",
+  "type": "Glossary: concept",
+  "excerpt": "The higher objectives of Islamic law, such as protecting wealth and preventing harm. Malaysia's regulator wants Islamic capital market products to show how they"
+ },
+ {
+  "title": "Registered Shariah Adviser",
+  "url": "/glossary/index.html#registered-shariah-adviser",
+  "type": "Glossary: concept",
+  "excerpt": "A person or firm Malaysia's securities regulator allows to advise on whether a capital market product follows Islamic rules. A 2026 proposal would move advisers"
+ },
+ {
+  "title": "Credit Surety Fund",
+  "url": "/glossary/index.html#credit-surety-fund",
+  "type": "Glossary: concept",
+  "excerpt": "A Philippine programme where cooperatives, local government units and partner institutions pool contributions. The pool stands as security for small-business bo"
+ },
+ {
+  "title": "Al-Amanah Islamic Investment Bank of the Philippines",
+  "url": "/glossary/index.html#al-amanah-islamic-investment-bank-of-the-philippines",
+  "type": "Glossary: company",
+  "excerpt": "The Philippines' only Islamic bank. In December 2026 it agreed to explore financing cooperatives and small firms through the Credit Surety Fund programme."
  }
 ]

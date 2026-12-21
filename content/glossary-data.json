@@ -7285,5 +7285,57 @@
     ],
     "first_mentioned": "2026-12-19",
     "edition": "editions/2026-12-19.html"
+  },
+  {
+    "name": "Maqasid al-Shariah",
+    "type": "concept",
+    "description": "The higher objectives of Islamic law, such as protecting wealth and preventing harm. Malaysia's regulator wants Islamic capital market products to show how they serve these objectives.",
+    "sources": [
+      {
+        "label": "Securities Commission Malaysia",
+        "url": "https://www.sc.com.my/resources/media/media-release/sc-proposes-shariah-governance-framework-for-islamic-capital-market-anchored-by-maqasid-al-shariah"
+      }
+    ],
+    "first_mentioned": "2026-12-20",
+    "edition": "editions/2026-12-20.html"
+  },
+  {
+    "name": "Registered Shariah Adviser",
+    "type": "concept",
+    "description": "A person or firm Malaysia's securities regulator allows to advise on whether a capital market product follows Islamic rules. A 2026 proposal would move advisers into a company model with a board and Shariah committee.",
+    "sources": [
+      {
+        "label": "Securities Commission Malaysia",
+        "url": "https://www.sc.com.my/resources/media/media-release/sc-proposes-shariah-governance-framework-for-islamic-capital-market-anchored-by-maqasid-al-shariah"
+      }
+    ],
+    "first_mentioned": "2026-12-20",
+    "edition": "editions/2026-12-20.html"
+  },
+  {
+    "name": "Credit Surety Fund",
+    "type": "concept",
+    "description": "A Philippine programme where cooperatives, local government units and partner institutions pool contributions. The pool stands as security for small-business borrowing in place of collateral such as land.",
+    "sources": [
+      {
+        "label": "Philippine News Agency",
+        "url": "https://www.pna.gov.ph/article/phs-lone-islamic-bank-eyes-financing-to-coops-msmes"
+      }
+    ],
+    "first_mentioned": "2026-12-20",
+    "edition": "editions/2026-12-20.html"
+  },
+  {
+    "name": "Al-Amanah Islamic Investment Bank of the Philippines",
+    "type": "company",
+    "description": "The Philippines' only Islamic bank. In December 2026 it agreed to explore financing cooperatives and small firms through the Credit Surety Fund programme.",
+    "sources": [
+      {
+        "label": "Philippine News Agency",
+        "url": "https://www.pna.gov.ph/article/phs-lone-islamic-bank-eyes-financing-to-coops-msmes"
+      }
+    ],
+    "first_mentioned": "2026-12-20",
+    "edition": "editions/2026-12-20.html"
   }
 ]
