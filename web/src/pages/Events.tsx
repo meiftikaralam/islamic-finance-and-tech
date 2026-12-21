@@ -58,11 +58,10 @@ export function Events() {
 
       <h2>Dates to watch</h2>
       <p>
-        Two annual events have announced 2027 dates but have not opened
+        One annual event has announced its 2027 dates but has not opened
         registration yet: the 64th ISNA Annual Convention (September 3–6,
-        2027, in St. Louis, Missouri) and the IFN Americas Forum (June 15,
-        2027, in New York). They move into the list above once registration
-        opens.
+        2027, in St. Louis, Missouri). It moves into the list above once
+        registration opens.
       </p>
       <p>
         These annual events have not announced their next dates yet: the
