@@ -504,6 +504,12 @@
   "excerpt": "Dec 20: how Malaysia wants Shariah advice run by firms with lifelong checks — plus how a pooled surety fund can back halal small-business finance."
  },
  {
+  "title": "Islamic Finance News: Halal Peer-to-Peer Lending, Licences",
+  "url": "/editions/2026-12-21.html",
+  "type": "Newsletter edition",
+  "excerpt": "Dec 21: Saudi halal peer-to-peer lender Moneymoon raises $6 million for AI credit checks — plus Afghanistan grants six full Islamic banking licences."
+ },
+ {
   "title": "Experiment: asking AI to value stocks like Buffett and Graham",
   "url": "/lab/ai-persona-stock-analysis.html",
   "type": "Post",
@@ -3688,5 +3694,35 @@
   "url": "/glossary/index.html#al-amanah-islamic-investment-bank-of-the-philippines",
   "type": "Glossary: company",
   "excerpt": "The Philippines' only Islamic bank. In December 2026 it agreed to explore financing cooperatives and small firms through the Credit Surety Fund programme."
+ },
+ {
+  "title": "Moneymoon",
+  "url": "/glossary/index.html#moneymoon",
+  "type": "Glossary: company",
+  "excerpt": "A Saudi Arabia platform where individual investors fund small personal financing for individual borrowers through commodity murabaha contracts. It operates in t"
+ },
+ {
+  "title": "Peer-to-peer lending",
+  "url": "/glossary/index.html#peer-to-peer-lending",
+  "type": "Glossary: concept",
+  "excerpt": "A model where individual investors fund financing for individual borrowers through a platform that runs checks and paperwork. For example, ten investors can eac"
+ },
+ {
+  "title": "Simah",
+  "url": "/glossary/index.html#simah",
+  "type": "Glossary: company",
+  "excerpt": "The Saudi credit bureau. It holds credit histories that lenders check before approving financing."
+ },
+ {
+  "title": "Da Afghanistan Bank",
+  "url": "/glossary/index.html#da-afghanistan-bank",
+  "type": "Glossary: company",
+  "excerpt": "Afghanistan's central bank. In December 2026 it granted full Islamic banking licences to six commercial banks and removed remaining withdrawal restrictions."
+ },
+ {
+  "title": "Correspondent banking",
+  "url": "/glossary/index.html#correspondent-banking",
+  "type": "Glossary: concept",
+  "excerpt": "A foreign bank holds accounts and clears payments for a local bank in another country. For example, a bank in Kabul may need a foreign correspondent to receive "
  }
 ]

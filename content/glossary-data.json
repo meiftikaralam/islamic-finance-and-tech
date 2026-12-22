@@ -7337,5 +7337,85 @@
     ],
     "first_mentioned": "2026-12-20",
     "edition": "editions/2026-12-20.html"
+  },
+  {
+    "name": "Moneymoon",
+    "type": "company",
+    "website": "https://moneymoon.sa/en/about-us/",
+    "description": "A Saudi Arabia platform where individual investors fund small personal financing for individual borrowers through commodity murabaha contracts. It operates in the Saudi Central Bank regulatory sandbox.",
+    "sources": [
+      {
+        "label": "Moneymoon",
+        "url": "https://moneymoon.sa/en/about-us/"
+      },
+      {
+        "label": "Wamda",
+        "url": "https://www.wamda.com/2026/12/saudi-arabia-moneymoon-raises-6-million-scale-p2p-lending"
+      }
+    ],
+    "first_mentioned": "2026-12-21",
+    "edition": "editions/2026-12-21.html"
+  },
+  {
+    "name": "Peer-to-peer lending",
+    "type": "concept",
+    "description": "A model where individual investors fund financing for individual borrowers through a platform that runs checks and paperwork. For example, ten investors can each fund part of one small personal financing request.",
+    "sources": [
+      {
+        "label": "FWDStart",
+        "url": "https://www.fwdstart.me/p/saudi-moneymoon-raises-6-1-million-series-a-s60-ventures-peer-to-peer-lending"
+      }
+    ],
+    "first_mentioned": "2026-12-21",
+    "edition": "editions/2026-12-21.html"
+  },
+  {
+    "name": "Simah",
+    "type": "company",
+    "website": "https://www.simah.com/",
+    "description": "The Saudi credit bureau. It holds credit histories that lenders check before approving financing.",
+    "sources": [
+      {
+        "label": "Simah",
+        "url": "https://www.simah.com/"
+      },
+      {
+        "label": "FWDStart",
+        "url": "https://www.fwdstart.me/p/saudi-moneymoon-raises-6-1-million-series-a-s60-ventures-peer-to-peer-lending"
+      }
+    ],
+    "first_mentioned": "2026-12-21",
+    "edition": "editions/2026-12-21.html"
+  },
+  {
+    "name": "Da Afghanistan Bank",
+    "type": "company",
+    "website": "https://www.dab.gov.af/",
+    "description": "Afghanistan's central bank. In December 2026 it granted full Islamic banking licences to six commercial banks and removed remaining withdrawal restrictions.",
+    "sources": [
+      {
+        "label": "Da Afghanistan Bank",
+        "url": "https://www.dab.gov.af/"
+      },
+      {
+        "label": "DOSSIER International",
+        "url": "https://dossier.themuslim.company/article/afghanistan-licences-six-banks-for-full-islamic-banking/"
+      }
+    ],
+    "first_mentioned": "2026-12-21",
+    "edition": "editions/2026-12-21.html"
+  },
+  {
+    "name": "Correspondent banking",
+    "type": "concept",
+    "description": "A foreign bank holds accounts and clears payments for a local bank in another country. For example, a bank in Kabul may need a foreign correspondent to receive dollar remittances for customers.",
+    "sources": [
+      {
+        "label": "DOSSIER International",
+        "url": "https://dossier.themuslim.company/article/afghanistan-licences-six-banks-for-full-islamic-banking/"
+      }
+    ],
+    "first_mentioned": "2026-12-21",
+    "edition": "editions/2026-12-21.html"
   }
 ]

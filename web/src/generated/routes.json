@@ -1123,6 +1123,14 @@
   "date": "2026-12-20"
  },
  {
+  "path": "/editions/2026-12-21.html",
+  "kind": "edition",
+  "slug": "2026-12-21",
+  "title": "Islamic Finance News: Halal Peer-to-Peer Lending, Licences",
+  "description": "Dec 21: Saudi halal peer-to-peer lender Moneymoon raises $6 million for AI credit checks — plus Afghanistan grants six full Islamic banking licences.",
+  "date": "2026-12-21"
+ },
+ {
   "path": "/events.html",
   "kind": "page",
   "slug": "events",

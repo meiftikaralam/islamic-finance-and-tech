@@ -142,6 +142,7 @@
 - [Islamic Finance News: Governed AI Banking, Halal Screening](https://islamicfintech.org/editions/2026-12-18.html)
 - [Islamic Finance News: Islamic Benchmark Sukuk, Halal ISA](https://islamicfintech.org/editions/2026-12-19.html)
 - [Islamic Finance News: Shariah Adviser Firms, Surety Pools](https://islamicfintech.org/editions/2026-12-20.html)
+- [Islamic Finance News: Halal Peer-to-Peer Lending, Licences](https://islamicfintech.org/editions/2026-12-21.html)
 - [Experiment: asking AI to value stocks like Buffett and Graham](https://islamicfintech.org/lab/ai-persona-stock-analysis.html)
 - [Cur8 USD Income Fund Explained: Halal Income in Dollars](https://islamicfintech.org/lab/cur8-usd-income-fund.html)
 - [Halal robo-advisors, explained: what they are and who's actually offering one](https://islamicfintech.org/lab/halal-robo-advisors.html)
