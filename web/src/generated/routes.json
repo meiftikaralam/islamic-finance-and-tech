@@ -1131,6 +1131,14 @@
   "date": "2026-12-21"
  },
  {
+  "path": "/editions/2026-12-23.html",
+  "kind": "edition",
+  "slug": "2026-12-23",
+  "title": "Islamic Finance News: Tokenised Funds, Halal Business Finance",
+  "description": "Dec 23: how a tokenised Shariah fund keeps its price and rules attached — plus halal business finance in Australia and the A$3 million bank floor for firms.",
+  "date": "2026-12-23"
+ },
+ {
   "path": "/events.html",
   "kind": "page",
   "slug": "events",

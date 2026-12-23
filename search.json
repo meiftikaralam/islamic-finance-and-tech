@@ -510,6 +510,12 @@
   "excerpt": "Dec 21: Saudi halal peer-to-peer lender Moneymoon raises $6 million for AI credit checks — plus Afghanistan grants six full Islamic banking licences."
  },
  {
+  "title": "Islamic Finance News: Tokenised Funds, Halal Business Finance",
+  "url": "/editions/2026-12-23.html",
+  "type": "Newsletter edition",
+  "excerpt": "Dec 23: how a tokenised Shariah fund keeps its price and rules attached — plus halal business finance in Australia and the A$3 million bank floor for firms."
+ },
+ {
   "title": "Experiment: asking AI to value stocks like Buffett and Graham",
   "url": "/lab/ai-persona-stock-analysis.html",
   "type": "Post",
@@ -3724,5 +3730,47 @@
   "url": "/glossary/index.html#correspondent-banking",
   "type": "Glossary: concept",
   "excerpt": "A foreign bank holds accounts and clears payments for a local bank in another country. For example, a bank in Kabul may need a foreign correspondent to receive "
+ },
+ {
+  "title": "SHUAA Capital",
+  "url": "/glossary/index.html#shuaa-capital",
+  "type": "Glossary: company",
+  "excerpt": "An investment firm listed in Dubai, in the United Arab Emirates, providing asset management and investment banking. In December 2026 it announced a programme of"
+ },
+ {
+  "title": "Chainlink",
+  "url": "/glossary/index.html#chainlink",
+  "type": "Glossary: company",
+  "excerpt": "A blockchain data and connection provider. Its standards publish fund prices to a blockchain, automate fund servicing, and move fund units between blockchain ne"
+ },
+ {
+  "title": "Synthesys",
+  "url": "/glossary/index.html#synthesys",
+  "type": "Glossary: company",
+  "excerpt": "A tokenised-fund infrastructure company. Its Mint system issues fund tokens and its network connects more than 120 regulated distribution channels."
+ },
+ {
+  "title": "Tokenised fund",
+  "url": "/glossary/index.html#tokenised-fund",
+  "type": "Glossary: concept",
+  "excerpt": "A fund whose units are recorded as digital tokens on a blockchain, a shared record book maintained by many computers. For example, each token can carry the fund"
+ },
+ {
+  "title": "Transfer agent",
+  "url": "/glossary/index.html#transfer-agent",
+  "type": "Glossary: concept",
+  "excerpt": "The service that keeps the official list of fund unit holders and records subscriptions, redemptions, and distributions. For example, it records an investor sel"
+ },
+ {
+  "title": "NAB",
+  "url": "/glossary/index.html#nab",
+  "type": "Glossary: company",
+  "excerpt": "One of Australia's large banks. Its specialist Islamic finance team offers business facilities from A$3 million for property, construction, acquisitions, equipm"
+ },
+ {
+  "title": "Ijarah",
+  "url": "/glossary/index.html#ijarah",
+  "type": "Glossary: concept",
+  "excerpt": "A lease contract in Islamic finance. The financier buys an asset and leases it to the customer, who pays rent for use and gains ownership at the end under the l"
  }
 ]
