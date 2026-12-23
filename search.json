@@ -510,6 +510,12 @@
   "excerpt": "Dec 21: Saudi halal peer-to-peer lender Moneymoon raises $6 million for AI credit checks — plus Afghanistan grants six full Islamic banking licences."
  },
  {
+  "title": "Islamic Finance News: Digital Dirham, Halal Open Finance",
+  "url": "/editions/2026-12-22.html",
+  "type": "Newsletter edition",
+  "excerpt": "Dec 22: ADIB settles a first Digital Dirham payment to Azerbaijan, Zetrix dividend ruling set for January 4 — plus open finance and amana in halal banking."
+ },
+ {
   "title": "Islamic Finance News: Tokenised Funds, Halal Business Finance",
   "url": "/editions/2026-12-23.html",
   "type": "Newsletter edition",
@@ -3730,6 +3736,60 @@
   "url": "/glossary/index.html#correspondent-banking",
   "type": "Glossary: concept",
   "excerpt": "A foreign bank holds accounts and clears payments for a local bank in another country. For example, a bank in Kabul may need a foreign correspondent to receive "
+ },
+ {
+  "title": "Azer-Turk Bank",
+  "url": "/glossary/index.html#azer-turk-bank",
+  "type": "Glossary: company",
+  "excerpt": "A state-owned bank in Azerbaijan offering retail and commercial banking. In December 2026 it received a Digital Dirham payment from Abu Dhabi Islamic Bank for t"
+ },
+ {
+  "title": "Digital Dirham",
+  "url": "/glossary/index.html#digital-dirham",
+  "type": "Glossary: concept",
+  "excerpt": "Digital money issued under the United Arab Emirates central bank system, with value following the UAE dirham. For example, Abu Dhabi Islamic Bank sold AED1 mill"
+ },
+ {
+  "title": "Jisr",
+  "url": "/glossary/index.html#jisr",
+  "type": "Glossary: concept",
+  "excerpt": "A platform built and operated by the Central Bank of the UAE for payments in several central bank digital currencies. For example, it settled the December 2026 "
+ },
+ {
+  "title": "Central bank digital currency",
+  "url": "/glossary/index.html#central-bank-digital-currency",
+  "type": "Glossary: concept",
+  "excerpt": "Digital money issued by a central bank, with value following the national currency. For example, the Digital Dirham follows the UAE dirham and can settle paymen"
+ },
+ {
+  "title": "Open finance",
+  "url": "/glossary/index.html#open-finance",
+  "type": "Glossary: concept",
+  "excerpt": "A system where a customer gives permission for account data at one bank to be shared with another bank or licensed app. For example, balances from several banks"
+ },
+ {
+  "title": "Amana",
+  "url": "/glossary/index.html#amana",
+  "type": "Glossary: concept",
+  "excerpt": "The duty to safeguard what another person has entrusted to your care. For example, a bank holding customer data should use it only for the agreed purpose and le"
+ },
+ {
+  "title": "Account aggregation",
+  "url": "/glossary/index.html#account-aggregation",
+  "type": "Glossary: concept",
+  "excerpt": "Bringing balances and transactions from several banks into one view with customer permission. For example, one app can total savings across banks before a zakat"
+ },
+ {
+  "title": "Al Salam Bank",
+  "url": "/glossary/index.html#al-salam-bank",
+  "type": "Glossary: company",
+  "excerpt": "An Islamic retail bank in Bahrain. Its ONE App marketplace combines account aggregation with Shariah-compliant services."
+ },
+ {
+  "title": "Pacific Trustees",
+  "url": "/glossary/index.html#pacific-trustees",
+  "type": "Glossary: company",
+  "excerpt": "A Malaysian trust company that acts as trustee for bonds and sukuk. In December 2026 it applied to intervene in the Bursa Malaysia dividend suit involving Zetri"
  },
  {
   "title": "SHUAA Capital",

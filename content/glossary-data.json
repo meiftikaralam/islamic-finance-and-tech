@@ -7419,6 +7419,138 @@
     "edition": "editions/2026-12-21.html"
   },
   {
+    "name": "Azer-Turk Bank",
+    "type": "company",
+    "website": "https://atb.az",
+    "description": "A state-owned bank in Azerbaijan offering retail and commercial banking. In December 2026 it received a Digital Dirham payment from Abu Dhabi Islamic Bank for treasury needs.",
+    "sources": [
+      {
+        "label": "Azer-Turk Bank",
+        "url": "https://atb.az"
+      },
+      {
+        "label": "Capital Wire",
+        "url": "https://capital-wire.com/en/2026/12/21/adib-azer-turk-bank-digital-dirham-jisr-payment-21-december-2026"
+      }
+    ],
+    "first_mentioned": "2026-12-22",
+    "edition": "editions/2026-12-22.html"
+  },
+  {
+    "name": "Digital Dirham",
+    "type": "concept",
+    "description": "Digital money issued under the United Arab Emirates central bank system, with value following the UAE dirham. For example, Abu Dhabi Islamic Bank sold AED1 million in Digital Dirham to Azer-Turk Bank in December 2026.",
+    "sources": [
+      {
+        "label": "Capital Wire",
+        "url": "https://capital-wire.com/en/2026/12/21/adib-azer-turk-bank-digital-dirham-jisr-payment-21-december-2026"
+      }
+    ],
+    "first_mentioned": "2026-12-22",
+    "edition": "editions/2026-12-22.html"
+  },
+  {
+    "name": "Jisr",
+    "type": "concept",
+    "description": "A platform built and operated by the Central Bank of the UAE for payments in several central bank digital currencies. For example, it settled the December 2026 Digital Dirham payment between ADIB and Azer-Turk Bank.",
+    "sources": [
+      {
+        "label": "Capital Wire",
+        "url": "https://capital-wire.com/en/2026/12/21/adib-azer-turk-bank-digital-dirham-jisr-payment-21-december-2026"
+      }
+    ],
+    "first_mentioned": "2026-12-22",
+    "edition": "editions/2026-12-22.html"
+  },
+  {
+    "name": "Central bank digital currency",
+    "type": "concept",
+    "description": "Digital money issued by a central bank, with value following the national currency. For example, the Digital Dirham follows the UAE dirham and can settle payments between banks.",
+    "sources": [
+      {
+        "label": "Capital Wire",
+        "url": "https://capital-wire.com/en/2026/12/21/adib-azer-turk-bank-digital-dirham-jisr-payment-21-december-2026"
+      }
+    ],
+    "first_mentioned": "2026-12-22",
+    "edition": "editions/2026-12-22.html"
+  },
+  {
+    "name": "Open finance",
+    "type": "concept",
+    "description": "A system where a customer gives permission for account data at one bank to be shared with another bank or licensed app. For example, balances from several banks can appear in one view for a financing check.",
+    "sources": [
+      {
+        "label": "Qorus",
+        "url": "https://www.qorusglobal.com/content/31911-amana-can-give-islamic-banks-an-open-finance-advantage"
+      }
+    ],
+    "first_mentioned": "2026-12-22",
+    "edition": "editions/2026-12-22.html"
+  },
+  {
+    "name": "Amana",
+    "type": "concept",
+    "description": "The duty to safeguard what another person has entrusted to your care. For example, a bank holding customer data should use it only for the agreed purpose and let the customer stop sharing.",
+    "sources": [
+      {
+        "label": "Qorus",
+        "url": "https://www.qorusglobal.com/content/31911-amana-can-give-islamic-banks-an-open-finance-advantage"
+      }
+    ],
+    "first_mentioned": "2026-12-22",
+    "edition": "editions/2026-12-22.html"
+  },
+  {
+    "name": "Account aggregation",
+    "type": "concept",
+    "description": "Bringing balances and transactions from several banks into one view with customer permission. For example, one app can total savings across banks before a zakat estimate.",
+    "sources": [
+      {
+        "label": "Qorus",
+        "url": "https://www.qorusglobal.com/content/31911-amana-can-give-islamic-banks-an-open-finance-advantage"
+      }
+    ],
+    "first_mentioned": "2026-12-22",
+    "edition": "editions/2026-12-22.html"
+  },
+  {
+    "name": "Al Salam Bank",
+    "type": "company",
+    "website": "https://www.alsalambank.com",
+    "description": "An Islamic retail bank in Bahrain. Its ONE App marketplace combines account aggregation with Shariah-compliant services.",
+    "sources": [
+      {
+        "label": "Al Salam Bank",
+        "url": "https://www.alsalambank.com"
+      },
+      {
+        "label": "Qorus",
+        "url": "https://www.qorusglobal.com/content/31911-amana-can-give-islamic-banks-an-open-finance-advantage"
+      }
+    ],
+    "first_mentioned": "2026-12-22",
+    "edition": "editions/2026-12-22.html"
+  },
+  {
+    "name": "Pacific Trustees",
+    "type": "company",
+    "website": "https://www.pacifictrustees.com/",
+    "description": "A Malaysian trust company that acts as trustee for bonds and sukuk. In December 2026 it applied to intervene in the Bursa Malaysia dividend suit involving Zetrix AI.",
+    "sources": [
+      {
+        "label": "Pacific Trustees",
+        "url": "https://www.pacifictrustees.com/"
+      },
+      {
+        "label": "KLSE Screener",
+        "url": "https://www.klsescreener.com/v2/news/view/1844586/Jan_4_decision_in_Bursa_s_suit_against_Zetrix_AI_over_unpaid_dividends"
+      }
+    ],
+    "first_mentioned": "2026-12-22",
+    "edition": "editions/2026-12-22.html"
+  },
+  {
     "name": "SHUAA Capital",
     "type": "company",
     "website": "https://www.shuaa.com",
