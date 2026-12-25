@@ -1147,6 +1147,14 @@
   "date": "2026-12-23"
  },
  {
+  "path": "/editions/2026-12-24.html",
+  "kind": "edition",
+  "slug": "2026-12-24",
+  "title": "Islamic Finance News: Senegal Sukuk, Istijrar, Halal Funds",
+  "description": "Dec 24: Senegal opens a retail sukuk ijara from about $16 a unit, Dubai Islamic Bank control moves, plus istijrar trade finance and managed halal portfolios.",
+  "date": "2026-12-24"
+ },
+ {
   "path": "/events.html",
   "kind": "page",
   "slug": "events",

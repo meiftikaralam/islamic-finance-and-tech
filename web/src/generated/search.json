@@ -522,6 +522,12 @@
   "excerpt": "Dec 23: how a tokenised Shariah fund keeps its price and rules attached — plus halal business finance in Australia and the A$3 million bank floor for firms."
  },
  {
+  "title": "Islamic Finance News: Senegal Sukuk, Istijrar, Halal Funds",
+  "url": "/editions/2026-12-24.html",
+  "type": "Newsletter edition",
+  "excerpt": "Dec 24: Senegal opens a retail sukuk ijara from about $16 a unit, Dubai Islamic Bank control moves, plus istijrar trade finance and managed halal portfolios."
+ },
+ {
   "title": "Experiment: asking AI to value stocks like Buffett and Graham",
   "url": "/lab/ai-persona-stock-analysis.html",
   "type": "Post",
@@ -3832,5 +3838,41 @@
   "url": "/glossary/index.html#ijarah",
   "type": "Glossary: concept",
   "excerpt": "A lease contract in Islamic finance. The financier buys an asset and leases it to the customer, who pays rent for use and gains ownership at the end under the l"
+ },
+ {
+  "title": "Banque Islamique du Sénégal",
+  "url": "/glossary/index.html#banque-islamique-du-s-n-gal",
+  "type": "Glossary: company",
+  "excerpt": "An Islamic bank in Senegal. It is lead arranger and custodian for Senegal's 2026 sukuk ijara offering."
+ },
+ {
+  "title": "Usufruct",
+  "url": "/glossary/index.html#usufruct",
+  "type": "Glossary: concept",
+  "excerpt": "The right to use an asset and earn income from it while legal ownership stays with the owner. Senegal transferred the usufruct of twelve state properties to its"
+ },
+ {
+  "title": "International Islamic Trade Finance Corporation",
+  "url": "/glossary/index.html#international-islamic-trade-finance-corporation",
+  "type": "Glossary: company",
+  "excerpt": "A trade finance body in the Islamic Development Bank Group. It finances member country imports, including a $20 million electricity facility for The Gambia in D"
+ },
+ {
+  "title": "Istijrar",
+  "url": "/glossary/index.html#istijrar",
+  "type": "Glossary: concept",
+  "excerpt": "A recurring sale arrangement under one master agreement. The buyer takes deliveries in separate quantities as need arises, each delivery is recorded, and paymen"
+ },
+ {
+  "title": "Ihsan Wealth",
+  "url": "/glossary/index.html#ihsan-wealth",
+  "type": "Glossary: company",
+  "excerpt": "A registered investment adviser in Plano, Texas. Its Ihsan Invest managed account builds Shariah-screened portfolios for investors in all 50 states."
+ },
+ {
+  "title": "Model portfolio",
+  "url": "/glossary/index.html#model-portfolio",
+  "type": "Glossary: concept",
+  "excerpt": "A ready-made mix of investments for a stated risk level. Software assigns the model from a questionnaire and trades to keep the mix near its target."
  }
 ]

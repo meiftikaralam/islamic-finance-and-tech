@@ -7660,5 +7660,98 @@
     ],
     "first_mentioned": "2026-12-23",
     "edition": "editions/2026-12-23.html"
+  },
+  {
+    "name": "Banque Islamique du Sénégal",
+    "type": "company",
+    "website": "https://www.bis-bank.com",
+    "description": "An Islamic bank in Senegal. It is lead arranger and custodian for Senegal's 2026 sukuk ijara offering.",
+    "sources": [
+      {
+        "label": "Banque Islamique du Sénégal",
+        "url": "https://www.bis-bank.com"
+      },
+      {
+        "label": "SocialNetLink",
+        "url": "https://www.socialnetlink.org/2026/12/24/senegal-sukuk-ijara-2026-400-billion-cfa/"
+      }
+    ],
+    "first_mentioned": "2026-12-24",
+    "edition": "editions/2026-12-24.html"
+  },
+  {
+    "name": "Usufruct",
+    "type": "concept",
+    "description": "The right to use an asset and earn income from it while legal ownership stays with the owner. Senegal transferred the usufruct of twelve state properties to its sukuk fund and leased them back.",
+    "sources": [
+      {
+        "label": "SocialNetLink",
+        "url": "https://www.socialnetlink.org/2026/12/24/senegal-sukuk-ijara-2026-400-billion-cfa/"
+      }
+    ],
+    "first_mentioned": "2026-12-24",
+    "edition": "editions/2026-12-24.html"
+  },
+  {
+    "name": "International Islamic Trade Finance Corporation",
+    "type": "company",
+    "website": "https://www.ITFC-IDB.org/",
+    "description": "A trade finance body in the Islamic Development Bank Group. It finances member country imports, including a $20 million electricity facility for The Gambia in December 2026.",
+    "sources": [
+      {
+        "label": "ITFC",
+        "url": "https://www.ITFC-IDB.org/"
+      },
+      {
+        "label": "Africa Newsroom",
+        "url": "https://www.africa-newsroom.com/press/printview/the-international-islamic-trade-finance-corporation-itfc-approves-20-million-facility-to-strengthen-electricity-supply-in-the-gambia"
+      }
+    ],
+    "first_mentioned": "2026-12-24",
+    "edition": "editions/2026-12-24.html"
+  },
+  {
+    "name": "Istijrar",
+    "type": "concept",
+    "description": "A recurring sale arrangement under one master agreement. The buyer takes deliveries in separate quantities as need arises, each delivery is recorded, and payment settles on an agreed cycle, for example monthly electricity imports.",
+    "sources": [
+      {
+        "label": "Africa Newsroom",
+        "url": "https://www.africa-newsroom.com/press/printview/the-international-islamic-trade-finance-corporation-itfc-approves-20-million-facility-to-strengthen-electricity-supply-in-the-gambia"
+      }
+    ],
+    "first_mentioned": "2026-12-24",
+    "edition": "editions/2026-12-24.html"
+  },
+  {
+    "name": "Ihsan Wealth",
+    "type": "company",
+    "website": "https://www.ihsanwealth.com",
+    "description": "A registered investment adviser in Plano, Texas. Its Ihsan Invest managed account builds Shariah-screened portfolios for investors in all 50 states.",
+    "sources": [
+      {
+        "label": "Ihsan Wealth",
+        "url": "https://www.ihsanwealth.com"
+      },
+      {
+        "label": "HalalWallet",
+        "url": "https://www.halalwallet.us/providers/ihsan-wealth/ihsan-invest"
+      }
+    ],
+    "first_mentioned": "2026-12-24",
+    "edition": "editions/2026-12-24.html"
+  },
+  {
+    "name": "Model portfolio",
+    "type": "concept",
+    "description": "A ready-made mix of investments for a stated risk level. Software assigns the model from a questionnaire and trades to keep the mix near its target.",
+    "sources": [
+      {
+        "label": "HalalWallet",
+        "url": "https://www.halalwallet.us/providers/ihsan-wealth/ihsan-invest"
+      }
+    ],
+    "first_mentioned": "2026-12-24",
+    "edition": "editions/2026-12-24.html"
   }
 ]
