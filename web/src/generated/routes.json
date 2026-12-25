@@ -1155,6 +1155,14 @@
   "date": "2026-12-24"
  },
  {
+  "path": "/editions/2026-12-25.html",
+  "kind": "edition",
+  "slug": "2026-12-25",
+  "title": "Islamic Finance News: Lease-to-Own, Payment Limits",
+  "description": "Dec 25: how Islamic lease-to-own charges rent on the bank share only — plus Malaysia's RM10,000 payment limit and what it means for halal banking apps.",
+  "date": "2026-12-25"
+ },
+ {
   "path": "/events.html",
   "kind": "page",
   "slug": "events",

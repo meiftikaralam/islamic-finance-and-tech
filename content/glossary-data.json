@@ -7753,5 +7753,71 @@
     ],
     "first_mentioned": "2026-12-24",
     "edition": "editions/2026-12-24.html"
+  },
+  {
+    "name": "Security deposit",
+    "type": "concept",
+    "description": "Money held upfront against actual loss if a deal falls through. In a lease-to-own example, a client pays a deposit before signing and gets it back, or credited toward payments, after signing.",
+    "sources": [
+      {
+        "label": "Newmoney, Uzbekistan draft Islamic leasing standard, Dec 24",
+        "url": "https://newmoney.uz/en/ekonomika/news-66014/"
+      }
+    ],
+    "first_mentioned": "2026-12-25",
+    "edition": "editions/2026-12-25.html"
+  },
+  {
+    "name": "DuitNow",
+    "type": "concept",
+    "description": "Malaysia's instant payment system for bank transfers and QR code payments. A RM10,000 payment to a family member through a banking app can move through DuitNow in seconds.",
+    "sources": [
+      {
+        "label": "DuitNow official website",
+        "url": "https://duitnow.my"
+      },
+      {
+        "label": "Joint banking associations and PayNet statement, Dec 19",
+        "url": "https://www.business.hsbc.com.my/-/media/media/malaysia/pdfs/temporary-rm10000-per-transaction-limit-announcement.pdf"
+      }
+    ],
+    "first_mentioned": "2026-12-25",
+    "edition": "editions/2026-12-25.html"
+  },
+  {
+    "name": "PayNet",
+    "type": "company",
+    "website": "https://www.paynet.my",
+    "description": "Payments Network Malaysia, the company that runs Malaysia's national payment network, including the DuitNow instant payment system.",
+    "sources": [
+      {
+        "label": "PayNet official website",
+        "url": "https://www.paynet.my"
+      },
+      {
+        "label": "Joint banking associations and PayNet statement, Dec 19",
+        "url": "https://www.business.hsbc.com.my/-/media/media/malaysia/pdfs/temporary-rm10000-per-transaction-limit-announcement.pdf"
+      }
+    ],
+    "first_mentioned": "2026-12-25",
+    "edition": "editions/2026-12-25.html"
+  },
+  {
+    "name": "Association of Islamic Banking and Financial Institutions Malaysia",
+    "type": "company",
+    "website": "https://www.aibim.com",
+    "description": "The industry association for Islamic banks and financial institutions in Malaysia, with 28 members including Islamic digital banks.",
+    "sources": [
+      {
+        "label": "AIBIM official website",
+        "url": "https://www.aibim.com"
+      },
+      {
+        "label": "Joint banking associations and PayNet statement, Dec 19",
+        "url": "https://www.business.hsbc.com.my/-/media/media/malaysia/pdfs/temporary-rm10000-per-transaction-limit-announcement.pdf"
+      }
+    ],
+    "first_mentioned": "2026-12-25",
+    "edition": "editions/2026-12-25.html"
   }
 ]

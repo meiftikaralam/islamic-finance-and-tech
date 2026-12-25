@@ -528,6 +528,12 @@
   "excerpt": "Dec 24: Senegal opens a retail sukuk ijara from about $16 a unit, Dubai Islamic Bank control moves, plus istijrar trade finance and managed halal portfolios."
  },
  {
+  "title": "Islamic Finance News: Lease-to-Own, Payment Limits",
+  "url": "/editions/2026-12-25.html",
+  "type": "Newsletter edition",
+  "excerpt": "Dec 25: how Islamic lease-to-own charges rent on the bank share only — plus Malaysia's RM10,000 payment limit and what it means for halal banking apps."
+ },
+ {
   "title": "Experiment: asking AI to value stocks like Buffett and Graham",
   "url": "/lab/ai-persona-stock-analysis.html",
   "type": "Post",
@@ -3874,5 +3880,29 @@
   "url": "/glossary/index.html#model-portfolio",
   "type": "Glossary: concept",
   "excerpt": "A ready-made mix of investments for a stated risk level. Software assigns the model from a questionnaire and trades to keep the mix near its target."
+ },
+ {
+  "title": "Security deposit",
+  "url": "/glossary/index.html#security-deposit",
+  "type": "Glossary: concept",
+  "excerpt": "Money held upfront against actual loss if a deal falls through. In a lease-to-own example, a client pays a deposit before signing and gets it back, or credited "
+ },
+ {
+  "title": "DuitNow",
+  "url": "/glossary/index.html#duitnow",
+  "type": "Glossary: concept",
+  "excerpt": "Malaysia's instant payment system for bank transfers and QR code payments. A RM10,000 payment to a family member through a banking app can move through DuitNow "
+ },
+ {
+  "title": "PayNet",
+  "url": "/glossary/index.html#paynet",
+  "type": "Glossary: company",
+  "excerpt": "Payments Network Malaysia, the company that runs Malaysia's national payment network, including the DuitNow instant payment system."
+ },
+ {
+  "title": "Association of Islamic Banking and Financial Institutions Malaysia",
+  "url": "/glossary/index.html#association-of-islamic-banking-and-financial-institutions-malaysia",
+  "type": "Glossary: company",
+  "excerpt": "The industry association for Islamic banks and financial institutions in Malaysia, with 28 members including Islamic digital banks."
  }
 ]
