@@ -534,6 +534,12 @@
   "excerpt": "Dec 25: how Islamic lease-to-own charges rent on the bank share only — plus Malaysia's RM10,000 payment limit and what it means for halal banking apps."
  },
  {
+  "title": "Islamic Finance News: UK Halal Platforms, Murabaha Rules",
+  "url": "/editions/2026-12-26.html",
+  "type": "Newsletter edition",
+  "excerpt": "Dec 26: how halal investing works on mainstream UK platforms and cash interest opt-outs — plus Bangladesh murabaha rules on ownership before sale."
+ },
+ {
   "title": "Experiment: asking AI to value stocks like Buffett and Graham",
   "url": "/lab/ai-persona-stock-analysis.html",
   "type": "Post",
@@ -3904,5 +3910,47 @@
   "url": "/glossary/index.html#association-of-islamic-banking-and-financial-institutions-malaysia",
   "type": "Glossary: company",
   "excerpt": "The industry association for Islamic banks and financial institutions in Malaysia, with 28 members including Islamic digital banks."
+ },
+ {
+  "title": "Ziyad Finance",
+  "url": "/glossary/index.html#ziyad-finance",
+  "type": "Glossary: company",
+  "excerpt": "A UK halal money education site that checks Islamic savings, home finance and investing guides against provider pages and shows the check date."
+ },
+ {
+  "title": "Bangladesh Bank",
+  "url": "/glossary/index.html#bangladesh-bank",
+  "type": "Glossary: company",
+  "excerpt": "The central bank of Bangladesh, in South Asia. It supervises banks and sets rules for Islamic banking, including Bai-Murabahah financing."
+ },
+ {
+  "title": "Bai-Murabahah",
+  "url": "/glossary/index.html#bai-murabahah",
+  "type": "Glossary: concept",
+  "excerpt": "A sale where a bank buys goods and sells them to a customer at the purchase cost plus a disclosed profit margin, paid at once or over time. A bank financing wor"
+ },
+ {
+  "title": "Constructive possession",
+  "url": "/glossary/index.html#constructive-possession",
+  "type": "Glossary: concept",
+  "excerpt": "Control of goods through documents of title while the goods sit somewhere else. A bank can hold warehouse documents for stored grain before selling that grain t"
+ },
+ {
+  "title": "Cash interest opt-out",
+  "url": "/glossary/index.html#cash-interest-opt-out",
+  "type": "Glossary: concept",
+  "excerpt": "An account setting that stops interest being paid on spare cash waiting in an investment account. A UK investor can ask a platform to switch this setting on bef"
+ },
+ {
+  "title": "Platform charge",
+  "url": "/glossary/index.html#platform-charge",
+  "type": "Glossary: concept",
+  "excerpt": "The yearly fee an investment platform charges for holding an account and placing orders, separate from the fund manager charge. On a £10,000 account, a 0.25% pl"
+ },
+ {
+  "title": "Hamish jiddiyyah",
+  "url": "/glossary/index.html#hamish-jiddiyyah",
+  "type": "Glossary: concept",
+  "excerpt": "A security deposit taken with a customer's binding promise to buy goods from a bank. If the customer breaks the promise, the bank may keep only its actual loss "
  }
 ]
