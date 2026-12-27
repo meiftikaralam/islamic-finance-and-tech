@@ -7920,5 +7920,98 @@
     ],
     "first_mentioned": "2026-12-26",
     "edition": "editions/2026-12-26.html"
+  },
+  {
+    "name": "TAMM",
+    "type": "company",
+    "website": "https://www.tamm.abudhabi/",
+    "description": "Abu Dhabi's government services app and website, where residents and businesses handle licences and other official services. A business can now buy insurance, including takaful, inside the same app.",
+    "sources": [
+      {
+        "label": "TAMM official website",
+        "url": "https://www.tamm.abudhabi/"
+      },
+      {
+        "label": "Fast Company Middle East, Abu Dhabi TAMM insurance service, Dec 24",
+        "url": "https://fastcompanyme.com/news/abu-dhabi-launches-digital-insurance-service-for-smes/"
+      }
+    ],
+    "first_mentioned": "2026-12-27",
+    "edition": "editions/2026-12-27.html"
+  },
+  {
+    "name": "Shory",
+    "type": "company",
+    "website": "https://www.shory.com",
+    "description": "A UAE insurance technology company that lets customers compare and buy insurance online. It runs the business insurance service inside Abu Dhabi's TAMM app, including takaful options.",
+    "sources": [
+      {
+        "label": "Shory official website",
+        "url": "https://www.shory.com"
+      },
+      {
+        "label": "Fast Company Middle East, Abu Dhabi TAMM insurance service, Dec 24",
+        "url": "https://fastcompanyme.com/news/abu-dhabi-launches-digital-insurance-service-for-smes/"
+      }
+    ],
+    "first_mentioned": "2026-12-27",
+    "edition": "editions/2026-12-27.html"
+  },
+  {
+    "name": "Nester",
+    "type": "company",
+    "website": "https://nester.com",
+    "description": "A UK Islamic property finance platform for larger or specialist cases, including buy-to-let finance for landlords. A December 2026 check listed one three-year fixed deal at 10.25% through a specialist broker table.",
+    "sources": [
+      {
+        "label": "Nester official website",
+        "url": "https://nester.com"
+      },
+      {
+        "label": "Ziyad Finance halal buy-to-let check, Dec 26",
+        "url": "https://ziyadfinance.com/learn/halal-buy-to-let"
+      }
+    ],
+    "first_mentioned": "2026-12-27",
+    "edition": "editions/2026-12-27.html"
+  },
+  {
+    "name": "Follow-on rate",
+    "type": "concept",
+    "description": "The higher rental rate a home finance deal moves to after its fixed period ends, unless the customer takes a new deal. A UK buy-to-let deal fixed at 6.55% can move to a follow-on rate above 8%.",
+    "sources": [
+      {
+        "label": "Ziyad Finance halal buy-to-let check, Dec 26",
+        "url": "https://ziyadfinance.com/learn/halal-buy-to-let"
+      }
+    ],
+    "first_mentioned": "2026-12-27",
+    "edition": "editions/2026-12-27.html"
+  },
+  {
+    "name": "Product fee",
+    "type": "concept",
+    "description": "An upfront charge for taking a finance deal, often set as a percentage of the amount financed. On £150,000 of finance, a 7% product fee comes to £10,500 paid at the start.",
+    "sources": [
+      {
+        "label": "Ziyad Finance halal buy-to-let check, Dec 26",
+        "url": "https://ziyadfinance.com/learn/halal-buy-to-let"
+      }
+    ],
+    "first_mentioned": "2026-12-27",
+    "edition": "editions/2026-12-27.html"
+  },
+  {
+    "name": "Stamp Duty",
+    "type": "concept",
+    "description": "A UK tax paid when buying property, based on the purchase price. In England and Northern Ireland, a buyer who ends up owning more than one home usually pays an extra 5% on top of the normal rates.",
+    "sources": [
+      {
+        "label": "Ziyad Finance halal buy-to-let check, Dec 26",
+        "url": "https://ziyadfinance.com/learn/halal-buy-to-let"
+      }
+    ],
+    "first_mentioned": "2026-12-27",
+    "edition": "editions/2026-12-27.html"
   }
 ]
