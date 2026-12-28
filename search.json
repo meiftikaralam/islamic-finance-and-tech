@@ -546,6 +546,12 @@
   "excerpt": "Dec 27: how halal buy-to-let finance in the UK trades a bigger fee for a lower rental rate — plus takaful inside Abu Dhabi's licence app."
  },
  {
+  "title": "Islamic Finance News: Convertible Sukuk, Halal Accounts",
+  "url": "/editions/2026-12-28.html",
+  "type": "Newsletter edition",
+  "excerpt": "Dec 28: how a mandatory convertible sukuk turns creditor claims into shares — plus everyday halal current accounts in the UK."
+ },
+ {
   "title": "Experiment: asking AI to value stocks like Buffett and Graham",
   "url": "/lab/ai-persona-stock-analysis.html",
   "type": "Post",
@@ -3994,5 +4000,53 @@
   "url": "/glossary/index.html#stamp-duty",
   "type": "Glossary: concept",
   "excerpt": "A UK tax paid when buying property, based on the purchase price. In England and Northern Ireland, a buyer who ends up owning more than one home usually pays an "
+ },
+ {
+  "title": "Anan Investment Holding",
+  "url": "/glossary/index.html#anan-investment-holding",
+  "type": "Glossary: company",
+  "excerpt": "A property and investment company listed in Abu Dhabi in the United Arab Emirates. In December 2026 it disclosed a plan to turn creditor claims into shares thro"
+ },
+ {
+  "title": "Mandatory convertible sukuk",
+  "url": "/glossary/index.html#mandatory-convertible-sukuk",
+  "type": "Glossary: concept",
+  "excerpt": "Sukuk certificates that must turn into company shares under their terms, with no choice for the holder to stay a creditor. Anan's plan converts at AED 1 a share"
+ },
+ {
+  "title": "Dilution",
+  "url": "/glossary/index.html#dilution",
+  "type": "Glossary: concept",
+  "excerpt": "The shrinking of each existing shareholder's stake when a company creates new shares. If new shares equal the old share count, a 2% stake becomes about 1%."
+ },
+ {
+  "title": "Habib Bank Zurich",
+  "url": "/glossary/index.html#habib-bank-zurich",
+  "type": "Glossary: company",
+  "excerpt": "A conventional bank with a separate Islamic range called Sirat. In the UK its Sirat current account was the one Islamic-contract bank account a December 2026 ch"
+ },
+ {
+  "title": "Kestrl",
+  "url": "/glossary/index.html#kestrl",
+  "type": "Glossary: company",
+  "excerpt": "A UK money app built for Muslims, with a Mastercard, goal sub-accounts and zakat tools. Its account holds e-money, so safeguarding applies in place of bank depo"
+ },
+ {
+  "title": "Qard",
+  "url": "/glossary/index.html#qard",
+  "type": "Glossary: concept",
+  "excerpt": "An interest-free loan contract used for everyday Islamic bank accounts. The customer lends money to the bank, receives no interest or profit, and can take the m"
+ },
+ {
+  "title": "E-money",
+  "url": "/glossary/index.html#e-money",
+  "type": "Glossary: concept",
+  "excerpt": "Electronic money held with a payment firm for spending and transfers. A £500 balance in an e-money app is a claim on the firm, held apart from the firm's own mo"
+ },
+ {
+  "title": "Safeguarding",
+  "url": "/glossary/index.html#safeguarding",
+  "type": "Glossary: concept",
+  "excerpt": "The rule that a payment firm keeps customer money separate from its own money. If the firm fails, customers claim from the separated pool, and bank deposit cove"
  }
 ]
