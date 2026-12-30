@@ -151,6 +151,7 @@
 - [Islamic Finance News: Halal Buy-to-Let, Takaful App](https://islamicfintech.org/editions/2026-12-27.html)
 - [Islamic Finance News: Convertible Sukuk, Halal Accounts](https://islamicfintech.org/editions/2026-12-28.html)
 - [Islamic Finance News: Mudaraba Sukuk, Dealer Finance](https://islamicfintech.org/editions/2026-12-29.html)
+- [Islamic Finance News: Halal ETFs, Small Caps, Dividends](https://islamicfintech.org/editions/2026-12-30.html)
 - [Experiment: asking AI to value stocks like Buffett and Graham](https://islamicfintech.org/lab/ai-persona-stock-analysis.html)
 - [Cur8 USD Income Fund Explained: Halal Income in Dollars](https://islamicfintech.org/lab/cur8-usd-income-fund.html)
 - [Halal robo-advisors, explained: what they are and who's actually offering one](https://islamicfintech.org/lab/halal-robo-advisors.html)

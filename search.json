@@ -558,6 +558,12 @@
   "excerpt": "Dec 29: how a mudaraba sukuk buys off-plan home sales in Egypt — plus halal dealer finance built on invoice and payment data in Pakistan."
  },
  {
+  "title": "Islamic Finance News: Halal ETFs, Small Caps, Dividends",
+  "url": "/editions/2026-12-30.html",
+  "type": "Newsletter edition",
+  "excerpt": "Dec 30: SP Funds launches halal small-cap and dividend ETFs in the USA, plus what changes when an Australian halal advice business changes hands."
+ },
+ {
   "title": "Experiment: asking AI to value stocks like Buffett and Graham",
   "url": "/lab/ai-persona-stock-analysis.html",
   "type": "Post",
@@ -4090,5 +4096,41 @@
   "url": "/glossary/index.html#working-capital",
   "type": "Glossary: concept",
   "excerpt": "The cash a business needs for stock, wages, and bills before sales money arrives. A shop with $20,000 of stock and $5,000 of bills needs working capital to brid"
+ },
+ {
+  "title": "SPUR",
+  "url": "/glossary/index.html#spur",
+  "type": "Glossary: company",
+  "excerpt": "The SP Funds S&P U.S. Small Cap ETF, a halal fund launched in the USA on December 28, 2026. It follows an index of smaller USA companies that pass profitability"
+ },
+ {
+  "title": "SPDI",
+  "url": "/glossary/index.html#spdi",
+  "type": "Glossary: company",
+  "excerpt": "The SP Funds Equity Income ETF, a halal dividend fund launched in the USA on December 28, 2026. A manager picks dividend-paying stocks that pass Shariah screeni"
+ },
+ {
+  "title": "Small-cap company",
+  "url": "/glossary/index.html#small-cap-company",
+  "type": "Glossary: concept",
+  "excerpt": "A smaller listed company, measured by the total market value of its shares. In the SPUR index, a company needs a float-adjusted market value between $300 millio"
+ },
+ {
+  "title": "Actively managed fund",
+  "url": "/glossary/index.html#actively-managed-fund",
+  "type": "Glossary: concept",
+  "excerpt": "A fund where a manager chooses holdings instead of copying an index. SPDI is an actively managed halal ETF, so its results depend on the manager's stock choices"
+ },
+ {
+  "title": "Granada Wealth",
+  "url": "/glossary/index.html#granada-wealth",
+  "type": "Glossary: company",
+  "excerpt": "An Australian financial advice and Islamic wealth firm with offices in Sydney, Brisbane, and Melbourne. On December 30, 2026 it acquired the Australian retail w"
+ },
+ {
+  "title": "HUB24",
+  "url": "/glossary/index.html#hub24",
+  "type": "Glossary: company",
+  "excerpt": "An Australian investment platform that financial advisers use to administer client accounts and manage portfolios in one place. Granada Wealth gives clients acc"
  }
 ]
