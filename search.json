@@ -552,6 +552,12 @@
   "excerpt": "Dec 28: how a mandatory convertible sukuk turns creditor claims into shares — plus everyday halal current accounts in the UK."
  },
  {
+  "title": "Islamic Finance News: Mudaraba Sukuk, Dealer Finance",
+  "url": "/editions/2026-12-29.html",
+  "type": "Newsletter edition",
+  "excerpt": "Dec 29: how a mudaraba sukuk buys off-plan home sales in Egypt — plus halal dealer finance built on invoice and payment data in Pakistan."
+ },
+ {
   "title": "Experiment: asking AI to value stocks like Buffett and Graham",
   "url": "/lab/ai-persona-stock-analysis.html",
   "type": "Post",
@@ -4048,5 +4054,41 @@
   "url": "/glossary/index.html#safeguarding",
   "type": "Glossary: concept",
   "excerpt": "The rule that a payment firm keeps customer money separate from its own money. If the firm fails, customers claim from the separated pool, and bank deposit cove"
+ },
+ {
+  "title": "Tamweel Mortgage Finance",
+  "url": "/glossary/index.html#tamweel-mortgage-finance",
+  "type": "Glossary: company",
+  "excerpt": "An Egyptian home finance company that funds home purchases and buys portfolios of developer home sales. In December 2026 it raised EGP 8.1 billion through a mud"
+ },
+ {
+  "title": "Haball",
+  "url": "/glossary/index.html#haball",
+  "type": "Glossary: company",
+  "excerpt": "A Karachi company that digitises business payments, tax invoicing, and supply chain financing in Pakistan. Its portal records invoices and payments so partner b"
+ },
+ {
+  "title": "Off-plan sale",
+  "url": "/glossary/index.html#off-plan-sale",
+  "type": "Glossary: concept",
+  "excerpt": "A home sale signed before building finishes, with the buyer paying instalments during construction. A buyer may pay for two years before receiving the keys to a"
+ },
+ {
+  "title": "Private placement",
+  "url": "/glossary/index.html#private-placement",
+  "type": "Glossary: concept",
+  "excerpt": "A sale of certificates or shares to named buyers, usually banks and funds, instead of the open public. A company may place sukuk with five banks and list the ce"
+ },
+ {
+  "title": "Dealer finance",
+  "url": "/glossary/index.html#dealer-finance",
+  "type": "Glossary: concept",
+  "excerpt": "Funding for stock a dealer must pay for before selling it. A battery dealer may finance a shipment today and settle the agreed price after customers buy the bat"
+ },
+ {
+  "title": "Working capital",
+  "url": "/glossary/index.html#working-capital",
+  "type": "Glossary: concept",
+  "excerpt": "The cash a business needs for stock, wages, and bills before sales money arrives. A shop with $20,000 of stock and $5,000 of bills needs working capital to brid"
  }
 ]

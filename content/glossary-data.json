@@ -8132,5 +8132,93 @@
     ],
     "first_mentioned": "2026-12-28",
     "edition": "editions/2026-12-28.html"
+  },
+  {
+    "description": "An Egyptian home finance company that funds home purchases and buys portfolios of developer home sales. In December 2026 it raised EGP 8.1 billion through a mudaraba sukuk.",
+    "edition": "editions/2026-12-29.html",
+    "first_mentioned": "2026-12-29",
+    "name": "Tamweel Mortgage Finance",
+    "sources": [
+      {
+        "label": "Official site",
+        "url": "https://tamweel-mortgage.com"
+      },
+      {
+        "label": "EnterpriseAM, Dec 29",
+        "url": "https://enterpriseam.com/egypt/2026/12/29/tamweel-raises-egp-8-1-bn-in-its-second-sukuk-in-just-over-a-year-up-47-from-its-last/"
+      }
+    ],
+    "type": "company",
+    "website": "https://tamweel-mortgage.com"
+  },
+  {
+    "description": "A Karachi company that digitises business payments, tax invoicing, and supply chain financing in Pakistan. Its portal records invoices and payments so partner banks can finance dealer stock.",
+    "edition": "editions/2026-12-29.html",
+    "first_mentioned": "2026-12-29",
+    "name": "Haball",
+    "sources": [
+      {
+        "label": "Official site",
+        "url": "https://haball.pk"
+      },
+      {
+        "label": "Capitalist, Dec 28",
+        "url": "https://capitalist.pk/news/treet-battery-partners-with-haball-to-digitise-distribution-network-41741"
+      }
+    ],
+    "type": "company",
+    "website": "https://haball.pk"
+  },
+  {
+    "description": "A home sale signed before building finishes, with the buyer paying instalments during construction. A buyer may pay for two years before receiving the keys to a finished flat.",
+    "edition": "editions/2026-12-29.html",
+    "first_mentioned": "2026-12-29",
+    "name": "Off-plan sale",
+    "sources": [
+      {
+        "label": "EnterpriseAM, Dec 29",
+        "url": "https://enterpriseam.com/egypt/2026/12/29/tamweel-raises-egp-8-1-bn-in-its-second-sukuk-in-just-over-a-year-up-47-from-its-last/"
+      }
+    ],
+    "type": "concept"
+  },
+  {
+    "description": "A sale of certificates or shares to named buyers, usually banks and funds, instead of the open public. A company may place sukuk with five banks and list the certificates later.",
+    "edition": "editions/2026-12-29.html",
+    "first_mentioned": "2026-12-29",
+    "name": "Private placement",
+    "sources": [
+      {
+        "label": "EnterpriseAM, Dec 29",
+        "url": "https://enterpriseam.com/egypt/2026/12/29/tamweel-raises-egp-8-1-bn-in-its-second-sukuk-in-just-over-a-year-up-47-from-its-last/"
+      }
+    ],
+    "type": "concept"
+  },
+  {
+    "description": "Funding for stock a dealer must pay for before selling it. A battery dealer may finance a shipment today and settle the agreed price after customers buy the batteries.",
+    "edition": "editions/2026-12-29.html",
+    "first_mentioned": "2026-12-29",
+    "name": "Dealer finance",
+    "sources": [
+      {
+        "label": "Capitalist, Dec 28",
+        "url": "https://capitalist.pk/news/treet-battery-partners-with-haball-to-digitise-distribution-network-41741"
+      }
+    ],
+    "type": "concept"
+  },
+  {
+    "description": "The cash a business needs for stock, wages, and bills before sales money arrives. A shop with $20,000 of stock and $5,000 of bills needs working capital to bridge the gap.",
+    "edition": "editions/2026-12-29.html",
+    "first_mentioned": "2026-12-29",
+    "name": "Working capital",
+    "sources": [
+      {
+        "label": "Focus Pakistan, Dec 28",
+        "url": "https://www.focuspakistan.com/article/treet-battery-partners-with-haball-to-digitise-distribution-and-unlock-dealer-financing"
+      }
+    ],
+    "type": "concept"
   }
 ]

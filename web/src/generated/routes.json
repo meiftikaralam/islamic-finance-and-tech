@@ -1187,6 +1187,14 @@
   "date": "2026-12-28"
  },
  {
+  "path": "/editions/2026-12-29.html",
+  "kind": "edition",
+  "slug": "2026-12-29",
+  "title": "Islamic Finance News: Mudaraba Sukuk, Dealer Finance",
+  "description": "Dec 29: how a mudaraba sukuk buys off-plan home sales in Egypt — plus halal dealer finance built on invoice and payment data in Pakistan.",
+  "date": "2026-12-29"
+ },
+ {
   "path": "/events.html",
   "kind": "page",
   "slug": "events",
