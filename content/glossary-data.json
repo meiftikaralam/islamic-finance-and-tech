@@ -8318,5 +8318,88 @@
     ],
     "type": "company",
     "website": "https://www.hub24.com.au/hub24-for-advised-clients/"
+  },
+  {
+    "name": "Principal Asset Management",
+    "type": "company",
+    "website": "https://www.principalam.com/us/about-us/institutional-investors",
+    "description": "A large investment manager in the USA and the global investment management business of Principal Financial Group. In December 2026 it was preparing a Shariah-compliant private credit fund for Gulf investors.",
+    "sources": [
+      {
+        "label": "Principal Asset Management institutional investors page",
+        "url": "https://www.principalam.com/us/about-us/institutional-investors"
+      },
+      {
+        "label": "Alternative Credit Investor, Dec 31",
+        "url": "https://alternativecreditinvestor.com/2026/12/31/credit-managers-turn-to-shariah-funds-to-unlock-money-in-the-gulf/"
+      }
+    ],
+    "first_mentioned": "2026-12-31",
+    "edition": "editions/2026-12-31.html"
+  },
+  {
+    "name": "Wrapper structure",
+    "type": "concept",
+    "description": "A Shariah-compliant layer placed at fund level around financings that stay conventional underneath. For example, a fund may use a halal contract with its investors while the businesses below still pay interest on ordinary loans.",
+    "sources": [
+      {
+        "label": "Alternative Credit Investor, Dec 31",
+        "url": "https://alternativecreditinvestor.com/2026/12/31/credit-managers-turn-to-shariah-funds-to-unlock-money-in-the-gulf/"
+      }
+    ],
+    "first_mentioned": "2026-12-31",
+    "edition": "editions/2026-12-31.html"
+  },
+  {
+    "name": "Anchor investor",
+    "type": "concept",
+    "description": "A large early investor whose commitment helps a fund launch and gives later investors confidence. For example, a bank may commit first to a new private credit fund before family offices join.",
+    "sources": [
+      {
+        "label": "Alternative Credit Investor, Dec 31",
+        "url": "https://alternativecreditinvestor.com/2026/12/31/credit-managers-turn-to-shariah-funds-to-unlock-money-in-the-gulf/"
+      }
+    ],
+    "first_mentioned": "2026-12-31",
+    "edition": "editions/2026-12-31.html"
+  },
+  {
+    "name": "Redemption",
+    "type": "concept",
+    "description": "The final repayment of a sukuk or bond at maturity, when investors receive the amounts due to them. For example, Bangladesh redeemed its first government sukuk on December 30, 2026, five years after issuing it.",
+    "sources": [
+      {
+        "label": "The Business Standard, Dec 30",
+        "url": "https://www.tbsnews.net/economy/govt-redeems-tk5000cr-sukuk-funded-37335-classrooms-1647281"
+      }
+    ],
+    "first_mentioned": "2026-12-31",
+    "edition": "editions/2026-12-31.html"
+  },
+  {
+    "name": "Special purpose vehicle",
+    "type": "concept",
+    "description": "A separate legal holder created for one deal, so its assets and payments stay apart from other money. For example, Bangladesh Bank acted as the vehicle that held the school sukuk assets and paid investors at maturity.",
+    "sources": [
+      {
+        "label": "Daily New Nation, Dec 30",
+        "url": "https://dailynewnation.com/news/881761"
+      }
+    ],
+    "first_mentioned": "2026-12-31",
+    "edition": "editions/2026-12-31.html"
+  },
+  {
+    "name": "Crore",
+    "type": "concept",
+    "description": "A counting unit used in Bangladesh, India, and Pakistan, equal to ten million. For example, Tk 5,000 crore is Tk 50 billion.",
+    "sources": [
+      {
+        "label": "The Business Standard, Dec 30",
+        "url": "https://www.tbsnews.net/economy/govt-redeems-tk5000cr-sukuk-funded-37335-classrooms-1647281"
+      }
+    ],
+    "first_mentioned": "2026-12-31",
+    "edition": "editions/2026-12-31.html"
   }
 ]

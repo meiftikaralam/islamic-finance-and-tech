@@ -1203,6 +1203,14 @@
   "date": "2026-12-30"
  },
  {
+  "path": "/editions/2026-12-31.html",
+  "kind": "edition",
+  "slug": "2026-12-31",
+  "title": "Islamic Finance News: Sukuk Redemption, Private Credit",
+  "description": "Dec 31: how a Bangladesh ijara sukuk repaid investors after building classrooms — plus why Gulf investors want authentic US halal private credit.",
+  "date": "2026-12-31"
+ },
+ {
   "path": "/events.html",
   "kind": "page",
   "slug": "events",
