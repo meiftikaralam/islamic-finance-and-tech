@@ -570,6 +570,12 @@
   "excerpt": "Dec 31: how a Bangladesh ijara sukuk repaid investors after building classrooms — plus why Gulf investors want authentic US halal private credit."
  },
  {
+  "title": "Islamic Finance News: Medical Takaful, Halal Remortgage",
+  "url": "/editions/2027-01-01.html",
+  "type": "Newsletter edition",
+  "excerpt": "Jan 1: how UK homeowners switch to a halal Home Purchase Plan as follow-on rates rise — plus Malaysia's standard medical takaful plan, MediAsas."
+ },
+ {
   "title": "Experiment: asking AI to value stocks like Buffett and Graham",
   "url": "/lab/ai-persona-stock-analysis.html",
   "type": "Post",
@@ -4174,5 +4180,29 @@
   "url": "/glossary/index.html#crore",
   "type": "Glossary: concept",
   "excerpt": "A counting unit used in Bangladesh, India, and Pakistan, equal to ten million. For example, Tk 5,000 crore is Tk 50 billion."
+ },
+ {
+  "title": "MediAsas",
+  "url": "/glossary/index.html#mediasas",
+  "type": "Glossary: concept",
+  "excerpt": "Malaysia's standard medical insurance and takaful plan, sold by participating operators on the same benefits and pricing rules. For example, MediAsas Teras pays"
+ },
+ {
+  "title": "Deductible",
+  "url": "/glossary/index.html#deductible",
+  "type": "Glossary: concept",
+  "excerpt": "The amount a person pays first on a claim before the insurance or takaful plan pays the rest. For example, a RM500 deductible on a RM40,700 hospital episode lea"
+ },
+ {
+  "title": "Risk pooling",
+  "url": "/glossary/index.html#risk-pooling",
+  "type": "Glossary: concept",
+  "excerpt": "A shared reserve system that spreads very high claims across many operators or participants, so one operator does not carry the full cost alone. For example, Ma"
+ },
+ {
+  "title": "Remortgage",
+  "url": "/glossary/index.html#remortgage",
+  "type": "Glossary: concept",
+  "excerpt": "Replacing one home finance deal with another, usually for a better rate or a different contract form. For example, a UK homeowner can remortgage from an interes"
  }
 ]

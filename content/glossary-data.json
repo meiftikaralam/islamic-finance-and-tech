@@ -8401,5 +8401,61 @@
     ],
     "first_mentioned": "2026-12-31",
     "edition": "editions/2026-12-31.html"
+  },
+  {
+    "name": "MediAsas",
+    "type": "concept",
+    "description": "Malaysia's standard medical insurance and takaful plan, sold by participating operators on the same benefits and pricing rules. For example, MediAsas Teras pays private hospital bills up to RM100,000 a year for a person under 60.",
+    "sources": [
+      {
+        "label": "Bank Negara Malaysia, Dec 30",
+        "url": "https://www.bnm.gov.my/-/pd-mhit"
+      },
+      {
+        "label": "BusinessToday, Dec 31",
+        "url": "https://www.businesstoday.com.my/2026/12/31/everything-you-need-to-know-about-mediasas/"
+      }
+    ],
+    "first_mentioned": "2027-01-01",
+    "edition": "editions/2027-01-01.html"
+  },
+  {
+    "name": "Deductible",
+    "type": "concept",
+    "description": "The amount a person pays first on a claim before the insurance or takaful plan pays the rest. For example, a RM500 deductible on a RM40,700 hospital episode leaves RM40,200 for the plan to cover.",
+    "sources": [
+      {
+        "label": "BusinessToday, Dec 31",
+        "url": "https://www.businesstoday.com.my/2026/12/31/everything-you-need-to-know-about-mediasas/"
+      }
+    ],
+    "first_mentioned": "2027-01-01",
+    "edition": "editions/2027-01-01.html"
+  },
+  {
+    "name": "Risk pooling",
+    "type": "concept",
+    "description": "A shared reserve system that spreads very high claims across many operators or participants, so one operator does not carry the full cost alone. For example, Malaysia's MediAsas pool moves money between operators when claims pass set levels.",
+    "sources": [
+      {
+        "label": "KLSE Screener, Dec 31",
+        "url": "https://www.klsescreener.com/v2/news/view/1846981/how-bank-negara-plans-to-make-mediasas-sustainable"
+      }
+    ],
+    "first_mentioned": "2027-01-01",
+    "edition": "editions/2027-01-01.html"
+  },
+  {
+    "name": "Remortgage",
+    "type": "concept",
+    "description": "Replacing one home finance deal with another, usually for a better rate or a different contract form. For example, a UK homeowner can remortgage from an interest-charging mortgage onto a halal Home Purchase Plan.",
+    "sources": [
+      {
+        "label": "Ziyad Finance, Dec 26",
+        "url": "https://ziyadfinance.com/learn/halal-remortgage"
+      }
+    ],
+    "first_mentioned": "2027-01-01",
+    "edition": "editions/2027-01-01.html"
   }
 ]

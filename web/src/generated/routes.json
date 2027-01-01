@@ -1211,6 +1211,14 @@
   "date": "2026-12-31"
  },
  {
+  "path": "/editions/2027-01-01.html",
+  "kind": "edition",
+  "slug": "2027-01-01",
+  "title": "Islamic Finance News: Medical Takaful, Halal Remortgage",
+  "description": "Jan 1: how UK homeowners switch to a halal Home Purchase Plan as follow-on rates rise — plus Malaysia's standard medical takaful plan, MediAsas.",
+  "date": "2027-01-01"
+ },
+ {
   "path": "/events.html",
   "kind": "page",
   "slug": "events",
