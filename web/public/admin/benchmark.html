@@ -31,6 +31,8 @@ input{font-size:16px;padding:8px}button{font-size:16px;padding:8px 14px}
 <p id="hmeta"></p>
 <canvas id="hc" width="900" height="460" style="max-width:100%"></canvas>
 <div id="ht"></div>
+<h3>Weighting strategies (research, awaiting approval)</h3>
+<div id="strat"></div>
 <h3>Date-by-date history</h3>
 <div id="hist" style="overflow-x:auto"></div>
 <p><small>Educational only — not investment advice. Paper portfolio, no real money.</small></p>
@@ -72,6 +74,7 @@ function draw(D){
       s.total_return_pct+'%</td><td>'+s.max_drawdown_pct+'%</td></tr>';}
   document.getElementById('t').innerHTML=h+'</table>';
   drawHoldings(D);
+  drawStrategies(D);
   drawHistory(D,keys);
 }
 function drawHoldings(D){
@@ -100,6 +103,26 @@ function drawHoldings(D){
       r.return_pct_since_segment+'%</td></tr>';
   }
   document.getElementById('ht').innerHTML=h+'</table>';
+}
+function drawStrategies(D){
+  const S=D.strategies;
+  const el=document.getElementById('strat');
+  if(!S||S.error){el.textContent='Strategy analysis unavailable.';return;}
+  let h='<p>Test: '+S.test_window+'. '+S.caveat+' '+S.status+'</p>';
+  h+='<div style="overflow-x:auto"><table><tr><th>Strategy</th><th>Test return</th><th>Top holding</th><th>How it works</th></tr>';
+  for(const s of S.schemes){
+    h+='<tr><td>'+s.label+(s.hindsight?' *':'')+'</td><td class="'+
+      (s.walk_forward_return_pct<0?'neg':'pos')+'">'+s.walk_forward_return_pct+
+      '%</td><td>'+s.top_holding+'</td><td style="text-align:left">'+s.note+'</td></tr>';
+  }
+  h+='</table></div><p><small>* uses today\'s margin of safety, not known at entry.</small></p>';
+  const tickers=Object.keys(S.schemes[0].weights_pct);
+  h+='<p>Weights today (%)</p><div style="overflow-x:auto"><table><tr><th>Ticker</th>'+
+     S.schemes.map(s=>'<th>'+s.label+'</th>').join('')+'</tr>';
+  for(const t of tickers){
+    h+='<tr><td>'+t+'</td>'+S.schemes.map(s=>'<td>'+s.weights_pct[t]+'</td>').join('')+'</tr>';
+  }
+  el.innerHTML=h+'</table></div>';
 }
 function drawHistory(D,keys){
   let h='<table><tr><th>Date</th>'+keys.map(k=>'<th>'+k[1]+'</th>').join('')+'</tr>';
