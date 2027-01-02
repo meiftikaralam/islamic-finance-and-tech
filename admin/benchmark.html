@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Admin — Portfolio benchmark</title>
+<style>
+body{font-family:system-ui,sans-serif;margin:16px;color:#111;background:#fff}
+table{border-collapse:collapse;margin-top:12px}
+td,th{border:1px solid #ccc;padding:4px 10px;text-align:right}
+th:first-child,td:first-child{text-align:left}
+.neg{color:#b00}.pos{color:#070}
+input{font-size:16px;padding:8px}button{font-size:16px;padding:8px 14px}
+#err{color:#b00}
+</style>
+</head>
+<body>
+<h2>Virtual portfolio vs benchmarks</h2>
+<div id="gate">
+<p>Private page. Enter the passphrase to decrypt the data in your browser.</p>
+<input type="password" id="pw" autocomplete="current-password" placeholder="Passphrase">
+<button id="go">Open</button>
+<p id="err"></p>
+</div>
+<div id="out" hidden>
+<p id="meta"></p>
+<canvas id="c" width="900" height="420" style="max-width:100%"></canvas>
+<div id="t"></div>
+<p><small>Educational only — not investment advice. Paper portfolio, no real money.</small></p>
+</div>
+<script>
+const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+async function decrypt(pw){
+  const doc=await (await fetch('benchmark.enc.json',{cache:'no-store'})).json();
+  const km=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveKey']);
+  const key=await crypto.subtle.deriveKey(
+    {name:'PBKDF2',salt:b64(doc.salt),iterations:doc.iterations,hash:'SHA-256'},
+    km,{name:'AES-GCM',length:256},false,['decrypt']);
+  const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(doc.iv)},key,b64(doc.ciphertext));
+  return JSON.parse(new TextDecoder().decode(pt));
+}
+function draw(D){
+  document.getElementById('meta').textContent=
+    '$100,000 from Oct 19, 2026 entry close. Total return, dividends reinvested (S&P 500 index price only). As of '+D.as_of+'.';
+  const keys=[["portfolio","Portfolio","#000",3],["mnzl","MNZL","#0a7",2],
+    ["spy","SPY (S&P 500)","#36c",2],["sp500","S&P 500 index","#9bd",1],
+    ["umma","UMMA","#c80",2],["spus","SPUS","#a0c",2],["hlal","HLAL","#c33",2]];
+  const cv=document.getElementById('c'),x=cv.getContext('2d');
+  const S=D.series,vals=S.flatMap(p=>keys.map(k=>p[k[0]]));
+  let lo=Math.min(...vals),hi=Math.max(...vals);
+  const pad=(hi-lo)*0.08;lo-=pad;hi+=pad;
+  const L=64,R=880,T=16,B=384;
+  x.strokeStyle='#ddd';x.fillStyle='#555';x.font='12px system-ui';
+  for(let i=0;i<=4;i++){const v=lo+(hi-lo)*i/4,y=B-(B-T)*i/4;
+    x.beginPath();x.moveTo(L,y);x.lineTo(R,y);x.stroke();
+    x.fillText('$'+Math.round(v/1000)+'k',8,y+4);}
+  x.fillText(S[0].date,L,B+18);x.fillText(S[S.length-1].date,R-70,B+18);
+  for(const [k,label,color,w] of keys){x.strokeStyle=color;x.lineWidth=w;x.beginPath();
+    S.forEach((p,i)=>{const px=L+(R-L)*i/(S.length-1),py=B-(B-T)*(p[k]-lo)/(hi-lo);
+      i?x.lineTo(px,py):x.moveTo(px,py);});x.stroke();}
+  let h='<table><tr><th>Line</th><th>Value</th><th>Total return</th><th>Worst fall</th></tr>';
+  for(const [k,label,color] of keys){const s=D.summary[k];
+    h+='<tr><td><span style="color:'+color+'">&#9632;</span> '+label+'</td><td>$'+
+      s.value.toLocaleString()+'</td><td class="'+(s.total_return_pct<0?'neg':'pos')+'">'+
+      s.total_return_pct+'%</td><td>'+s.max_drawdown_pct+'%</td></tr>';}
+  document.getElementById('t').innerHTML=h+'</table>';
+}
+async function open(){
+  const pw=document.getElementById('pw').value;
+  try{
+    const D=await decrypt(pw);
+    document.getElementById('gate').hidden=true;
+    document.getElementById('out').hidden=false;
+    draw(D);
+  }catch(e){
+    document.getElementById('err').textContent='Wrong passphrase, or the data file could not be loaded.';
+  }
+}
+document.getElementById('go').addEventListener('click',open);
+document.getElementById('pw').addEventListener('keydown',e=>{if(e.key==='Enter')open();});
+</script>
+</body>
+</html>
