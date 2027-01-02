@@ -576,6 +576,12 @@
   "excerpt": "Jan 1: how UK homeowners switch to a halal Home Purchase Plan as follow-on rates rise — plus Malaysia's standard medical takaful plan, MediAsas."
  },
  {
+  "title": "Islamic Finance News: AI Halal Screening, Shariah Claims",
+  "url": "/editions/2027-01-02.html",
+  "type": "Newsletter edition",
+  "excerpt": "Jan 2: how an AI assistant checks stocks against AAOIFI halal screening rules — plus Dubai rules on who may claim a product is Shariah compliant."
+ },
+ {
   "title": "Experiment: asking AI to value stocks like Buffett and Graham",
   "url": "/lab/ai-persona-stock-analysis.html",
   "type": "Post",
@@ -4204,5 +4210,29 @@
   "url": "/glossary/index.html#remortgage",
   "type": "Glossary: concept",
   "excerpt": "Replacing one home finance deal with another, usually for a better rate or a different contract form. For example, a UK homeowner can remortgage from an interes"
+ },
+ {
+  "title": "halal.sh",
+  "url": "/glossary/index.html#halal-sh",
+  "type": "Glossary: company",
+  "excerpt": "A Shariah stock screening service that checks stocks and funds against AAOIFI Standard No. 21 and shows the filing and calculation behind each verdict. For exam"
+ },
+ {
+  "title": "Evidence Packet",
+  "url": "/glossary/index.html#evidence-packet",
+  "type": "Glossary: concept",
+  "excerpt": "The full record behind one screening verdict, showing each calculation, the values used, and the company filing each value came from. For example, a packet can "
+ },
+ {
+  "title": "Islamic Financial Business endorsement",
+  "url": "/glossary/index.html#islamic-financial-business-endorsement",
+  "type": "Glossary: concept",
+  "excerpt": "A permission added to a Dubai International Financial Centre firm licence that allows the firm to present its business or products as Islamic or Shariah complia"
+ },
+ {
+  "title": "Dubai International Financial Centre",
+  "url": "/glossary/index.html#dubai-international-financial-centre",
+  "type": "Glossary: concept",
+  "excerpt": "A financial district in Dubai with its own regulator, the Dubai Financial Services Authority, and its own licence system for firms operating there. For example,"
  }
 ]

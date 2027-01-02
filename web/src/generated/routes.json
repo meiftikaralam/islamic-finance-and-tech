@@ -1219,6 +1219,14 @@
   "date": "2027-01-01"
  },
  {
+  "path": "/editions/2027-01-02.html",
+  "kind": "edition",
+  "slug": "2027-01-02",
+  "title": "Islamic Finance News: AI Halal Screening, Shariah Claims",
+  "description": "Jan 2: how an AI assistant checks stocks against AAOIFI halal screening rules — plus Dubai rules on who may claim a product is Shariah compliant.",
+  "date": "2027-01-02"
+ },
+ {
   "path": "/events.html",
   "kind": "page",
   "slug": "events",

@@ -8457,5 +8457,62 @@
     ],
     "first_mentioned": "2027-01-01",
     "edition": "editions/2027-01-01.html"
+  },
+  {
+    "name": "halal.sh",
+    "type": "company",
+    "website": "https://halal.sh/developers",
+    "description": "A Shariah stock screening service that checks stocks and funds against AAOIFI Standard No. 21 and shows the filing and calculation behind each verdict. For example, its Claude connector lets a user ask an AI assistant about a stock and receive the ratios beside their limits.",
+    "sources": [
+      {
+        "label": "halal.sh developer page",
+        "url": "https://halal.sh/developers"
+      },
+      {
+        "label": "halal.sh Claude Connector listing, Jan 1",
+        "url": "https://yavio.ai/directory/halal-sh"
+      }
+    ],
+    "first_mentioned": "2027-01-02",
+    "edition": "editions/2027-01-02.html"
+  },
+  {
+    "name": "Evidence Packet",
+    "type": "concept",
+    "description": "The full record behind one screening verdict, showing each calculation, the values used, and the company filing each value came from. For example, a packet can show a debt ratio, its 30% limit, and the filing behind the debt figure.",
+    "sources": [
+      {
+        "label": "halal.sh developer page",
+        "url": "https://halal.sh/developers"
+      }
+    ],
+    "first_mentioned": "2027-01-02",
+    "edition": "editions/2027-01-02.html"
+  },
+  {
+    "name": "Islamic Financial Business endorsement",
+    "type": "concept",
+    "description": "A permission added to a Dubai International Financial Centre firm licence that allows the firm to present its business or products as Islamic or Shariah compliant in its own words. For example, a platform giving its own verified Shariah view needs the endorsement, while clear attribution to a provider generally does not.",
+    "sources": [
+      {
+        "label": "Al Tamimi & Company, Jan 1 rules",
+        "url": "https://www.tamimi.com/news/islamic-finance-endorsements-in-difc-whats-changing-from-1-january-2027/"
+      }
+    ],
+    "first_mentioned": "2027-01-02",
+    "edition": "editions/2027-01-02.html"
+  },
+  {
+    "name": "Dubai International Financial Centre",
+    "type": "concept",
+    "description": "A financial district in Dubai with its own regulator, the Dubai Financial Services Authority, and its own licence system for firms operating there. For example, Islamic finance endorsements for firms in the centre are granted under that licence system.",
+    "sources": [
+      {
+        "label": "Al Tamimi & Company, Jan 1 rules",
+        "url": "https://www.tamimi.com/news/islamic-finance-endorsements-in-difc-whats-changing-from-1-january-2027/"
+      }
+    ],
+    "first_mentioned": "2027-01-02",
+    "edition": "editions/2027-01-02.html"
   }
 ]
